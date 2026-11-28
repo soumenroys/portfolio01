@@ -65,7 +65,7 @@ export default function PublicationsPage() {
             <div>
               <strong>Book website:</strong>{" "}
               <a
-                href="https://3dplantengineering.com"
+                href="https://www.3dplantengineering.com"
                 target="_blank"
                 rel="noreferrer"
                 className="underline hover:text-accent"

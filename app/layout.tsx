@@ -232,7 +232,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "sameAs": [
                 "https://www.linkedin.com/in/sowmenroy",
                 "https://www.goodreads.com/author/show/34690983-soumen-roy",
-                "https://3dplantengineering.com",
+                "https://www.3dplantengineering.com",
                 "https://www.imotara.com"
               ]
             }),

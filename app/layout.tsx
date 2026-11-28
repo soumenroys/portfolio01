@@ -113,10 +113,12 @@ export const metadata: Metadata = {
   manifest: "/site.webmanifest",
   icons: {
     icon: [
-      { url: "/favicon.svg", type: "image/svg+xml" },
-      { url: "/favicon.ico" }, // fallback for older browsers
+      // ?v= busts the browser's favicon cache when the icon changes.
+      { url: "/favicon.svg?v=3", type: "image/svg+xml" },
+      { url: "/favicon-96x96.png?v=3", sizes: "96x96", type: "image/png" },
+      { url: "/favicon.ico?v=3" }, // fallback for older browsers
     ],
-    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" }],
+    apple: [{ url: "/apple-touch-icon.png?v=3", sizes: "180x180", type: "image/png" }],
   },
 
   verification: {

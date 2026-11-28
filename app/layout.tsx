@@ -6,6 +6,7 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GAReporter from "@/components/GAReporter";
 import CvGate from "@/components/CvGate";
+import HoverFx from "@/components/HoverFx";
 import { Suspense } from "react";
 import { NAME, ROLE, TAGLINE } from "@/lib/constants";
 import Script from "next/script";
@@ -147,6 +148,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
         <main id="top">{children}</main>
         <Footer />
+        <HoverFx />
 
         {/* Google Analytics 4 */}
         {process.env.NEXT_PUBLIC_GA_ID && (

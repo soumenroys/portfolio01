@@ -9,12 +9,12 @@ import { canonical, site } from "@/lib/seo";
 const IMOTARA_URL = "https://www.imotara.com/";
 
 export const metadata: Metadata = {
-  title: "Imotara — Philanthropic Initiative | Soumen Roy",
+  title: "Imotara — CSR & Philanthropic Initiative | Soumen Roy",
   description:
     "Imotara is a philanthropic mental-wellness movement started by Soumen Roy — for young minds building a healthier relationship with technology, and for older people looking for trust and company. Free, private, in 22 languages.",
   alternates: { canonical: canonical("/imotara") },
   openGraph: {
-    title: "Imotara — Philanthropic Initiative | Soumen Roy",
+    title: "Imotara — CSR & Philanthropic Initiative | Soumen Roy",
     description:
       "A philanthropic mental-wellness movement for young minds and older hearts — free, private and in 22 languages.",
     url: canonical("/imotara"),
@@ -134,7 +134,7 @@ export default function ImotaraPage() {
 
           <div>
             <div className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-3">
-              Philanthropic Initiative · Founded by Soumen Roy
+              CSR &amp; Philanthropic Initiative · Founded by Soumen Roy
             </div>
             <h1 className="text-3xl font-bold">
               <a
@@ -156,7 +156,7 @@ export default function ImotaraPage() {
 
         <p className="mt-6 text-slate-300 max-w-3xl leading-relaxed">
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
-          is a philanthropic mental-wellness movement that I started and continue to carry
+          is a CSR and philanthropic mental-wellness movement that I started and continue to carry
           forward. It answers a quiet but growing crisis: the erosion of genuine emotional
           intelligence and authentic human connection in an age of algorithmic dependency. For
           young people, it builds resilience and a healthier relationship with technology. For

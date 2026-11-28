@@ -48,7 +48,7 @@ export default function HomeClient() {
       } catch {
         // No 3D: the rest of the page still works.
       }
-      if (!window.__homeInit) await load("/home/home.js?v=1");
+      if (!window.__homeInit) await load("/home/home.js?v=2");
       if (!cancelled && window.__homeInit) destroy = window.__homeInit();
     })().catch(() => {});
 

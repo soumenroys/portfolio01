@@ -50,7 +50,7 @@ const chapters = [
     period: "1997 – 2005",
     heading: "Drawing boards, then satellites",
     body:
-      "I trained in civil engineering and started in the field — site surveying, survey plotting and irrigation gate automation at RITES, then EPC layout and structural alignment on a greenfield refinery at L&T — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
+      "I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
   },
   {
     period: "2005 – 2018",
@@ -180,7 +180,7 @@ export default function AboutPage() {
           <Link href="/imotara" className="text-accent hover:underline underline-offset-2">
             Imotara
           </Link>
-          , a philanthropic mental-wellness movement that I continue to carry forward. For young
+          , a CSR and philanthropic mental-wellness movement that I continue to carry forward. For young
           people it builds resilience and a healthier relationship with technology; for older people
           it is a place of trust and company that eases loneliness. It exists because I think we are
           building a generation of technology that is very good at capturing attention and very poor

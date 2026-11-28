@@ -56,7 +56,7 @@ export const GROUPS: PageGroup[] = [
       { href: "/writing/numbers-that-survive-an-ipo", label: "Numbers that survive an IPO" },
       { href: "/talks", label: "Talks", note: "Conferences and keynotes" },
       { href: "/publications", label: "Publications", note: "The book and papers" },
-      { href: "/imotara", label: "Imotara", note: "Philanthropic mental-wellness initiative" },
+      { href: "/imotara", label: "Imotara", note: "CSR & philanthropic mental-wellness initiative" },
     ],
   },
 ];

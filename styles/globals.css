@@ -126,3 +126,53 @@ html.fx .rv.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.2,.
 .next-strip a:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
 .next-strip small{display:block;font:500 11px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
 .next-strip span{font-weight:700}
+
+/* ── Hover polish (site-wide) ──────────────────────────────────────────────
+   Buttons get a lift, a soft glow and a light sheen that sweeps across.
+   Capsules and chips lift and pick up the accent colour. Menu items grow an
+   underline from the centre. A spotlight follows the cursor (position set by
+   components/HoverFx.tsx through --mx/--my). */
+:root{--hfx-glow:color-mix(in srgb,var(--accent) 28%,transparent);--hfx-spot:color-mix(in srgb,var(--accent) 16%,transparent)}
+
+/* Buttons */
+.home .btn,.fs-open,.home .twin .tour,.sub a.inline-flex[class*="rounded-xl"],.sub button.inline-flex[class*="rounded-xl"],.nav .cta,.home .copy button{position:relative;overflow:hidden;isolation:isolate;transition:transform .25s cubic-bezier(.2,.7,.2,1),box-shadow .25s,background-color .25s,color .25s,border-color .25s}
+.home .btn::after,.fs-open::after,.home .twin .tour::after,.sub a.inline-flex[class*="rounded-xl"]::after,.sub button.inline-flex[class*="rounded-xl"]::after,.nav .cta::after,.home .copy button::after{content:"";position:absolute;inset:-2px auto -2px -60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.38),transparent);transform:skewX(-18deg) translateX(0);opacity:0;pointer-events:none;z-index:1}
+.home .btn:hover::after,.fs-open:hover::after,.home .twin .tour:hover::after,.sub a.inline-flex[class*="rounded-xl"]:hover::after,.sub button.inline-flex[class*="rounded-xl"]:hover::after,.nav .cta:hover::after,.home .copy button:hover::after{opacity:1;animation:hfx-sheen .75s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes hfx-sheen{to{transform:skewX(-18deg) translateX(420%)}}
+.home .btn:hover,.fs-open:hover,.sub a.inline-flex[class*="rounded-xl"]:hover,.sub button.inline-flex[class*="rounded-xl"]:hover{transform:translateY(-3px);box-shadow:0 12px 28px var(--hfx-glow)}
+.home .btn.line:hover,.fs-open:hover,.sub a.inline-flex[class*="border-white"]:hover{border-color:var(--accent);color:var(--accent);background-image:radial-gradient(140px circle at var(--mx,50%) var(--my,50%),var(--hfx-spot),transparent 70%)}
+.home .btn.solid:hover{background:var(--accent);color:var(--accent-ink)}
+.home .btn:active,.fs-open:active,.home .twin .chips button:active,.home .skills button:active,.nav > a:active{transform:translateY(0) scale(.97)}
+
+/* Capsules and chips */
+.home .twin .chips button,.home .skills button,.home .aud span,.home .eyebrow a,.home .author,.home .acc button,.home .arrows button,.home .arrows a,.story-link,.home .twin-cap .fs-open,.home .twin .zoom button,.chip,.sub span[class*="rounded-full"],.sub a[class*="rounded-full"]{transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s,border-color .22s,color .22s,background-color .22s}
+.home .twin .chips button:hover,.home .skills button:hover,.home .aud span:hover,.home .author:hover,.home .arrows button:hover,.home .arrows a:hover,.chip:hover,.sub span[class*="rounded-full"]:hover,.sub a[class*="rounded-full"]:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--ink);box-shadow:0 8px 18px var(--hfx-glow);background-image:radial-gradient(90px circle at var(--mx,50%) var(--my,50%),var(--hfx-spot),transparent 70%)}
+.home .twin .zoom button:hover{transform:scale(1.12);box-shadow:0 8px 18px var(--hfx-glow)}
+.home .eyebrow a{transition:color .2s}
+.home .eyebrow a:hover{color:var(--accent)}
+.story-link{display:inline-block}
+.story-link:hover{transform:translateY(2px)}
+
+/* Menu: an underline grows from the centre, and the item lifts a little */
+.nav > a,.nav > div > button,.nav > button{position:relative;transition:background-color .25s,color .25s,transform .25s}
+.nav > a:not(.cta)::after,.nav > div > button::after{content:"";position:absolute;left:50%;right:50%;bottom:4px;height:2px;border-radius:2px;background:var(--accent);transition:left .3s cubic-bezier(.2,.7,.2,1),right .3s cubic-bezier(.2,.7,.2,1)}
+.nav > a:not(.cta):hover::after,.nav > div > button:hover::after,.nav > a[aria-current="page"]::after{left:14px;right:14px}
+.nav > a:hover,.nav > div > button:hover{transform:translateY(-1px)}
+.nav .cta:hover{transform:translateY(-1px);box-shadow:0 8px 20px var(--hfx-glow)}
+.theme-btn:hover svg{transform:rotate(-25deg) scale(1.1)}
+.theme-btn svg{transition:transform .35s cubic-bezier(.2,.7,.2,1)}
+.nav .menu a{transition:background-color .2s,color .2s,transform .2s,box-shadow .2s}
+.nav .menu a:hover{transform:translateX(4px);box-shadow:inset 3px 0 0 var(--accent)}
+.drawer .grp a{transition:color .2s,transform .2s}
+.drawer .grp a:hover{color:var(--accent);transform:translateX(4px)}
+.sitemap a{transition:color .2s,transform .2s}
+.sitemap a:hover{transform:translateX(3px)}
+
+/* Cards: a soft spotlight follows the cursor */
+.home .stat,.home .case,.home .st-b,.home .bar,.next-strip a,.sub [class*="rounded-"][class*="border-white"]{background-image:radial-gradient(260px circle at var(--mx,-999px) var(--my,-999px),var(--hfx-spot),transparent 70%)}
+
+@media (prefers-reduced-motion: reduce){
+  .home .btn::after,.fs-open::after,.nav .cta::after,.sub a.inline-flex[class*="rounded-xl"]::after{display:none}
+  .nav > a,.nav > div > button,.home .btn,.chip,.nav .menu a{transition:none}
+}
+@media (hover:none){.home .stat,.home .case,.home .st-b{background-image:none}}

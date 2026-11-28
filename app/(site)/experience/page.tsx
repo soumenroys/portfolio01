@@ -139,17 +139,17 @@ const roles: {
   },
   {
     title: "Early Roles",
-    company: "RITES Ltd. & Larsen & Toubro ECC",
+    company: "Larsen & Toubro ECC & RITES Ltd.",
     period: "1997 – 2000",
     location: "India",
     domain: "EPC / Infrastructure",
     domainColor: "bg-slate-500/15 text-slate-400 border-slate-500/20",
     dotColor: "bg-slate-500",
     summary:
-      "Early-career engineering and automation work across EPC and infrastructure projects — irrigation automation at RITES, greenfield refinery execution at L&T.",
+      "Early-career engineering and automation work across EPC and infrastructure projects — greenfield refinery execution at L&T, then irrigation automation at RITES.",
     responsibilities: [
-      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.",
       "Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.",
+      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.",
     ],
     outcomes: [],
   },

@@ -107,7 +107,7 @@ document.querySelectorAll('.tile').forEach(function(t){if(reduce)return;
 var SHEETS={
  career:'<p class="k" style="font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0">Track record</p><h2 id="sheetTitle">Career</h2>'+
   C.slice().reverse().map(function(c){return '<div class="row"><span>'+c.meta+'</span><b>'+c.co+'</b><p>'+c.p+'</p></div>';}).join('')+
-  '<div class="row"><span>1997 – 2000</span><b>Early roles</b><p>RITES Ltd. and Larsen &amp; Toubro ECC.</p></div>'+'<p><a href="/experience">Full experience →</a> · <a href="/about">About me →</a></p>'+
+  '<div class="row"><span>1997 – 2000</span><b>Early roles</b><p>Larsen &amp; Toubro ECC and RITES Ltd..</p></div>'+'<p><a href="/experience">Full experience →</a> · <a href="/about">About me →</a></p>'+
   '<div class="row"><span>Education</span><b>Master’s in Computer Applications · Post Graduate Diploma in Information Technology</b><p>Diplomas in Civil Engineering and Transport Management · PMP · Six Sigma Green Belt · Certifications across AI/ML, business intelligence and RPA</p></div>',
  pubs:'<p class="k" style="font:500 12px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:0">Perspectives</p><h2 id="sheetTitle">Essays, talks and the book</h2>'+
   ['What I check before approving a platform rewrite','How OT/IT convergence actually fails in brownfield plants','What 32 engineering disciplines taught me about change management','Moving a SaaS product from SMB to enterprise: what actually has to change','The numbers that survive an IPO, and the ones that don\'t'].map(function(t,i){return '<div class="row"><span>Essay</span><b><a href="/writing/'+['before-approving-a-platform-rewrite','how-ot-it-convergence-fails','thirty-two-disciplines-change-management','smb-to-enterprise-saas','numbers-that-survive-an-ipo'][i]+'">'+t+'</a></b></div>';}).join('')+
@@ -340,7 +340,7 @@ ground.castShadow=false;
 
 
 /* ---------- Imotara: outside the works, a community garden for young minds and older hearts ---------- */
-var IMO=grp(22.5,5,'Imotara · outside my work',5,'A philanthropic mental-wellness movement: resilience for young minds, trust and company for older hearts.');
+var IMO=grp(22.5,5,'Imotara · outside my work',5,'A CSR and philanthropic mental-wellness movement: resilience for young minds, trust and company for older hearts.');
 var lawn=mesh(new THREE.CylinderGeometry(4,4,.12,48),mat.leaf2,0,.06,0,IMO);lawn.material=M(0x8fb06f,.95,0);
 mesh(new THREE.CylinderGeometry(1.6,1.6,.14,40),mat.conc,0,.08,0,IMO);
 for(i=0;i<7;i++){var ta=i/7*Math.PI*2+.3;tree(Math.cos(ta)*3.2+22.5,Math.sin(ta)*3.2+5,.8+rn()*.4);}
@@ -483,7 +483,7 @@ var CARDS={
  'Site survey · RITES':{co:'RITES',y:'Early career',t:'Site surveying: the first step of every project',w:['Field survey with total station and ranging rods: traverses, levels and setting out','Survey plotting turned into drawings for design and construction','Every plant in this model starts with a survey like this'],book:'Site capture and survey',dom:['eng','geo'],p:[-26.5,2,-9.4]},
  'Live BI · what-if · NLP':{co:'OpenLM',y:'2022–now',t:'Live analytics people can talk to',w:['Live dashboards fed by streaming data','What-if analysis for decisions made on live data','Ask a question in your own words (NLP) and get the answer straight from analytics and BI'],dom:['sw'],p:[10.6,2,12.4]},
  'HPC analytics':{co:'OpenLM',y:'Recent',t:'Analytics on high-performance computing',w:['Gathering usage and job data from high-performance computing (HPC) environments','Turning that data into analytics and business intelligence','HPC is the compute behind chip design and the silicon industry'],dom:['sw'],p:[19.6,1.5,11.4]},
- 'Imotara · outside my work':{co:'Imotara',y:'Philanthropic initiative',t:'Young minds and older hearts',w:['A mental-wellness movement I started and continue to carry forward','Resilience for young people; trust and company for older people','Free and private, in 22 languages'],dom:[],p:[22.5,2,5]}};
+ 'Imotara · outside my work':{co:'Imotara',y:'CSR & philanthropic initiative',t:'Young minds and older hearts',w:['A mental-wellness movement I started and continue to carry forward','Resilience for young people; trust and company for older people','Free and private, in 22 languages'],dom:[],p:[22.5,2,5]}};
 var DOMC={eng:'#B8771F',mfg:'#7A4FA0',sw:'#0E8A7B',geo:'#1F4E8C'};
 function beaconTex(col){var c=document.createElement('canvas');c.width=c.height=64;var g=c.getContext('2d');g.fillStyle='rgba(255,255,255,.95)';g.beginPath();g.arc(32,32,30,0,Math.PI*2);g.fill();g.fillStyle=col;g.beginPath();g.arc(32,32,19,0,Math.PI*2);g.fill();g.fillStyle='#fff';g.beginPath();g.arc(32,32,7,0,Math.PI*2);g.fill();var x=new THREE.CanvasTexture(c);x.encoding=THREE.sRGBEncoding;return x;}
 var bkLines=(function(){var g=[],o=new THREE.Vector3(-11.55,2.6,3.3);Object.keys(CARDS).forEach(function(n){var c=CARDS[n];if(!c.book)return;var e=new THREE.Vector3().fromArray(c.p),m=o.clone().add(e).multiplyScalar(.5);m.y=Math.max(o.y,e.y)+3+o.distanceTo(e)*.12;var cu=new THREE.QuadraticBezierCurve3(o,m,e).getPoints(40);for(var k=0;k<cu.length-1;k++)g.push(cu[k],cu[k+1]);});
@@ -497,7 +497,7 @@ function cardHTML(n){var c=CARDS[n];return '<span class="co">'+c.co+' · '+c.y+'
 var chips=document.getElementById('chips');if(chips){chips.addEventListener('pointerdown',function(e){e.stopPropagation();});chips.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(e){e.stopPropagation();chips.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});applyFilter(b.dataset.f);});});}
 
 /* ---------- the career journey: numbered stops linked in sequence, capture → design → twin → operate → platform → people ---------- */
-var ORDER=[7,6,0,1,2,3,4,5];
+var ORDER=[6,7,0,1,2,3,4,5];
 var STOP={6:['L&T','Construction',[-22,7.2,-5],[-19.2,1.6,-7.2]],7:['RITES','Survey',[-23,4.4,-12.6],[-20.5,1.3,-11.2]],0:['Cadworld','Geospatial',[-19,5.2,6],[-17.6,1.6,1]],1:['M. N. Dastur','Engineering',[3,5.6,4],[2,3.9,4]],2:['Tata Steel','Manufacturing',[-4.5,11.6,-3.6],[-4.5,3.2,1.6]],3:['GRP','ERP & operations',[4.2,11,-3.2],[4.2,2.4,-1.5]],4:['OpenLM','Software product',[13.6,4.4,10.8],[13.6,2.2,9.4]],5:['Imotara','People',[22.5,5.6,5],[21,1.4,5]]};
 function badge(n,label,phase){var c=document.createElement('canvas');c.width=512;c.height=144;var g=c.getContext('2d');g.font='700 46px "Plus Jakarta Sans",system-ui,sans-serif';var w=g.measureText(label).width;g.font='700 28px "Plus Jakarta Sans",system-ui,sans-serif';w=Math.max(w,g.measureText(phase.toUpperCase()).width);var W2=Math.min(508,w+160);
   g.fillStyle='rgba(255,255,255,.96)';g.beginPath();g.moveTo(72,8);g.lineTo(W2-64,8);g.arc(W2-64,72,64,-Math.PI/2,Math.PI/2);g.lineTo(72,136);g.arc(72,72,64,Math.PI/2,Math.PI*1.5);g.fill();
@@ -550,9 +550,9 @@ var notes=[['3 · Geospatial · Cadworld (2000–05)','Remote sensing, GIS and s
  ['5 · Manufacturing · Tata Steel (2015–18)','Drone modelling, digital photogrammetry, LiDAR and an industry-first digital twin; ~30% revenue leakage recovered. Next: from the twin to running the plant.',[-5,4.5,-3.5],54],
  ['6 · ERP & operations · GRP (2019–22)','Sensor data to operational data, into MIS and integrated with ERP across 25+ departments, plus the scrap supply chain; inventory movement +80%. Next: from one plant to a platform.',[-2,3,1],56],
  ['7 · Software product · OpenLM (2022–now)','The same data journey, now for engineering software: Spark streaming into live BI, what-if analysis, plain-language questions and analytics on HPC data, on a microservices platform. Next: technology in service of people.',[11,3,8],48],
- ['8 · People · Imotara','Outside my work: a philanthropic mental-wellness movement for young minds and older hearts, free and private in 22 languages.',[21,2.5,5],40],
- ['2 · Construction · L&T','After the survey, construction: EPC layout and concrete structure alignment on a greenfield refinery. Next: from building on the ground to mapping it from above.',[-21,3,-6],44],
- ['1 · Survey · RITES','Every project starts with a survey: site surveying, survey plotting and irrigation gate automation. Next: from surveying to construction.',[-22,1.5,-11.5],38]];
+ ['8 · People · Imotara','Outside my work: a CSR and philanthropic initiative, a mental-wellness movement for young minds and older hearts, free and private in 22 languages.',[21,2.5,5],40],
+ ['1 · Construction · L&T','Where it started: construction of a greenfield refinery, with EPC layout and concrete structure alignment. Next: from building on the ground to surveying and automating it.',[-21,3,-6],44],
+ ['2 · Survey · RITES','Then surveying and automation: site surveying, survey plotting and irrigation gate automation. Next: from surveying the ground to mapping it from above.',[-22,1.5,-11.5],38]];
 var layerNote=document.getElementById('layerNote'),focus=-1,target=new THREE.Vector3(-1,3,0),tgt=target.clone(),dist=66,distT=66;
 (function(){var co=document.getElementById('coach');if(!co)return;var d=co.querySelector('.coachD');if(d&&window.matchMedia&&matchMedia('(pointer:coarse)').matches)d.textContent='Tap';
   function hide(){co.classList.add('gone');setTimeout(function(){co.hidden=true;},600);box.removeEventListener('pointerdown',hide,true);}box.addEventListener('pointerdown',hide,true);box.addEventListener('wheel',hide,{passive:true,once:true});var tb=document.getElementById('tourBtn');if(tb)tb.addEventListener('click',hide);})();

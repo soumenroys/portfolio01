@@ -182,3 +182,6 @@ html.fx .rv.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.2,.
 .book-cover-link:hover img{transform:translateY(-6px) rotate(-1.5deg);box-shadow:0 22px 40px var(--hfx-glow)}
 .book-cover-link span{font-size:13px;font-weight:600;color:var(--accent)}
 .book-cover-link:hover span{text-decoration:underline}
+
+/* Very small phones (320–380px): let the brand subtitle wrap so the Menu button stays on screen */
+@media(max-width:400px){.brand{white-space:normal;min-width:0}.brand small{font-size:10px}.burger{padding:8px 12px;flex-shrink:0}}

@@ -41,11 +41,20 @@ export default function PublicationsPage() {
   return (
     <div className="max-w-4xl mx-auto py-12 px-6">
       <header className="flex flex-col md:flex-row items-start gap-6 mb-6">
+        <a
+          href="https://www.3dplantengineering.com"
+          target="_blank"
+          rel="noreferrer"
+          className="book-cover-link"
+          title="Open the book's website"
+        >
           <img
-          src={coverSrc}
-          alt="Mastering 3D Plant Engineering — book cover"
-          className="w-48 rounded-lg border border-white/10 shadow-md"
-        />
+            src={coverSrc}
+            alt="Mastering 3D Plant Engineering — book cover. Opens the book's website."
+            className="w-48 rounded-lg border border-white/10 shadow-md"
+          />
+          <span>Visit the book&apos;s website ↗</span>
+        </a>
 
         <div className="flex-1">
           <h1 className="text-3xl font-bold text-accent">

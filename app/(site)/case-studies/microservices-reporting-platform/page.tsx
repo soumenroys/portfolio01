@@ -6,7 +6,7 @@ import { canonical } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Microservices Reporting Platform | Soumen Roy",
   description:
-    "Case study: designing and delivering a microservices-based reporting platform that replaced a legacy monolith, reducing report generation time by 80% and enabling self-service analytics.",
+    "Case study: designing and delivering a microservices-based reporting platform that replaced a legacy monolith, with Spark ETL and streaming feeding live BI, what-if analysis and plain-language questions.",
   alternates: { canonical: "/case-studies/microservices-reporting-platform" },
   openGraph: {
     title: "Microservices Reporting Platform | Soumen Roy",
@@ -50,10 +50,15 @@ export default function Page() {
               Postgres, and S3/MinIO, enabling real-time analytics and multi-tenancy.
             </li>
             <li>
-              <strong>Engineering Leadership:</strong> Grew Indian operations from 3
-              to 85 engineers across 4 squads. Embedded CI/CD, IaC, and observability
-              as cultural practices. Achieved 70% infra cost reduction and 30% cloud
-              savings.
+              <strong>Engineering Leadership:</strong> Built the Indian engineering
+              organisation across 4 squads. Embedded CI/CD, IaC, and observability
+              as cultural practices, and right-sized cloud infrastructure.
+            </li>
+            <li>
+              <strong>Live Data &amp; Decisions:</strong> Spark ETL and streaming put live
+              data into analytics and BI. What-if analysis lets customers test a decision on
+              live data before they take it, and NLP lets people ask in their own words and
+              get answers straight from BI.
             </li>
             <li>
               <strong>Analytics Transformation:</strong> Delivered BI through Power
@@ -63,7 +68,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Product & Customer Impact:</strong> Enabled customers to cut
-              reporting latency from hours to minutes, achieve 10× ingestion
+              reporting latency from hours to minutes, raise ingestion
               throughput, and reduce duplicative infra costs through a true
               multi-tenant model.
             </li>

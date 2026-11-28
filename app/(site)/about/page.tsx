@@ -50,25 +50,25 @@ const chapters = [
     period: "1997 – 2005",
     heading: "Drawing boards, then satellites",
     body:
-      "I trained in civil engineering and started on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
+      "I trained in civil engineering and started in the field — site surveying, survey plotting and irrigation gate automation at RITES, then EPC layout and structural alignment on a greenfield refinery at L&T — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
   },
   {
     period: "2005 – 2018",
     heading: "Making 50-year-old engineering firms digital",
     body:
-      "At M. N. Dastur I took an organisation with half a century of 2D drafting practice and moved 32 engineering disciplines onto BIM-based virtual engineering. The technology was the easy half. The hard half was persuading engineers with thirty years of judgement in their hands that a model could hold what a drawing held. At Tata Steel I introduced drone survey, LiDAR and digital twins across 800+ acres of live plant — the first such deployment in that setting — which recovered roughly 30% of revenue leakage and cut engineering rework by a fifth.",
+      "At M. N. Dastur I took an organisation with half a century of 2D drafting practice and moved 32 engineering disciplines onto BIM-based virtual engineering. The technology was the easy half. The hard half was persuading engineers with thirty years of judgement in their hands that a model could hold what a drawing held — and giving every drawing and document one controlled home in a document management system. At Tata Steel I flew drone cameras over the works to build a 3D model of the plant, and introduced drone survey, LiDAR and digital twins across 800+ acres of live plant — the first such deployment in that setting — which recovered roughly 30% of revenue leakage and cut engineering rework by a fifth.",
   },
   {
     period: "2019 – 2022",
     heading: "A steelmaker going public",
     body:
-      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several, and predictive models for scrap price and FX that turned procurement from a months-long cycle into a days-long one and saved over $1M a year. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
+      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several,, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
   },
   {
     period: "2022 – present",
     heading: "Rebuilding a SaaS platform, and the business model under it",
     body:
-      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices, release cadence from twice a year to daily, infrastructure cost down 70%, and an engineering organisation grown from 3 people to 85+ across 4 squads. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise, which took average customer renewal from $2–5K to $35K+.",
+      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from yearly to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.",
   },
 ];
 
@@ -176,14 +176,16 @@ export default function AboutPage() {
           as a technology survey.
         </p>
         <p className="mt-3 text-slate-400 text-sm leading-relaxed">
-          I also founded{" "}
+          Outside my work, I started{" "}
           <Link href="/imotara" className="text-accent hover:underline underline-offset-2">
             Imotara
           </Link>
-          , a privacy-first emotional wellness companion, as a philanthropic initiative. It exists
-          because I think we are building a generation of technology that is very good at capturing
-          attention and very poor at supporting the people giving it. No ads, no paywall on the core,
-          data local by default, and 22 languages including nine Indian regional ones.
+          , a philanthropic mental-wellness movement that I continue to carry forward. For young
+          people it builds resilience and a healthier relationship with technology; for older people
+          it is a place of trust and company that eases loneliness. It exists because I think we are
+          building a generation of technology that is very good at capturing attention and very poor
+          at supporting the people giving it. Free, private, and in 22 languages including nine
+          Indian regional ones.
         </p>
       </section>
 

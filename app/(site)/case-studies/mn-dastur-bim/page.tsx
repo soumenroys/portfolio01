@@ -155,7 +155,7 @@ export default function MNDasturBIM() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-black hover:bg-accent/90 transition"
+            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-accent-ink hover:bg-accent/90 transition"
           >
             Explore how BIM modernization can improve project performance →
           </Link>

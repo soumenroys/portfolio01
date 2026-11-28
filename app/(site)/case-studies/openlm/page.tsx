@@ -7,12 +7,12 @@ import { canonical } from "@/lib/seo";
 import { NAME } from "@/lib/constants";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
-const OG = "/og?title=OpenLM+%E2%80%94+SaaS+Transformation&sub=Microservices+%C2%B7+AI+Analytics+%C2%B7+3%E2%86%9285%2B+team";
+const OG = "/og?title=OpenLM+%E2%80%94+SaaS+Transformation&sub=Microservices+%C2%B7+Live+Analytics+%26+BI+%C2%B7+HPC+analytics";
 
 export const metadata: Metadata = {
   title: `OpenLM — SaaS Platform Transformation | ${NAME}`,
   description:
-    "Re-architected a legacy monolith into a cloud-native, AI-first SaaS platform — scaling from 1K users to enterprise-grade deployments, 3 to 85+ team members, and $2K to $35K+ ARR per customer.",
+    "Re-architected a legacy monolith into a cloud-native, AI-first SaaS platform — Spark ETL and streaming into live analytics and BI, what-if analysis, plain-language (NLP) questions and analytics on HPC data.",
   alternates: { canonical: canonical("/case-studies/openlm") },
   openGraph: {
     url: canonical("/case-studies/openlm"),
@@ -64,17 +64,17 @@ export default function OpenLMCaseStudy() {
       {/* Metrics banner */}
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
         {[
-          { value: "3 → 85+", label: "Team scaled" },
-          { value: "$2K → $35K+", label: "Avg. customer ARR" },
-          { value: "70%", label: "Infra cost reduction" },
-          { value: "Daily", label: "Release cadence (was 1–2/yr)" },
-          { value: "50%", label: "Downtime reduction" },
-          { value: "Near real-time", label: "Data (was twice-daily batch)" },
+          { value: "Microservices", label: "From a monolith", href: "#built" },
+          { value: "Live BI", label: "Spark ETL and streaming (was twice-daily batch)", href: "#data" },
+          { value: "What-if", label: "Decisions tested on live data", href: "#data" },
+          { value: "NLP", label: "Questions in plain language", href: "#nlp" },
+          { value: "HPC", label: "Analytics on HPC data", href: "#hpc" },
+          { value: "Daily", label: "Releases (were yearly)", href: "#built" },
         ].map((s) => (
-          <div key={s.label} className="rounded-xl border border-white/10 bg-white/3 p-3 text-center">
-            <div className="text-lg font-bold text-accent">{s.value}</div>
-            <div className="text-xs text-slate-400 mt-1">{s.label}</div>
-          </div>
+          <a key={s.label} href={s.href} className="stat-link rounded-xl border border-white/10 bg-white/3 p-3 text-center">
+            <div className="stat-v text-lg font-bold text-accent">{s.value}</div>
+            <div className="text-xs text-slate-400 mt-1">{s.label} →</div>
+          </a>
         ))}
       </div>
 
@@ -90,46 +90,52 @@ export default function OpenLMCaseStudy() {
         <article>
           <h2 className="text-xl md:text-2xl font-semibold text-accent">Strategic Mandate</h2>
           <p className="mt-2 text-sm">
-            OpenLM had a hard 1,000-user ceiling, a twice-daily batch reporting architecture, and a customer
-            base of SMB accounts with average renewals of $2K–$5K. The business needed to move upmarket to
+            OpenLM had a hard user ceiling, a twice-daily batch reporting architecture, and a customer
+            base of SMB accounts. The business needed to move upmarket to
             win enterprise deals across US, Europe, and Japan — but the platform couldn&apos;t support it.
           </p>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Legacy monolith — no multi-tenancy, no horizontal scale, no real-time data.</li>
-            <li>1–2 software releases per year — too slow for enterprise feature demands.</li>
+            <li>Yearly software releases — too slow for enterprise feature demands.</li>
             <li>No AI capabilities, no NLP interface, no consumption-based pricing.</li>
-            <li>3-person engineering team — insufficient for the scope of transformation needed.</li>
+            <li>A small engineering team — insufficient for the scope of transformation needed.</li>
           </ul>
         </article>
 
-        <article>
+        <article id="built" className="scroll-mt-24">
           <h2 className="text-xl md:text-2xl font-semibold text-accent">What I Built</h2>
 
           <h3 className="mt-4 font-semibold text-slate-200 text-sm">SaaS Platform Re-architecture</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Re-architected the legacy monolith into a microservices-based, cloud-native SaaS platform.</li>
             <li>Enabled multi-tenant architecture with distributed data using Apache Spark and Kafka.</li>
-            <li>Removed the 1,000-user ceiling — platform now supports unlimited enterprise-scale deployments.</li>
+            <li>Removed the user ceiling — platform now supports enterprise-scale deployments.</li>
             <li>Aligned product architecture with a consumption-based SaaS monetization strategy.</li>
           </ul>
 
-          <h3 className="mt-4 font-semibold text-slate-200 text-sm">Real-Time Data & Analytics Platform</h3>
+          <h3 id="data" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">Real-Time Data, Analytics &amp; BI</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Built a streaming analytics platform replacing the batch-based reporting system.</li>
+            <li>Spark ETL and streaming that put live data into analytics and BI, replacing the batch-based reporting system.</li>
             <li>Transitioned from twice-daily reporting to real-time license and usage insights.</li>
-            <li>Scaled data capacity from GB to TB-scale processing.</li>
+            <li>Heavy data analytics behind live dashboards, with what-if analysis so customers can test a decision on live data before they take it.</li>
+          </ul>
+
+          <h3 id="hpc" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">Analytics on HPC Data</h3>
+          <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
+            <li>Gathering data from high-performance computing (HPC) environments into analytics and BI.</li>
+            <li>The compute behind chip design: ready for the growth of the semiconductor and silicon industry.</li>
           </ul>
 
           <h3 className="mt-4 font-semibold text-slate-200 text-sm">AI Engineering & DevOps</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Introduced AI-assisted development, testing, and CI/CD automation.</li>
             <li>Implemented predictive alerting and anomaly detection across microservices.</li>
-            <li>Release frequency: 1–2 per year → daily deployments.</li>
+            <li>Release frequency: yearly → daily deployments.</li>
           </ul>
 
-          <h3 className="mt-4 font-semibold text-slate-200 text-sm">NLP-Based Product Innovation</h3>
+          <h3 id="nlp" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">NLP-Based Product Innovation</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Developed an NLP-based MCP reporting interface — converting complex BI into conversational queries.</li>
+            <li>Developed an NLP-based MCP reporting interface — people ask in their own words and get answers straight from analytics and BI.</li>
             <li>Simplified product UX and improved enterprise customer adoption.</li>
           </ul>
 
@@ -154,27 +160,25 @@ export default function OpenLMCaseStudy() {
           <h2 className="text-xl md:text-2xl font-semibold text-accent">Business Outcomes</h2>
           <ul className="list-disc pl-6 mt-2 space-y-2 text-sm">
             <li>
-              <strong className="text-slate-200">Average customer renewal: $2K–$5K → $35K+</strong> — enabled
-              entry into enterprise segment across US, Europe, and Japan.
+              <strong className="text-slate-200">SMB to enterprise</strong> — enabled entry into the
+              enterprise segment across US, Europe, and Japan.
             </li>
             <li>
-              <strong className="text-slate-200">Team: 3 → 85+ people</strong> — scaled engineering and
+              <strong className="text-slate-200">An organisation built for scale</strong> — engineering and
               support across 4 product lines with 24×7 global coverage.
             </li>
             <li>
-              <strong className="text-slate-200">Infrastructure cost: –70%</strong> — consumption-based
-              architecture and right-sizing eliminated Apache overhead.
+              <strong className="text-slate-200">Right-sized infrastructure</strong> — consumption-based
+              architecture eliminated Apache overhead.
             </li>
             <li>
-              <strong className="text-slate-200">Releases: 1–2/year → daily</strong> — AI-assisted CI/CD
-              cut development effort by 30–50%.
+              <strong className="text-slate-200">Releases: yearly → daily</strong> — AI-assisted CI/CD.
             </li>
             <li>
-              <strong className="text-slate-200">Downtime: –50%, support tickets: –20%</strong> — via
-              AI-based monitoring and anomaly detection.
+              <strong className="text-slate-200">Fewer incidents</strong> — AI-based monitoring and anomaly detection.
             </li>
             <li>
-              <strong className="text-slate-200">Customer onboarding: 1 week → near real-time</strong> —
+              <strong className="text-slate-200">Customer onboarding in near real time</strong> —
               automated provisioning removed manual bottlenecks entirely.
             </li>
             <li>
@@ -196,7 +200,7 @@ export default function OpenLMCaseStudy() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-black hover:bg-accent/90 transition"
+            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-accent-ink hover:bg-accent/90 transition"
           >
             Explore how license automation can reduce your SaaS spend →
           </Link>

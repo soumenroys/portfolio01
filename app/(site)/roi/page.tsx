@@ -1,13 +1,15 @@
 // /app/(site)/roi/page.tsx
 import type { Metadata } from "next";
 import { YEARS } from "@/lib/constants";
+import Link from "next/link";
+import type { Route } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "ROI & Business Impact — Soumen Roy",
   description:
-    "$50M+ ROI delivered through enterprise transformations — ARR growth, SaaS platform modernization, manufacturing analytics, and engineering digitalization.",
+    "$50M+ ROI delivered through enterprise transformations — engineering digitalisation, Industry 4.0, manufacturing analytics and enterprise SaaS modernisation.",
   alternates: { canonical: canonical("/roi") },
   openGraph: {
     title: "ROI & Business Impact | Soumen Roy",
@@ -25,111 +27,46 @@ export default function RoiPage() {
       <p className="mt-4 text-slate-300">
         Over {YEARS} years of leadership I have aligned technology investments with business
         outcomes — generating{" "}
-        <span className="font-semibold">$50M+ in cumulative measured ROI</span> across 10+
-        transformation programmes in manufacturing, SaaS, and enterprise modernization.
+        <a href="#build-up" className="font-semibold underline decoration-accent/40 underline-offset-4 hover:text-accent">$50M+ in cumulative measured ROI</a> across{" "}
+        <Link href="/transformations" className="underline decoration-accent/40 underline-offset-4 hover:text-accent">10+ transformation programmes</Link>{" "}
+        in manufacturing, engineering, SaaS and enterprise modernisation. Every figure below opens the story behind it.
       </p>
 
       {/* Top-level summary metrics */}
       <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3">
         {[
-          { value: "$50M+", label: "Total ROI Delivered" },
-          { value: "$35K+", label: "Avg. Enterprise Renewal" },
-          { value: "$1M+", label: "Annual Procurement Savings" },
-          { value: "70%", label: "Infrastructure Cost Cut" },
+          { value: "$50M+", label: "Total ROI delivered", href: "#build-up" },
+          { value: "~30%", label: "Revenue leakage recovered · Tata Steel", href: "/case-studies/tata-steel" },
+          { value: "68%", label: "Workforce dependency cut · M. N. Dastur", href: "/case-studies/mn-dastur-bim" },
+          { value: "80%", label: "Inventory movement improved · GRP", href: "/case-studies/grp" },
         ].map((stat) => (
-          <div key={stat.label} className="rounded-xl border border-white/10 bg-white/3 p-4 text-center">
-            <div className="text-2xl font-bold text-accent">{stat.value}</div>
-            <div className="text-xs text-slate-400 mt-1">{stat.label}</div>
-          </div>
+          <Link key={stat.label} href={stat.href as Route} className="stat-link rounded-xl border border-white/10 bg-white/3 p-4 text-center">
+            <div className="stat-v text-2xl font-bold text-accent">{stat.value}</div>
+            <div className="text-xs text-slate-400 mt-1">{stat.label} →</div>
+          </Link>
         ))}
       </div>
 
-      {/* ── ENTERPRISE VALUE CREATION ── */}
-      <section className="mt-10 rounded-xl border border-accent/30 bg-accent/5 p-6 md:p-8">
-        <h2 className="text-xl md:text-2xl font-semibold text-accent mb-1">
-          Enterprise Value Creation
-        </h2>
-        <p className="text-sm text-slate-400 mb-6">
-          Revenue and commercial impact from modernising a global enterprise SaaS platform
-        </p>
-
-        {/* Metric highlights */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
-          <div className="rounded-xl border border-white/10 bg-white/5 p-4 text-center">
-            <div className="text-2xl font-bold text-slate-100">$2K–$5K</div>
-            <div className="text-xs text-slate-500 mt-1">Avg. customer renewal before</div>
-          </div>
-          <div className="flex items-center justify-center text-accent font-bold text-2xl">→</div>
-          <div className="rounded-xl border border-accent/40 bg-accent/10 p-4 text-center">
-            <div className="text-2xl font-bold text-accent">$35K+</div>
-            <div className="text-xs text-slate-400 mt-1">Avg. customer renewal after</div>
-          </div>
-        </div>
-
-        <ul className="space-y-3 text-slate-300 text-sm">
-          <li className="flex items-start gap-3">
-            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
-            <span>
-              <strong className="text-slate-100">SMB to enterprise market shift:</strong> enabled
-              entry into large global deals across US, Europe, and Japan — unlocking enterprise
-              contract sizes that were previously out of reach.
-            </span>
-          </li>
-          <li className="flex items-start gap-3">
-            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
-            <span>
-              <strong className="text-slate-100">Consumption-based pricing model:</strong>{" "}
-              introduced profitability tracking per customer and improved deal conversion rates —
-              replacing flat-fee licensing that obscured true margin.
-            </span>
-          </li>
-          <li className="flex items-start gap-3">
-            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
-            <span>
-              <strong className="text-slate-100">Analytics-driven retention:</strong> built
-              product analytics capabilities that improved customer stickiness and gave the
-              customer success team actionable signals before churn.
-            </span>
-          </li>
-          <li className="flex items-start gap-3">
-            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
-            <span>
-              <strong className="text-slate-100">Unlimited scale unlocked:</strong> removed the
-              1,000-user ceiling — enabling enterprise-wide deployments for customers with
-              global, multi-site license estates.
-            </span>
-          </li>
-          <li className="flex items-start gap-3">
-            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
-            <span>
-              <strong className="text-slate-100">Infrastructure cost reduction of 70%:</strong>{" "}
-              migrating to a consumption-based, right-sized cloud architecture reduced Apache
-              infrastructure spend while improving performance and reliability.
-            </span>
-          </li>
-        </ul>
-      </section>
-
       {/* ── MANUFACTURING IMPACT ── */}
-      <section className="mt-6 rounded-xl border border-white/10 p-6 md:p-8">
+      <section className="mt-10 rounded-xl border border-white/10 p-6 md:p-8">
         <h2 className="text-xl md:text-2xl font-semibold text-accent mb-1">
-          Manufacturing & Industrial Impact
+          Manufacturing &amp; Industrial Impact
         </h2>
         <p className="text-sm text-slate-400 mb-5">
-          Operational savings from AI-driven procurement and digital transformation at Gunung Raja Paksi
+          Operational results from Industry 4.0 and digital transformation in steel
         </p>
 
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-5">
           {[
-            { value: "$1M+", label: "Annual savings from AI procurement" },
-            { value: "80%", label: "Inventory movement improvement" },
-            { value: "Months→Days", label: "Procurement cycle reduction" },
-            { value: "~30%", label: "Revenue leakage recovered at Tata Steel" },
+            { value: "~30%", label: "Revenue leakage recovered at Tata Steel", href: "/case-studies/tata-steel" },
+            { value: "20%", label: "Engineering rework reduced at Tata Steel", href: "/case-studies/tata-steel" },
+            { value: "80%", label: "Inventory movement improvement at GRP", href: "/case-studies/grp" },
+            { value: "25+", label: "Departments on one ERP at GRP", href: "/case-studies/grp" },
           ].map((stat) => (
-            <div key={stat.label} className="rounded-xl border border-white/10 bg-white/3 p-3 text-center">
-              <div className="text-xl font-bold text-slate-100">{stat.value}</div>
-              <div className="text-xs text-slate-500 mt-1 leading-tight">{stat.label}</div>
-            </div>
+            <Link key={stat.label} href={stat.href as Route} className="stat-link rounded-xl border border-white/10 bg-white/3 p-3 text-center">
+              <div className="stat-v text-xl font-bold text-slate-100">{stat.value}</div>
+              <div className="text-xs text-slate-500 mt-1 leading-tight">{stat.label} →</div>
+            </Link>
           ))}
         </div>
 
@@ -137,17 +74,17 @@ export default function RoiPage() {
           <li className="flex items-start gap-3">
             <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
             <span>
-              <strong className="text-slate-100">AI-driven scrap procurement:</strong> built
-              predictive ML platform forecasting scrap prices and FX trends — enabling
-              just-in-time sourcing and reducing cost volatility for a major steel producer.
+              <strong className="text-slate-100">AI vision scrap grading:</strong> cameras and AI
+              models grading incoming metal scrap into grades at the scrap yard, replacing grading
+              by eye and saving the company significant money.
             </span>
           </li>
           <li className="flex items-start gap-3">
             <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
             <span>
-              <strong className="text-slate-100">Board-level data governance:</strong> delivered
-              C-suite dashboards unifying finance, HR, production, and maintenance data —
-              enabling data-driven strategic decisions during the company&apos;s IPO transition.
+              <strong className="text-slate-100">Plant to boardroom:</strong> sensor data turned
+              into operational data, fed into MIS and integrated with ERP, then into C-suite
+              dashboards unifying finance, HR, production and maintenance during the IPO transition.
             </span>
           </li>
           <li className="flex items-start gap-3">
@@ -161,6 +98,49 @@ export default function RoiPage() {
         </ul>
       </section>
 
+      {/* ── ENTERPRISE SOFTWARE ── */}
+      <section className="mt-6 rounded-xl border border-white/10 p-6 md:p-8">
+        <h2 className="text-xl md:text-2xl font-semibold text-accent mb-1">
+          Enterprise Software Value
+        </h2>
+        <p className="text-sm text-slate-400 mb-5">
+          What modernising a global enterprise SaaS platform changed for its customers
+        </p>
+        <ul className="space-y-3 text-slate-300 text-sm">
+          <li className="flex items-start gap-3">
+            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
+            <span>
+              <strong className="text-slate-100">Live analytics and BI:</strong> Spark ETL and
+              streaming replaced twice-daily batch reports, with what-if analysis for decisions on
+              live data and plain-language (NLP) questions answered from BI.{" "}
+              <Link href="/case-studies/microservices-reporting-platform" className="text-accent hover:underline">The platform →</Link>
+            </span>
+          </li>
+          <li className="flex items-start gap-3">
+            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
+            <span>
+              <strong className="text-slate-100">SMB to enterprise market shift:</strong> enabled
+              entry into large global deals across US, Europe and Japan.
+            </span>
+          </li>
+          <li className="flex items-start gap-3">
+            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
+            <span>
+              <strong className="text-slate-100">Consumption-based pricing model:</strong>{" "}
+              profitability tracking per customer, replacing flat-fee licensing that obscured true margin.
+            </span>
+          </li>
+          <li className="flex items-start gap-3">
+            <span className="text-accent font-bold mt-0.5 shrink-0">✦</span>
+            <span>
+              <strong className="text-slate-100">HPC analytics:</strong> data from
+              high-performance computing environments brought into analytics and BI, the compute
+              behind chip design and the silicon industry.
+            </span>
+          </li>
+        </ul>
+      </section>
+
       {/* ── PROGRAM AREAS ── */}
       <div className="mt-6 space-y-8">
         <section>
@@ -168,14 +148,11 @@ export default function RoiPage() {
             ROI from Analytics in Manufacturing
           </h2>
           <p className="mt-2 text-slate-300">
-            Predictive analytics for procurement and scrap cost optimization produced tangible
-            material savings and faster plant decisions with traceable KPIs.
+            ERP and plant data joined into one picture, with AI where it pays: grading scrap by
+            camera at the yard, and dashboards that turn plant data into faster decisions with
+            traceable KPIs.{" "}
+            <Link href="/case-studies/manufacturing-analytics-roi" className="text-accent hover:underline">The case study →</Link>
           </p>
-          <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
-            <li>Raw-material spend reduction: <span className="font-semibold">3–8% YoY</span>.</li>
-            <li>Cycle time to approve POs: <span className="font-semibold">30–50% faster</span>.</li>
-            <li>Exception-driven reviews cut manual effort by <span className="font-semibold">25–35%</span>.</li>
-          </ul>
         </section>
 
         <section>
@@ -183,14 +160,11 @@ export default function RoiPage() {
             Reporting Modernization (Monolith → Microservices)
           </h2>
           <p className="mt-2 text-slate-300">
-            Re-architected enterprise reporting using Kafka/Spark and object storage, reducing
-            latency and enabling executive-ready, multi-tenant analytics across regions.
+            Re-architected enterprise reporting using Kafka/Spark and object storage: report
+            latency from hours to near real time, executive-ready multi-tenant analytics across
+            regions, and legacy jobs decommissioned.{" "}
+            <Link href="/case-studies/microservices-reporting-platform" className="text-accent hover:underline">The case study →</Link>
           </p>
-          <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
-            <li>Report latency: hours → minutes (<span className="font-semibold">95%+</span> reduction).</li>
-            <li>Time-to-insight for leadership reviews improved by <span className="font-semibold">2–3×</span>.</li>
-            <li>Decommissioned legacy jobs/licences → OPEX savings of <span className="font-semibold">15–20%</span>.</li>
-          </ul>
         </section>
 
         <section>
@@ -199,7 +173,8 @@ export default function RoiPage() {
           </h2>
           <p className="mt-2 text-slate-300">
             Introduced digital workflows and twins to reduce rework and delays in complex
-            engineering programs, improving schedule adherence and capital efficiency.
+            engineering programs, improving schedule adherence and capital efficiency.{" "}
+            <Link href="/case-studies/tata-steel-digital-engineering" className="text-accent hover:underline">The case study →</Link>
           </p>
           <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
             <li>Design rework reduced by <span className="font-semibold">20–30%</span>.</li>
@@ -214,7 +189,8 @@ export default function RoiPage() {
           </h2>
           <p className="mt-2 text-slate-300">
             Rolled out C-suite analytics with semantic models and governed metrics, standardizing
-            reviews and reducing shadow-IT reporting costs.
+            reviews and reducing shadow-IT reporting costs.{" "}
+            <Link href="/case-studies/executive-dashboards-scale" className="text-accent hover:underline">The case study →</Link>
           </p>
           <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
             <li>KPI standardization across BUs; reduced conflicting numbers by <span className="font-semibold">80%+</span>.</li>
@@ -236,7 +212,7 @@ export default function RoiPage() {
           </ul>
         </section>
 
-        <section>
+        <section id="build-up" className="scroll-mt-24">
           <h2 className="text-xl md:text-2xl font-semibold text-accent">
             How the $50M+ Was Built Up
           </h2>
@@ -261,36 +237,41 @@ export default function RoiPage() {
                     programme: "Enterprise SaaS platform modernisation",
                     period: "2022 – present",
                     type: "Revenue enablement + cost savings",
-                    result: "Avg. customer renewal $2–5K → $35K+; infrastructure cost −70%",
+                    result: "Monolith to microservices; live analytics and BI; SMB to enterprise",
+                    href: "/case-studies/openlm",
                   },
                   {
-                    programme: "AI procurement & analytics, steel manufacturing",
+                    programme: "ERP, AI and analytics, steel manufacturing",
                     period: "2019 – 2022",
                     type: "Cost savings",
-                    result: "$1M+ per year; inventory movement +80%; procurement cycle months → days",
+                    result: "Inventory movement +80%; ERP across 25+ departments; AI vision scrap grading",
+                    href: "/case-studies/grp",
                   },
                   {
                     programme: "Industry 4.0 & digital engineering, Tata Steel",
                     period: "Earlier",
                     type: "Cost avoidance",
                     result: "~30% revenue leakage recovered; engineering rework −20%",
+                    href: "/case-studies/tata-steel",
                   },
                   {
                     programme: "BIM transformation, M. N. Dastur",
                     period: "Earlier",
                     type: "Cost avoidance",
                     result: "32 disciplines moved from 2D drafting to BIM-based virtual engineering",
+                    href: "/case-studies/mn-dastur-bim",
                   },
                   {
                     programme: "Global 3D mapping pipeline, Cadworld / OSIG",
                     period: "2000 – 2005",
                     type: "Cost savings",
                     result: "Team productivity +50% through CAD and photogrammetry automation",
+                    href: "/experience",
                   },
                 ].map((row) => (
                   <tr key={row.programme} className="border-b border-white/8 align-top">
                     <td className="py-3 pr-4">
-                      <div className="text-slate-100">{row.programme}</div>
+                      <Link href={row.href as Route} className="text-slate-100 hover:text-accent underline decoration-accent/30 underline-offset-4">{row.programme} →</Link>
                       <div className="text-xs text-slate-500 mt-0.5">{row.period}</div>
                     </td>
                     <td className="py-3 pr-4 text-slate-400">{row.type}</td>

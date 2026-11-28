@@ -46,7 +46,7 @@ export default function PlatformsBuiltPage() {
             <li>Data cataloging, dataset lineage, and role-based access for governed self-service.</li>
           </ul>
           <p className="mt-2 text-sm text-slate-300">
-            Impact: reduced analytical ETL time by 60–80%, enabled trusted metrics across teams,
+            Impact: much shorter analytical ETL windows, trusted metrics across teams,
             and accelerated dashboard delivery for business stakeholders.
           </p>
         </article>
@@ -106,7 +106,7 @@ export default function PlatformsBuiltPage() {
             <li>Integrated runbook triggers for common incident patterns.</li>
           </ul>
           <p className="mt-2 text-sm text-slate-300">
-            Outcomes: 50% reduction in downtime, 20% reduction in support tickets.
+            Outcomes: less downtime and fewer support tickets.
           </p>
         </article>
 
@@ -196,8 +196,8 @@ export default function PlatformsBuiltPage() {
 
           <h3 className="mt-4 text-lg font-semibold">Results</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Batch ETL windows reduced from 8 hours to ~2 hours.</li>
-            <li>Ad-hoc query performance improved by 60–70%.</li>
+            <li>Batch ETL windows reduced from hours to a fraction of that.</li>
+            <li>Ad-hoc queries markedly faster.</li>
             <li>Enabled reproducible analysis with time-travel queries.</li>
             <li>Storage costs reduced by leveraging compressed Parquet.</li>
           </ul>
@@ -247,13 +247,13 @@ export default function PlatformsBuiltPage() {
 
         <article>
           <h2 className="text-xl font-semibold text-accent">
-            Business Outcomes — Sample Metrics
+            Business Outcomes
           </h2>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Report latency: from ~3–6 hours → 2–5 minutes for core business reports.</li>
-            <li>ETL window shrink: 60–80% reduction in batch processing time (Parquet + Iceberg optimizations).</li>
-            <li>License spend: single-digit % to mid-teens % reduction in wasted SaaS licensing via automated reclamation.</li>
-            <li>MTTR (incidents): decreased by ~40% after observability and runbook automation.</li>
+            <li>Report latency: from hours to minutes for core business reports.</li>
+            <li>ETL windows: much shorter batch processing (Parquet + Iceberg optimizations).</li>
+            <li>License spend: less wasted SaaS licensing via automated reclamation.</li>
+            <li>Incidents: resolved faster after observability and runbook automation.</li>
           </ul>
         </article>
 

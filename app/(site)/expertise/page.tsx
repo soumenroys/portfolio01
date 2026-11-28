@@ -269,11 +269,11 @@ export default function ExpertisePage() {
             },
             {
               headline: "Monolith → microservices SaaS re-architecture at enterprise scale",
-              context: "Re-architected a legacy system into a cloud-native, multi-tenant SaaS platform using Spark, Kafka, and Kubernetes — removing the 1K-user ceiling entirely.",
+              context: "Re-architected a legacy system into a cloud-native, multi-tenant SaaS platform using Spark, Kafka, and Kubernetes — removing the old user ceiling entirely.",
             },
             {
-              headline: "AI-driven procurement intelligence saving $1M+ annually",
-              context: "Built predictive scrap pricing and FX forecasting models that reduced procurement cycles from months to days.",
+              headline: "AI vision scrap grading at a steel plant",
+              context: "Cameras and AI models grading incoming metal scrap into grades at the scrap yard, replacing grading by eye and saving the company significant money.",
             },
             {
               headline: "NLP-based conversational BI interface",
@@ -282,6 +282,14 @@ export default function ExpertisePage() {
             {
               headline: "Real-time streaming analytics replacing twice-daily batch reporting",
               context: "Built a Spark + Kafka streaming platform delivering live insights and improving executive decision-making speed across global enterprise customers.",
+            },
+            {
+              headline: "What-if analysis for live decisions",
+              context: "Scenario analysis on live data, so customers can test a decision in the BI layer before they take it.",
+            },
+            {
+              headline: "Analytics on HPC data",
+              context: "Gathering data from high-performance computing environments into analytics and BI — the compute behind chip design and the silicon industry.",
             },
           ].map((item) => (
             <div

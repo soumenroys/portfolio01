@@ -37,9 +37,7 @@ export default function TeamsLedPage() {
           </h2>
           <p className="mt-2">
             My most concentrated team-building achievement: scaling the engineering and
-            support organisation from{" "}
-            <strong>3 people to 85+ professionals</strong> across 4 product lines in
-            under two years. I designed the hiring strategy, org structure, and operating
+            support organisation <strong>from a small core team</strong> across 4 product lines. I designed the hiring strategy, org structure, and operating
             model from scratch — building squads across product engineering, data platform,
             AI/ML, BI, DevOps, and customer support. The team achieved{" "}
             <strong>GEM certification</strong> for government contracts and delivered daily

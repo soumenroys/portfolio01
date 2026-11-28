@@ -25,7 +25,7 @@ export default function Page() {
         </h1>
         <p className="text-slate-300 leading-7">
           At GRP, Indonesia’s largest private steelmaker, I spearheaded an enterprise-wide analytics and Industry 4.0 transformation —
-          integrating ERP + plant data, predictive procurement, and executive dashboards to deliver measurable ROI and
+          integrating ERP + plant data, AI vision at the scrap yard, and executive dashboards to deliver measurable ROI and
           modernize legacy workflows.
         </p>
       </header>
@@ -35,24 +35,24 @@ export default function Page() {
         <h2 className="text-2xl font-semibold">My Contributions</h2>
         <ul className="list-disc space-y-3 pl-6 text-slate-200 leading-7">
           <li>
-            <strong>ERP & Plant Data Integration:</strong> Unified fragmented ERP, plant historians, vendor feeds, and
-            price indices into a governed data backbone with audit trails and lineage.
+            <strong>ERP & Plant Data Integration:</strong> Turned sensor data into operational data, fed it into MIS and
+            unified it with ERP and plant historians in a governed data backbone with audit trails and lineage.
           </li>
           <li>
-            <strong>Predictive Procurement:</strong> Developed ML models to forecast scrap/raw material price movements,
-            enabling buyers to time purchases optimally and reduce cost volatility.
+            <strong>AI Vision Scrap Grading:</strong> Cameras and AI models at the metal scrap yard grade incoming scrap
+            into grades, replacing grading by eye and saving the company significant money.
           </li>
           <li>
-            <strong>Executive Dashboards:</strong> Delivered semantic BI models (Power BI / QuickSight) with standardized KPIs across procurement, production, and finance; implemented row-level security (RLS).
+            <strong>Executive Dashboards:</strong> Delivered semantic BI models (Power BI / QuickSight) with standardized KPIs across production, operations and finance; implemented row-level security (RLS).
           </li>
           <li>
-            <strong>Industry 4.0 Transformation:</strong> Re-engineered legacy procurement and production workflows into automated,
+            <strong>Industry 4.0 Transformation:</strong> Re-engineered legacy production and inventory workflows into automated,
             IoT- and data-driven processes. Introduced predictive maintenance, real-time monitoring, and digital twins to
             shift GRP’s operating model from reactive to proactive.
           </li>
           <li>
             <strong>Governance & Change Management:</strong> Established KPI governance, standardized reporting hierarchies, and
-            trained buyers, operations staff, and finance leaders — moving the org from static reports to weekly executive reviews.
+            trained operations staff, plant teams and finance leaders — moving the org from static reports to weekly executive reviews.
           </li>
         </ul>
       </section>
@@ -61,14 +61,14 @@ export default function Page() {
       <section className="grid gap-6 md:grid-cols-2">
         <Card title="Context">
           <p className="leading-7 text-slate-200">
-            Volatile scrap/raw material prices, siloed ERP vs. plant data, and manual reporting slowed decisions and
-            increased procurement costs. Legacy workflows lacked predictive insight or automation.
+            Siloed ERP vs. plant data, scrap graded by eye, and manual reporting slowed decisions and
+            raised costs. Legacy workflows lacked predictive insight or automation.
           </p>
         </Card>
         <Card title="Mission">
           <p className="leading-7 text-slate-200">
-            Establish a governed analytics & Industry 4.0 foundation — integrating ERP + plant data, enabling predictive
-            procurement, automating workflows, and providing trusted KPIs through executive dashboards.
+            Establish a governed analytics & Industry 4.0 foundation — integrating ERP + plant data, bringing AI
+            to the scrap yard, automating workflows, and providing trusted KPIs through executive dashboards.
           </p>
         </Card>
       </section>
@@ -77,14 +77,14 @@ export default function Page() {
       <section className="space-y-6 rounded-xl border border-white/10 bg-white/5 p-6">
         <h2 className="text-2xl font-semibold">Architecture Overview</h2>
         <p className="leading-7 text-slate-200">
-          ERP + plant historian + vendor feeds → curated data warehouse → feature store for procurement →
-          predictive ML models → Industry 4.0 workflows → governed BI dashboards.
+          Sensors + plant historian → MIS + ERP → curated data warehouse → ML models (including AI vision grading at the
+          scrap yard) → Industry 4.0 workflows → governed BI dashboards.
         </p>
 
         <FigureWide
           src="/images/case-studies/manufacturing-analytics-roi/architecture.png"
-          alt="GRP analytics and Industry 4.0 architecture"
-          caption="Integrated ERP + plant + external feeds → predictive models + Industry 4.0 automation → governed BI dashboards"
+          alt="Scrap supply chain digitised end to end in ERP"
+          caption="The scrap supply chain digitised end to end in ERP: contract and order, shipment, customs, weighbridge and goods receipt"
         />
       </section>
 
@@ -92,23 +92,9 @@ export default function Page() {
       <section className="space-y-6 rounded-xl border border-white/10 bg-white/5 p-6">
         <h2 className="text-2xl font-semibold">Executive & Operations Dashboards</h2>
         <p className="leading-7 text-slate-200">
-          Role-based dashboards for procurement, operations, and finance — enabling a shift from reactive to predictive,
+          Role-based dashboards for operations and finance — enabling a shift from reactive to predictive,
           and aligning all functions on governed KPIs.
         </p>
-
-        {/* Row 1 */}
-        <div className="grid gap-6 md:grid-cols-2">
-          <Figure
-            src="/images/case-studies/manufacturing-analytics-roi/bi/procurement-overview.png"
-            alt="Procurement overview"
-            caption="Spend analysis, supplier performance, and buy-window recommendations"
-          />
-          <Figure
-            src="/images/case-studies/manufacturing-analytics-roi/bi/price-forecast.png"
-            alt="Price forecast"
-            caption="Forecasted scrap/raw material prices with confidence intervals"
-          />
-        </div>
 
         {/* Row 2 */}
         <div className="grid gap-6 md:grid-cols-2">
@@ -130,7 +116,7 @@ export default function Page() {
         <h2 className="text-2xl font-semibold">Results</h2>
         <ul className="list-disc space-y-2 pl-6 text-slate-200 leading-7">
           <li>
-            <strong>Procurement ROI:</strong> Optimized material purchase timing, reducing volatility and emergency buys.
+            <strong>Scrap grading ROI:</strong> Consistent, camera-based grading of incoming scrap, saving the company significant money.
           </li>
           <li>
             <strong>Operational Efficiency:</strong> Weekly decision cadence established around trusted KPIs.

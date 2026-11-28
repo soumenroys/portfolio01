@@ -113,7 +113,7 @@ export default function TalksPage() {
             },
             {
               topic: "Global Team Scaling for SaaS",
-              desc: "Building engineering teams from 3 to 85+ across geographies — hiring strategy, culture, and operating model for fast-growth SaaS companies.",
+              desc: "Building engineering teams across geographies — hiring strategy, culture, and operating model for fast-growth SaaS companies.",
             },
           ].map((item) => (
             <div key={item.topic} className="rounded-xl border border-white/10 bg-white/3 p-4">

@@ -1,5 +1,7 @@
 // /app/transformations/page.tsx
 import type { Metadata } from "next";
+import Link from "next/link";
+import type { Route } from "next";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
@@ -20,24 +22,36 @@ const transformations = [
     company: "OpenLM",
     period: "2022–Present",
     context: "Legacy monolith with a 1,000-user ceiling serving SMB customers.",
-    outcome: "Microservices-based, cloud-native SaaS platform — unlimited scale, enterprise market entry, ARR per customer up from $2K–$5K to $35K+.",
+    outcome: "Microservices-based, cloud-native SaaS platform — scale without the old ceiling, releases from yearly to daily, and entry into the enterprise market.",
     tags: ["SaaS", "Microservices", "Kafka", "Spark", "AI"],
+    href: "/case-studies/openlm",
   },
   {
     title: "Real-Time Analytics Platform",
     company: "OpenLM",
     period: "2022–Present",
     context: "Twice-daily batch reporting with no real-time visibility for customers.",
-    outcome: "Streaming analytics platform delivering live insights — improved decision speed and customer adoption.",
-    tags: ["Streaming", "Kafka", "Spark", "BI"],
+    outcome: "Spark ETL and streaming feeding live analytics and BI, with what-if analysis so customers can test a decision on live data before they take it.",
+    tags: ["Streaming", "Kafka", "Spark", "BI", "What-if"],
+    href: "/case-studies/microservices-reporting-platform",
   },
   {
     title: "NLP-Based Conversational BI Interface",
     company: "OpenLM",
     period: "2023–Present",
     context: "Complex BI requiring analyst expertise to query — limiting self-service adoption.",
-    outcome: "NLP/MCP reporting interface converting BI queries into plain language — improved usability and reduced support overhead.",
+    outcome: "NLP/MCP reporting interface: people ask in their own words and get answers straight from analytics and BI — improved usability and reduced support overhead.",
     tags: ["NLP", "LLM", "Product Innovation"],
+    href: "/platforms-built",
+  },
+  {
+    title: "Analytics on HPC Data",
+    company: "OpenLM",
+    period: "Recent",
+    context: "High-performance computing environments, the compute behind chip design, produce usage data that rarely reaches analytics.",
+    outcome: "Gathering HPC data into analytics and BI, ready for the growth of chip design and the silicon industry.",
+    tags: ["HPC", "Analytics", "BI", "Semiconductors"],
+    href: "/case-studies/openlm",
   },
   {
     title: "Enterprise Digital Backbone (IPO Transition)",
@@ -46,15 +60,16 @@ const transformations = [
     context: "50-year-old steel plant preparing for public listing with fragmented, siloed data across departments.",
     outcome: "ERP re-architected across 25+ departments; unified C-suite dashboards enabled data-driven strategic decisions during IPO.",
     tags: ["ERP", "BI", "Industry 4.0", "IPO"],
+    href: "/case-studies/grp",
   },
   {
-    title: "AI-Driven Procurement Intelligence",
+    title: "AI Vision Scrap Grading",
     company: "Gunung Raja Paksi, Indonesia",
     period: "2019–2022",
-    context: "Manual procurement with high cost volatility and months-long decision cycles.",
-    outcome: "$1M+ annual savings — predictive scrap pricing and FX forecasting reduced procurement cycle from months to days.",
-    tags: ["AI/ML", "Procurement", "Predictive Analytics"],
-  },
+    context: "Incoming metal scrap graded by eye at the scrap yard — slow, inconsistent and costly.",
+    outcome: "Cameras and AI models grading scrap into grades at the yard, saving the company significant money.",
+    tags: ["AI/ML", "Computer Vision", "Manufacturing"],
+    href: "/case-studies/grp",
   {
     title: "Inventory & Asset Digitalization",
     company: "Gunung Raja Paksi, Indonesia",
@@ -62,6 +77,7 @@ const transformations = [
     context: "Manual inventory reconciliation with poor stock visibility across the plant.",
     outcome: "80% improvement in inventory movement — QR-code tracking and mobile asset management enabled just-in-time availability.",
     tags: ["IoT", "Mobile", "Operations"],
+    href: "/case-studies/grp",
   },
   {
     title: "Industry 4.0 — Drone & Digital Twin",
@@ -70,6 +86,7 @@ const transformations = [
     context: "Brownfield plant engineering relying on manual surveying over 800+ acres with high rework rates.",
     outcome: "Industry-first drone-based 3D modelling system — recovered ~30% revenue leakage, reduced engineering rework by 20%.",
     tags: ["Drones", "LiDAR", "BIM", "Digital Twin"],
+    href: "/case-studies/tata-steel",
   },
   {
     title: "CAD & Engineering Automation",
@@ -77,7 +94,8 @@ const transformations = [
     period: "2005–2015",
     context: "Manual drafting workflows across multi-discipline engineering teams causing slow delivery cycles.",
     outcome: "Engineering delivery cycles cut by 30%; workforce dependency reduced by 68% through scripted CAD automation.",
-    tags: ["CAD Automation", "BIM", "AutoLISP"],
+    tags: ["CAD Automation", "BIM", "AutoLISP", "DMS"],
+    href: "/case-studies/mn-dastur-bim",
   },
   {
     title: "Satellite + Aerial Photogrammetry Pipeline",
@@ -86,6 +104,7 @@ const transformations = [
     context: "No established pipeline for integrating satellite + aerial imagery for 3D mapping at global scale.",
     outcome: "Built an early satellite + aerial photogrammetry integration feeding Google's 3D mapping data pipeline; productivity improved 50%.",
     tags: ["Photogrammetry", "GIS", "3D Mapping"],
+    href: "/experience",
   },
   {
     title: "Executive Dashboards at Scale",
@@ -94,6 +113,7 @@ const transformations = [
     context: "Siloed reporting, conflicting KPI definitions, and manual deck preparation slowing C-suite decisions.",
     outcome: "Governed semantic models and standardized KPIs — 85%+ monthly active executive adoption within two quarters.",
     tags: ["Power BI", "QuickSight", "Governance", "Executive BI"],
+    href: "/case-studies/executive-dashboards-scale",
   },
 ];
 
@@ -109,14 +129,15 @@ export default function TransformationsPage() {
 
       <ol className="space-y-5">
         {transformations.map((t, i) => (
-          <li key={t.title} className="rounded-xl border border-white/10 p-5 hover:border-white/20 transition">
+          <li key={t.title} className="relative rounded-xl border border-white/10 p-5 hover:border-white/20 transition">
+            <Link href={t.href as Route} className="absolute inset-0 rounded-xl" aria-label={`${t.title}: read the full story`} />
             <div className="flex items-start gap-4">
               <span className="text-2xl font-bold text-accent/40 leading-none mt-0.5 w-6 shrink-0">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <div className="flex-1">
                 <div className="flex flex-wrap items-start justify-between gap-2">
-                  <h2 className="font-semibold text-slate-100">{t.title}</h2>
+                  <h2 className="font-semibold text-slate-100">{t.title} <span className="text-accent text-sm">→</span></h2>
                   <span className="text-xs text-slate-500 shrink-0">{t.period}</span>
                 </div>
                 <div className="text-xs text-accent mt-0.5 mb-2">{t.company}</div>

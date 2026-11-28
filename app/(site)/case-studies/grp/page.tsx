@@ -64,15 +64,15 @@ export default function GRPCaseStudy() {
       {/* Metrics banner */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
         {[
-          { value: "$1M+", label: "Annual savings (procurement)" },
-          { value: "80%", label: "Inventory movement improvement" },
-          { value: "Months→Days", label: "Procurement cycle" },
-          { value: "25+", label: "ERP departments re-architected" },
+          { value: "80%", label: "Inventory movement improvement", href: "#impact" },
+          { value: "25+", label: "ERP departments re-architected", href: "#impact" },
+          { value: "AI vision", label: "Scrap graded by camera", href: "#scrap" },
+          { value: "IPO", label: "Transition to a public company", href: "#impact" },
         ].map((s) => (
-          <div key={s.label} className="rounded-xl border border-white/10 bg-white/3 p-3 text-center">
-            <div className="text-lg font-bold text-accent">{s.value}</div>
-            <div className="text-xs text-slate-400 mt-1">{s.label}</div>
-          </div>
+          <a key={s.label} href={s.href} className="stat-link rounded-xl border border-white/10 bg-white/3 p-3 text-center">
+            <div className="stat-v text-lg font-bold text-accent">{s.value}</div>
+            <div className="text-xs text-slate-400 mt-1">{s.label} →</div>
+          </a>
         ))}
       </div>
 
@@ -81,7 +81,7 @@ export default function GRPCaseStudy() {
         I led the digital transformation of Gunung Raja Paksi — Indonesia&apos;s largest privately-owned
         steelmaker — during one of the most consequential periods in its history: its transition from a
         private company to a publicly listed entity. The mandate covered ERP modernization across 25+
-        departments, AI-driven procurement intelligence, C-suite analytics, and operational digitalization
+        departments, AI vision at the scrap yard, C-suite analytics, and operational digitalization
         — all while keeping a 50-year-old steel plant running at full capacity.
       </p>
 
@@ -101,6 +101,12 @@ export default function GRPCaseStudy() {
             </li>
             <li>
               <strong>Data platform & integrations:</strong> built ingestion pipelines from PLCs/SCADA to a central lake, enabling near-real-time analytics and reporting.
+            </li>
+            <li id="scrap" className="scroll-mt-24">
+              <strong>AI vision scrap grading:</strong> cameras and AI models at the metal scrap yard grade incoming scrap into grades, replacing grading by eye and saving the company significant money.
+            </li>
+            <li>
+              <strong>Sensor to MIS to ERP:</strong> sensor data turned into operational data, fed into MIS and integrated with ERP, so plant and business ran on the same numbers.
             </li>
             <li>
               <strong>Change management & capability building:</strong> trained plant teams on new dashboards, SOPs and decision workflows to ensure adoption.
@@ -152,16 +158,12 @@ export default function GRPCaseStudy() {
         </article>
 
         {/* Impact & Outcomes */}
-        <article>
+        <article id="impact" className="scroll-mt-24">
           <h2 className="text-xl md:text-2xl font-semibold text-accent">Business Impact</h2>
           <ul className="list-disc pl-6 mt-2 space-y-2 text-sm">
             <li>
-              <strong className="text-slate-200">$1M+ annual savings</strong> from AI-driven procurement
-              intelligence — predictive scrap pricing and FX trend forecasting enabling optimal sourcing decisions.
-            </li>
-            <li>
-              <strong className="text-slate-200">Procurement cycle: months → days</strong> — automated workflows
-              and real-time supplier intelligence collapsed decision time across the procurement chain.
+              <strong className="text-slate-200">AI vision scrap grading</strong> — consistent, camera-based
+              grading of incoming scrap at the yard, saving the company significant money.
             </li>
             <li>
               <strong className="text-slate-200">Inventory movement improved 80%</strong> — QR-code tracking,
@@ -176,8 +178,8 @@ export default function GRPCaseStudy() {
               dashboards delivered data-driven strategic decisions during the IPO transition process.
             </li>
             <li>
-              <strong className="text-slate-200">Operational transparency at scale</strong> — real-time scrap
-              cost dashboards and location-aware sourcing guidance reduced procurement cost volatility.
+              <strong className="text-slate-200">Operational transparency at scale</strong> — real-time
+              dashboards for production, quality, maintenance and scrap across the plant.
             </li>
           </ul>
         </article>
@@ -194,7 +196,7 @@ export default function GRPCaseStudy() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-black hover:bg-accent/90 transition"
+            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-accent-ink hover:bg-accent/90 transition"
           >
             Explore how Industry 4.0 modernization can improve plant performance →
           </Link>

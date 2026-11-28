@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Tata Steel Digital Engineering | Soumen Roy",
     url: canonical("/case-studies/tata-steel-digital-engineering"),
+    images: [{ url: "/og?title=Tata+Steel+Digital+Engineering&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

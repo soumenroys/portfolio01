@@ -47,7 +47,7 @@ export default function TataSteelCaseStudy() {
   ];
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "Tata Steel", href: "/case-studies/tata-steel" }]} />
       {/* Back to Case Studies */}
       <Link href="/case-studies" className="text-sm underline hover:text-accent mb-6 inline-block">
@@ -74,6 +74,7 @@ export default function TataSteelCaseStudy() {
           <ul className="list-disc pl-6 mt-2 space-y-2 text-sm">
             <li>🚁 Pioneered Tata Steel’s first drone-based 3D modelling system for brownfield expansion and maintenance projects.</li>
             <li>🗺 Implemented GIS, BIM, and photogrammetry workflows to unify design, execution, and operations data.</li>
+            <li>📷 Flew drone cameras over the live works and turned the imagery into a 3D model of the plant, the base of its digital twin.</li>
             <li>🔦 Introduced LiDAR scanning technology for rapid structural modelling and inspection.</li>
             <li>📉 Achieved a 20% reduction in engineering rework and turnaround time through digital workflows and automation.</li>
             <li>🛠 Developed CAD automation tools (AutoLISP) for rapid drafting and improved design productivity.</li>
@@ -93,14 +94,14 @@ export default function TataSteelCaseStudy() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-black hover:bg-accent/90 transition"
+            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-accent-ink hover:bg-accent/90 transition"
           >
             Explore how Industry 4.0 engineering workflows can modernize your operations →
           </Link>
 
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg border border-accent px-5 py-2 text-sm font-medium text-accent hover:bg-accent hover:text-white transition"
+            className="inline-flex items-center rounded-lg border border-accent px-5 py-2 text-sm font-medium text-accent hover:bg-accent hover:text-accent-ink transition"
           >
             Book a 20-min Intro
           </Link>

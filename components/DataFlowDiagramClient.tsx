@@ -211,7 +211,7 @@ export default function DataFlowDiagramClient() {
           Click the diagram to expand. Hover a block to highlight it.
         </figcaption>
 
-        <div className="mt-3 mx-auto max-w-3xl text-sm">
+        <div className="mt-3 mx-auto max-w-5xl text-sm">
           <AnimatePresence>
             {hover ? (
               <motion.div

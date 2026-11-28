@@ -1,5 +1,6 @@
 // /app/teams-led/page.tsx
 import type { Metadata } from "next";
+import FigureLinks from "@/components/FigureLinks";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
@@ -11,12 +12,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Global Teams Led | Soumen Roy",
     url: canonical("/teams-led"),
+    images: [{ url: "/og?title=Global+Teams+Led&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 
 export default function TeamsLedPage() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Global Teams Led", href: "/teams-led" }]} />
       <h1 className="text-3xl font-bold mb-6 text-accent">200+ Professionals Led</h1>
 
@@ -30,6 +32,15 @@ export default function TeamsLedPage() {
         were non-negotiable.
       </p>
 
+      <FigureLinks
+        items={[
+          { value: "30", label: "Photogrammetry team at Cadworld", href: "/experience" },
+          { value: "32", label: "Engineering disciplines at M. N. Dastur", href: "/case-studies/mn-dastur-bim" },
+          { value: "25+", label: "Departments on one ERP at GRP", href: "/case-studies/grp" },
+          { value: "4", label: "Product lines in enterprise SaaS", href: "/case-studies/openlm" },
+        ]}
+      />
+
       <div className="space-y-8 text-slate-400">
         <div>
           <h2 className="text-xl font-semibold text-accent">
@@ -37,9 +48,7 @@ export default function TeamsLedPage() {
           </h2>
           <p className="mt-2">
             My most concentrated team-building achievement: scaling the engineering and
-            support organisation from{" "}
-            <strong>3 people to 85+ professionals</strong> across 4 product lines in
-            under two years. I designed the hiring strategy, org structure, and operating
+            support organisation <strong>from a small core team</strong> across 4 product lines. I designed the hiring strategy, org structure, and operating
             model from scratch — building squads across product engineering, data platform,
             AI/ML, BI, DevOps, and customer support. The team achieved{" "}
             <strong>GEM certification</strong> for government contracts and delivered daily

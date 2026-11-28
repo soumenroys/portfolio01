@@ -16,7 +16,7 @@ import {
 } from "@/lib/constants";
 
 export default function PublicationsPage() {
-  const coverSrc = "/images/publications/mastering-3d-plant-engineering-cover.png";
+  const coverSrc = "/images/publications/mastering-3d-plant-engineering-cover.webp";
   const avatarSrc = "/images/avatar.jpg";
 
   // local state to detect avatar load failure and show initials fallback
@@ -39,13 +39,25 @@ export default function PublicationsPage() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <header className="flex flex-col md:flex-row items-start gap-6 mb-6">
+        <a
+          href="https://www.3dplantengineering.com"
+          target="_blank"
+          rel="noreferrer"
+          className="book-cover-link"
+          title="Open the book's website"
+        >
           <img
-          src={coverSrc}
-          alt="Mastering 3D Plant Engineering — book cover"
-          className="w-48 rounded-lg border border-white/10 shadow-md"
-        />
+            src={coverSrc}
+            width={600}
+            height={828}
+            fetchPriority="high"
+            alt="Mastering 3D Plant Engineering — book cover. Opens the book's website."
+            className="w-48 rounded-lg border border-white/10 shadow-md"
+          />
+          <span>Visit the book&apos;s website ↗</span>
+        </a>
 
         <div className="flex-1">
           <h1 className="text-3xl font-bold text-accent">
@@ -65,7 +77,7 @@ export default function PublicationsPage() {
             <div>
               <strong>Book website:</strong>{" "}
               <a
-                href="https://3dplantengineering.com"
+                href="https://www.3dplantengineering.com"
                 target="_blank"
                 rel="noreferrer"
                 className="underline hover:text-accent"
@@ -80,9 +92,25 @@ export default function PublicationsPage() {
               href="https://www.amazon.com/dp/B0F7M239VJ"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
             >
               Buy on Amazon →
+            </a>
+            <a
+              href="https://www.amazon.in/dp/B0F9GXGZ96"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/10 text-sm hover:bg-white/5 transition"
+            >
+              Amazon India →
+            </a>
+            <a
+              href="https://www.3dplantengineering.com/#buy"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/10 text-sm hover:bg-white/5 transition"
+            >
+              All 15 Amazon stores, Flipkart &amp; publisher →
             </a>
 
             {/* Buttons now open the contact/download form modal */}
@@ -221,7 +249,7 @@ export default function PublicationsPage() {
           href="https://www.amazon.com/dp/B0F7M239VJ"
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
         >
           Buy on Amazon →
         </a>

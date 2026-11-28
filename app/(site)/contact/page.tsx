@@ -24,7 +24,7 @@ export default function ContactPage() {
   const requestCallHref = `/contact?download=none#form`; // opens form without download
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <header className="mb-6">
         <h1 className="text-3xl font-bold text-accent">Get in touch</h1>
         <p className="mt-2 text-slate-300">
@@ -104,7 +104,7 @@ export default function ContactPage() {
             <div className="mt-4">
               <Link
                 href={requestCallHref}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
               >
                 Request 20-min intro
               </Link>

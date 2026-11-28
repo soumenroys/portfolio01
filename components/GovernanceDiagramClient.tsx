@@ -146,7 +146,7 @@ export default function GovernanceDiagramClient() {
 
         <figcaption className="text-sm text-slate-400 mt-2 text-center">Click the diagram to expand. Hover blocks to highlight.</figcaption>
 
-        <div className="mt-3 mx-auto max-w-3xl text-sm">
+        <div className="mt-3 mx-auto max-w-5xl text-sm">
           <AnimatePresence>
             {hover ? (
               <motion.div

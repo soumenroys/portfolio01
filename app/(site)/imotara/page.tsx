@@ -9,14 +9,14 @@ import { canonical, site } from "@/lib/seo";
 const IMOTARA_URL = "https://www.imotara.com/";
 
 export const metadata: Metadata = {
-  title: "Imotara — Philanthropic Initiative | Soumen Roy",
+  title: "Imotara — CSR & Philanthropic Initiative | Soumen Roy",
   description:
-    "Imotara is a privacy-first AI emotional wellness companion founded by Soumen Roy — a philanthropic initiative to improve mental health and help younger generations build healthier relationships with technology.",
+    "Imotara is a philanthropic mental-wellness movement started by Soumen Roy — for young minds building a healthier relationship with technology, and for older people looking for trust and company. Free, private, in 22 languages.",
   alternates: { canonical: canonical("/imotara") },
   openGraph: {
-    title: "Imotara — Philanthropic Initiative | Soumen Roy",
+    title: "Imotara — CSR & Philanthropic Initiative | Soumen Roy",
     description:
-      "A privacy-first emotional wellness companion built to counter AI over-reliance and support mental health — especially for Gen Z and Gen Alpha.",
+      "A philanthropic mental-wellness movement for young minds and older hearts — free, private and in 22 languages.",
     url: canonical("/imotara"),
     type: "website",
     images: [{ url: "/og?title=Imotara+Initiative&sub=Emotional+wellness+for+the+next+generation", width: 1200, height: 630 }],
@@ -47,25 +47,6 @@ const designPrinciples = [
   {
     heading: "Offline resilience for underserved communities",
     body: "Core capabilities work without internet connectivity. Local AI fallbacks ensure that a child in a low-connectivity area still has access to emotional support — without their data ever leaving their device.",
-  },
-];
-
-const platformPillars = [
-  {
-    label: "Web Application",
-    detail: "Next.js · Supabase · OpenAI + Gemini fallback · Razorpay (donations)",
-  },
-  {
-    label: "Mobile (iOS & Android)",
-    detail: "React Native · Expo · Offline-first · Voice input & TTS · Push notifications",
-  },
-  {
-    label: "AI Orchestration",
-    detail: "Multilingual emotion analysis · Companion memory · Crisis detection · Response personalisation",
-  },
-  {
-    label: "Privacy Architecture",
-    detail: "Local-first storage · Consent-gated cloud sync · Full data export & deletion · No ad targeting",
   },
 ];
 
@@ -153,7 +134,7 @@ export default function ImotaraPage() {
 
           <div>
             <div className="text-xs font-semibold uppercase tracking-widest text-slate-500 mb-3">
-              Philanthropic Initiative · Founded by Soumen Roy
+              CSR &amp; Philanthropic Initiative · Founded by Soumen Roy
             </div>
             <h1 className="text-3xl font-bold">
               <a
@@ -173,12 +154,13 @@ export default function ImotaraPage() {
           </div>
         </div>
 
-        <p className="mt-6 text-slate-300 max-w-3xl leading-relaxed">
+        <p className="mt-6 text-slate-300 leading-relaxed">
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
-          is a privacy-first AI emotional wellness companion — a philanthropic initiative I
-          founded to address a quiet but growing crisis: the erosion of genuine emotional intelligence
-          and authentic human connection in an age of algorithmic dependency, particularly among
-          children and younger generations.
+          is a CSR and philanthropic mental-wellness movement that I started and continue to carry
+          forward. It answers a quiet but growing crisis: the erosion of genuine emotional
+          intelligence and authentic human connection in an age of algorithmic dependency. For
+          young people, it builds resilience and a healthier relationship with technology. For
+          older people, it is a place of trust and company that eases loneliness.
         </p>
       </header>
 
@@ -227,11 +209,11 @@ export default function ImotaraPage() {
           a place to breathe."
         </p>
         <p className="mt-4 text-slate-300 leading-relaxed">
-          As a technology leader who has spent 28+ years building platforms at scale, I recognised
-          both the technical possibility and the moral responsibility. The same architecture patterns
-          that power enterprise data platforms — local-first storage, privacy by design, scalable
-          multilingual processing — could be turned toward a more fundamental challenge: helping human
-          beings understand themselves.
+          After 28+ years in technology, I recognised both the possibility and the moral
+          responsibility. The principles that matter in serious enterprise work — privacy by design,
+          respect for people's data, reaching people in their own language — could be turned toward
+          a more fundamental challenge: helping human beings understand themselves, and making sure
+          nobody, young or old, has to feel alone with what they feel.
         </p>
       </section>
 
@@ -307,32 +289,6 @@ export default function ImotaraPage() {
         </div>
       </section>
 
-      {/* ── Technical Foundation ─────────────────────────────────────── */}
-      <section className="mb-10">
-        <h2 className="text-2xl font-semibold text-accent">Technical Foundation</h2>
-        <p className="mt-3 text-slate-300 leading-relaxed">
-          <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
-          is engineered with the same standards I apply to enterprise platforms — privacy by
-          design, offline resilience, multi-region scalability, and thoughtful AI orchestration. The
-          architecture separates emotional processing from data storage, ensuring user conversations
-          are never used for training or monetisation.
-        </p>
-        <div className="mt-5 grid sm:grid-cols-2 gap-4">
-          {platformPillars.map((p) => (
-            <a
-              key={p.label}
-              href={IMOTARA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block rounded-xl border border-white/10 bg-white/3 p-4 hover:border-accent/30 hover:bg-white/5 transition-all group"
-            >
-              <div className="font-medium text-slate-200 text-sm mb-1 group-hover:text-accent transition-colors">{p.label} ↗</div>
-              <p className="text-sm text-slate-400 leading-relaxed">{p.detail}</p>
-            </a>
-          ))}
-        </div>
-      </section>
-
       {/* ── Language Reach ───────────────────────────────────────────── */}
       <section className="mb-10">
         <h2 className="text-2xl font-semibold text-accent">
@@ -398,10 +354,10 @@ export default function ImotaraPage() {
         </p>
         <p className="mt-3 text-slate-300 leading-relaxed">
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
-          is my attempt to honour that responsibility — by applying the same engineering
-          rigour and strategic clarity I bring to enterprise transformation, toward a goal that is
-          entirely non-commercial: helping a child find words for what they feel, in the language
-          they speak, on the device they have, wherever they are.
+          is my attempt to honour that responsibility — a movement I started and carry forward,
+          toward a goal that is entirely non-commercial: helping a child find words for what they
+          feel, and giving an older person trust and company, in the language they speak, on the
+          device they have, wherever they are.
         </p>
       </section>
 
@@ -417,7 +373,7 @@ export default function ImotaraPage() {
         <div className="mt-4 flex flex-wrap gap-3">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
           >
             Get in touch
           </Link>

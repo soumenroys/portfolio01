@@ -32,7 +32,7 @@ const studies = [
     href: "/case-studies/tata-steel",
     title: "Tata Steel — Digital Engineering Transformation",
     blurb:
-      "Drones, LiDAR, photogrammetry, GIS, and BIM — reduced rework and accelerated engineering at scale.",
+      "Drone cameras, LiDAR, photogrammetry, GIS and BIM — a 3D model of a live plant, ~30% revenue leakage recovered and rework down 20%.",
     image: "/images/case-studies/tata-steel/drone-survey.png",
   },
   {
@@ -46,28 +46,28 @@ const studies = [
     href: "/case-studies/grp",
     title: "GRP — Manufacturing Modernization & Industry 4.0",
     blurb:
-      "OT/IT convergence, real-time analytics, and predictive insights to improve yield and throughput.",
+      "OT/IT convergence, ERP across 25+ departments, AI vision scrap grading and C-suite dashboards through an IPO.",
     image: "/images/case-studies/grp/plant-overview.png",
   },
   {
     href: "/case-studies/mn-dastur-bim",
     title: "M. N. Dastur — BIM Transformation at Scale",
     blurb:
-      "Converted 50+ years of classical 2D engineering to BIM-based virtual engineering across 32 disciplines.",
+      "Converted 50+ years of classical 2D engineering to BIM-based virtual engineering across 32 disciplines, with one controlled home for drawings and documents (DMS).",
     image: "/images/bim-collaboration.jpg",
   },
   {
     href: "/case-studies/microservices-reporting-platform",
-    title: "Microservices Reporting Platform",
+    title: "Live Analytics & BI Platform",
     blurb:
-      "Monolith re-architected to microservices with Kafka, Spark and S3/MinIO — reporting latency from hours to near-real-time.",
+      "Monolith re-architected to microservices with Spark ETL and streaming — live BI, what-if analysis and plain-language questions, latency from hours to near real time.",
     image: "/images/case-studies/microservices-reporting-platform/architecture.png",
   },
   {
     href: "/case-studies/manufacturing-analytics-roi",
     title: "Manufacturing Analytics ROI",
     blurb:
-      "Predictive analytics for procurement and scrap cost in heavy industry — $1M+ annual savings, procurement cycles from months to days.",
+      "ERP and plant data joined into decisions in heavy industry — AI vision scrap grading, executive dashboards and Industry 4.0 workflows.",
     image: "/images/case-studies/manufacturing-analytics-roi/architecture.png",
   },
   {
@@ -93,7 +93,7 @@ const studies = [
 
 export default function CaseStudies() {
   return (
-    <div className="max-w-5xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }]} />
       <h1 className="text-3xl md:text-4xl font-bold text-accent">Case Studies</h1>
       <p className="mt-3 text-slate-300">

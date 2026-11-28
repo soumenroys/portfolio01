@@ -113,7 +113,7 @@ export default function TalksPage() {
             },
             {
               topic: "Global Team Scaling for SaaS",
-              desc: "Building engineering teams from 3 to 85+ across geographies — hiring strategy, culture, and operating model for fast-growth SaaS companies.",
+              desc: "Building engineering teams across geographies — hiring strategy, culture, and operating model for fast-growth SaaS companies.",
             },
           ].map((item) => (
             <div key={item.topic} className="rounded-xl border border-white/10 bg-white/3 p-4">
@@ -134,7 +134,7 @@ export default function TalksPage() {
         <div className="mt-4 flex gap-3">
           <a
             href="/contact"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
           >
             Request a workshop →
           </a>

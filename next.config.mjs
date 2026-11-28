@@ -44,6 +44,15 @@ const nextConfig = {
         ],
       },
       {
+        // three.js never changes at this path; the home script is cache-busted with ?v=
+        source: "/vendor/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }],
+      },
+      {
+        source: "/home/:path*",
+        headers: [{ key: "Cache-Control", value: "public, max-age=86400, stale-while-revalidate=604800" }],
+      },
+      {
         source: "/og",
         headers: [
           { key: "Cache-Control", value: "public, s-maxage=86400, stale-while-revalidate=3600" },

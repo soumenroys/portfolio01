@@ -25,7 +25,7 @@ export default function Page() {
   return (
     <ArticleShell
       slug={article.slug}
-      closing="I have taken a platform through this move — average customer renewal from $2–5K to $35K+, and most of the work was not in the product."
+      closing="I have taken a platform through this move, and most of the work was not in the product."
     >
       <p>
         Moving upmarket is usually discussed as a go-to-market decision: hire enterprise sellers,

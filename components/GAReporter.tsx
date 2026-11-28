@@ -51,6 +51,32 @@ function sendPageview(url: string) {
   }, 250);
 }
 
+// Visitors who arrive from an AI assistant. GA lists these under referrals
+// anyway, but a named event makes them easy to count in one report
+// (Events → ai_referral, broken down by ai_source).
+const AI_SOURCES: [RegExp, string][] = [
+  [/(^|\.)chatgpt\.com$|(^|\.)chat\.openai\.com$/, "ChatGPT"],
+  [/(^|\.)perplexity\.ai$/, "Perplexity"],
+  [/(^|\.)gemini\.google\.com$|(^|\.)bard\.google\.com$/, "Gemini"],
+  [/(^|\.)copilot\.microsoft\.com$/, "Copilot"],
+  [/(^|\.)claude\.ai$/, "Claude"],
+  [/(^|\.)you\.com$/, "You.com"],
+  [/(^|\.)phind\.com$/, "Phind"],
+  [/(^|\.)deepseek\.com$/, "DeepSeek"],
+  [/(^|\.)meta\.ai$/, "Meta AI"],
+];
+
+function aiSource(): string | null {
+  try {
+    const utm = new URLSearchParams(window.location.search).get("utm_source") || "";
+    for (const [re, name] of AI_SOURCES) if (re.test(utm)) return name;
+    if (!document.referrer) return null;
+    const host = new URL(document.referrer).hostname;
+    for (const [re, name] of AI_SOURCES) if (re.test(host)) return name;
+  } catch {}
+  return null;
+}
+
 export default function GAReporter() {
   const pathname = usePathname();
   const searchParams = useSearchParams();
@@ -62,6 +88,34 @@ export default function GAReporter() {
     const query = searchParams?.toString();
     sendPageview(pathname + (query ? `?${query}` : ""));
   }, [pathname, searchParams]);
+
+  // Once per landing: record an AI-assistant referral, if this was one.
+  useEffect(() => {
+    const src = aiSource();
+    if (!src || !process.env.NEXT_PUBLIC_GA_ID) return;
+    let tries = 0;
+    const t = setInterval(() => {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "ai_referral", { ai_source: src, landing_page: window.location.pathname });
+        clearInterval(t);
+      } else if (++tries > 20) clearInterval(t);
+    }, 250);
+    return () => clearInterval(t);
+  }, []);
+
+  // Once per landing: record an AI-assistant referral, if this was one.
+  useEffect(() => {
+    const src = aiSource();
+    if (!src || !process.env.NEXT_PUBLIC_GA_ID) return;
+    let tries = 0;
+    const t = setInterval(() => {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "ai_referral", { ai_source: src, landing_page: window.location.pathname });
+        clearInterval(t);
+      } else if (++tries > 20) clearInterval(t);
+    }, 250);
+    return () => clearInterval(t);
+  }, []);
 
   return null;
 }

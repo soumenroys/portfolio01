@@ -1,0 +1,1752 @@
+# Soumen Roy: full site text
+
+> Every page of https://soumenroy.com, as plain text, generated from the live pages. Short index: https://soumenroy.com/llms.txt
+
+
+---
+
+## Soumen Roy — AI, SaaS & Enterprise Transformation Leader
+URL: https://soumenroy.com
+
+Soumen Roy Kolkata, India · About me →
+Tata Steel · OpenLM · Gunung Raja Paksi · M. N. Dastur
+
+## I lead the technology that grows the business.
+AI, SaaS & Enterprise Transformation Leader
+“I build digital bridges between engineering and business: simplifying real-world complexity into scalable systems aligned with strategy.”
+I own technology and product strategy end to end: the roadmap reported weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure spend it runs on.
+28+ years across enterprise SaaS, steel manufacturing and industrial engineering, with $50M+ in cumulative measured ROI across 10+ transformation programmes .
+Author Mastering 3D Plant Engineering, Digitalisation & Automation
+Contact
+My career in one snapshot
+
+### 28 years in one plant. Every building is a chapter.
+From satellite maps to steel works to data platforms: each building, machine and glowing dot is a place I worked or a system I built. Tap one to open its story, or press Play the journey and watch it unfold.
+Prefer to read it? The story so far ↓
+drag · scroll · pinch · tap
+Every building is interactive. Click any building, machine or glowing dot to see what I did there.
+An interactive model of my career. Tap or click anything in it for the story behind it.
+The story so far
+
+### Many domains, one thread.
+On paper my career looks like a series of jumps: construction, surveying, mapping, plant engineering, steel, ERP, software. In practice each move took what the last one taught me and carried it one level up, from measuring the ground to modelling it, from modelling a plant to running a business on its data.
+-
+Early career
+
+#### Building and surveying
+Larsen & Toubro ECC · RITES
+It started on the ground: a greenfield refinery under construction at L&T, then irrigation canals at RITES, where survey plotting and automated sluice-gate control cut manual reporting time by about half.
+Carried forward Respect for the site, and the habit of measuring before deciding.
+Read the full story →
+-
+2000 – 2005
+
+#### Mapping from the sky
+Cadworld
+The ground became imagery. I led a 30-member R&D team turning satellite and aerial photographs into 3D maps, on work delivered with OSIG (Canada) that fed Google's 3D mapping data pipeline.
+Carried forward Photogrammetry, GIS, and automating what people used to draw by hand.
+Read the full story →
+-
+2005 – 2015
+
+#### Modelling the plant
+M. N. Dastur
+Maps became plants. I moved an engineering consultancy with 50 years of 2D practice onto BIM across 32 disciplines, cutting the delivery cycle by 30% and workforce dependency by 68%.
+Carried forward Plant engineering in depth, and how to change the way a whole organisation works.
+Read the full story →
+-
+2015 – 2018
+
+#### Making the model live
+Tata Steel
+The model met a working steel plant. Drones, LiDAR and digital twins across 800+ acres of a live brownfield site, an industry first, recovered about 30% of revenue leakage and cut rework by 20%.
+Carried forward Digital twins in operation, and Industry 4.0 on the shop floor.
+Read the full story →
+-
+2019 – 2022
+
+#### Running the business on data
+Gunung Raja Paksi, Indonesia
+From one plant to a whole company. I re-architected ERP across 25+ departments and gave the C-suite unified dashboards as Indonesia's largest private steelmaker prepared for its IPO. Inventory movement improved by 80%.
+Carried forward Enterprise processes, numbers that leadership trusts, and work across countries.
+Read the full story →
+-
+2022 – now
+
+#### Turning data into decisions
+OpenLM
+Now the platform itself: a monolith rebuilt as microservices, Spark streaming that keeps analytics live, what-if analysis, questions asked in plain language and answered from BI, and analytics on high-performance computing data.
+Carried forward Everything before it, running as software at scale.
+Read the full story →
+Along the way I kept learning beside the work: a master's in computer applications, Six Sigma for manufacturing, GIS from ESRI and training in AI and ML. Then I wrote the field down in a book on 3D plant engineering , and outside work I started Imotara , a CSR and philanthropic mental-wellness movement.
+Every chapter made the next one possible. That is the thread.
+0 Enterprise transformations Across heavy industry, SaaS and manufacturing, from pilot to production at scale.
+0 Professionals led Engineers, technologists and business analysts across India, Indonesia and Canada.
+0 Countries of impact India, Indonesia and Canada.
+0 ROI delivered Cumulative, measured across enterprise transformations.
+Data & AI Platforms built Data lakehouses, microservices platforms, streaming pipelines and analytics infrastructure.
+Selected outcomes · drag or swipe
+
+### Work that changed how industry runs
+All case studies →
+Industry 4.0 · Digital twin
+
+#### Drone & digital twin at Tata Steel
+Industry-first drone-based 3D modelling, LiDAR and digital twins across 800+ acres of a live brownfield plant.
+~30% revenue leakage recovered · rework −20% Read case study →
+Engineering · BIM
+
+#### BIM across 32 engineering disciplines
+Moved M. N. Dastur from 50 years of 2D drafting practice onto BIM-based virtual engineering.
+Delivery cycle −30% · workforce dependency −68% Read case study →
+Photogrammetry · GIS · 3D mapping
+
+#### Satellite + aerial photogrammetry pipeline
+Led a 30-member team at Cadworld. An early satellite and aerial imagery pipeline, delivered with OSIG (Canada), fed Google's 3D mapping data pipeline.
+Team productivity +50% Read case study →
+ERP · BI · Industry 4.0 · IPO
+
+#### Enterprise digital backbone for an IPO
+ERP re-architected across 25+ departments and unified C-suite dashboards at Gunung Raja Paksi, Indonesia's largest private steelmaker.
+Inventory movement +80% Read case study →
+Platform architecture · Analytics & BI
+
+#### Live analytics and BI platform
+Enterprise reporting re-architected from monolith to microservices, with Spark ETL and streaming feeding live BI, what-if analysis and plain-language (NLP) questions.
+Latency from hours → near real time Read case study →
+Technology expertise · tap a skill
+
+### Depth across the stack
+Digital twins of live plants, from drone and LiDAR capture to operations.
+See where I did this →
+Explore the stack → How I run a transformation →
+ROI & business impact
+
+### Measured in revenue, cost and speed
+Revenue leakage recovered · Tata Steel ~30%
+Delivery cycle reduced · M. N. Dastur 30%
+Workforce dependency cut · M. N. Dastur 68%
+Inventory movement improved · GRP 80%
+Team productivity gain · Cadworld 50%
+See the numbers →
+Career · drag the dial
+
+### From satellite maps to steel plants
+The book · drag to spin
+
+#### Mastering 3D Plant Engineering, Digitalisation & Automation ↗
+A practical field guide for plant engineers and digital leaders: photogrammetry, BIM, LiDAR, CAD automation and Industry 4.0. Paperback and PDF.
+Buy on Amazon Amazon India All stores · 3dplantengineering.com Publications
+Outside my work · CSR & philanthropic initiative
+
+### Imotara: young minds and older hearts
+বাংলা हिन्दी தமிழ் తెలుగు English Bahasa Español বাংলা
+A mental-wellness movement I started and continue to carry forward. For young people, it builds resilience and a healthier relationship with technology. For older people, it is a place of trust and company that eases loneliness. Free, private, in 22 languages .
+Young minds Older people Free & private
+Visit imotara.com The full story
+Perspectives · tap to preview
+
+### Essays and talks
+Most rewrite proposals I have seen were arguments about code that were really arguments about something else. Read →
+Sitting inside a steelmaker's transition to a public company changes what you consider a metric. Read →
+The pilot works. The rollout does not. Across steel plants in two countries, the failure is almost never the technology. Read →
+Lessons and patterns. International Mapping Conference, Aug 2022. Details →
+Contact
+
+### For board, executive and advisory conversations.
+roysowmen@gmail.com
+Write to me LinkedIn
+
+
+---
+
+## About Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/about
+
+Home / About
+
+## About
+I own technology and product strategy end to end — and I have spent 28+ years doing it on both sides of a line most careers stay on one side of.
+Most technology leaders come from software or from industry. I came from both. I started in civil and plant engineering, spent years turning drawings into models and plants into data, and now run product and platform strategy for enterprise SaaS. That is an unusual seam to sit on, and it is the reason I am useful: I have stood on the shop floor whose problem the software is supposed to solve, and I have owned the P&L consequences of solving it badly.
+
+### The arc
+1997 – 2005
+
+#### Drawing boards, then satellites
+I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.
+2005 – 2018
+
+#### Making 50-year-old engineering firms digital
+At M. N. Dastur I took an organisation with half a century of 2D drafting practice and moved 32 engineering disciplines onto BIM-based virtual engineering. The technology was the easy half. The hard half was persuading engineers with thirty years of judgement in their hands that a model could hold what a drawing held — and giving every drawing and document one controlled home in a document management system. At Tata Steel I flew drone cameras over the works to build a 3D model of the plant, and introduced drone survey, LiDAR and digital twins across 800+ acres of live plant — the first such deployment in that setting — which recovered roughly 30% of revenue leakage and cut engineering rework by a fifth.
+2019 – 2022
+
+#### A steelmaker going public
+Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several,, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.
+2022 – present
+
+#### Rebuilding a SaaS platform, and the business model under it
+I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from yearly to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.
+
+### How I work
+
+#### Technology investment is a business argument
+Every programme I have run had its ROI model agreed with Finance before it started, and reported quarterly after. Not because it is good governance theatre, but because a number nobody agreed to in advance is a number nobody believes afterwards.
+
+#### Execution beats architecture
+I have seen more value destroyed by elegant designs that shipped late than by pragmatic ones that shipped. I bias toward the version that reaches production, then improves.
+
+#### Build the organisation, not just the system
+Platforms outlive the people who build them only if the operating model does too. Hiring, squad structure, on-call, and how decisions get made are architecture by another name.
+
+#### Stay close to the floor
+The reason I can translate between a plant manager and a product team is that I have done work on both sides. I still read the shop-floor problem before I read the dashboard describing it.
+
+### Outside the day job
+I wrote Mastering 3D Plant Engineering, Digitalisation & Automation because the field guide I wanted did not exist — something that treated photogrammetry, BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than as a technology survey.
+Outside my work, I started Imotara , a CSR and philanthropic mental-wellness movement that I continue to carry forward. For young people it builds resilience and a healthier relationship with technology; for older people it is a place of trust and company that eases loneliness. It exists because I think we are building a generation of technology that is very good at capturing attention and very poor at supporting the people giving it. Free, private, and in 22 languages including nine Indian regional ones.
+
+### Education & credentials
+- Master’s in Computer Applications
+- Post Graduate Diploma in Information Technology
+- Diplomas in Civil Engineering and Transport Management
+- PMP · Six Sigma Green Belt
+- Certifications across AI/ML, business intelligence and RPA
+Based in Kolkata, India. Work has spanned India, Indonesia, Canada, the US, Europe and Japan.
+
+### Where to go next
+The detail sits elsewhere: role-by-role scope on Experience , eight programme write-ups under Case Studies , and how the $50M+ figure is composed on ROI .
+Start a conversation
+Keep exploring Experience → 28+ years, role by role Keep exploring Approach → How I run a transformation Keep exploring Expertise → Depth across the stack
+
+
+---
+
+## Transformation Approach | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/approach
+
+Home / About / Approach
+
+## My Approach to Transformation
+Pragmatic, risk-aware, outcome-driven transformation for industrial engineering and data platforms — a playbook I use to convert pilots into sustained business value while keeping operations running.
+
+### Principles I follow
+- Business-first: start with measurable outcomes (cost, throughput, safety, cycle-time) and work backwards to technical scope.
+- Incremental delivery: small, safe pilots that deliver value early and de-risk at every step.
+- Repeatable patterns: build blueprints and reusable components so success can be scaled across sites/regions.
+- Operational ownership: hand over reliable runbooks, dashboards and SRE practices so operations own day-2 support.
+- Data confidence: governed datasets, semantic layers and signed-off KPIs to make executive decisions trustable.
+
+### Phased Delivery — Discovery → Pilot → Scale → Operate
+
+#### 1. Discover (2–4 weeks)
+Rapid fact-finding to map stakeholders, data sources, and constraints. Deliverables:
+- Business impact hypotheses and priority KPIs.
+- Source-of-truth inventory (systems, sensors, files, people).
+- Feasibility & risk map with pragmatic next-step recommendations.
+
+#### 2. Pilot (6–12 weeks)
+Build a focused proof-of-value that demonstrates ROI and informs architecture decisions. Deliverables:
+- Working data pipeline / ingestion to a serving table or semantic view.
+- Operational dashboard with validated KPIs and user acceptance tests.
+- Clear migration & scale plan (costs, infra, team roles).
+
+#### 3. Scale (3–9 months)
+Apply learnings to a broader rollout with hardened platform components and governance. Deliverables:
+- Platform components (governed lakehouse, streaming layer, semantic APIs).
+- Multi-tenant boundary & quota model where required (regions / business units).
+- Automated CI/CD, infra-as-code and templates for rapid project bootstrapping.
+
+#### 4. Operate (ongoing)
+Transfer ownership to operations and product teams with the right tooling and runbooks. Deliverables:
+- Runbooks, SLOs, alerting and on-call playbooks for incident response.
+- Governance cadence (dataset owners, KPI review board, release window policies).
+- Continuous improvement loop: instrumentation + metric-driven backlog prioritisation.
+
+### Example: Data Flow (Interactive)
+Hover layers to highlight them. Click the diagram to open an expanded, interactive view.
+Click the diagram to expand. Hover a block to highlight it. Hover a block to see details. Click the diagram to open an expanded view.
+
+### Example: Governance (Interactive)
+Hover building blocks to focus them. Click to expand the governance diagram.
+Click the diagram to expand. Hover blocks to highlight. Hover a block to see a short description. Click to expand the governance diagram.
+
+### Patterns & Technical Choices
+
+##### Data Platform
+- Open table formats (Iceberg/Delta) on object storage for ACID & time-travel.
+- Parquet columnar files for cost-efficient analytics and compaction strategies.
+- Serving tables / materialized views for executive dashboards to ensure low-latency.
+
+##### Streaming & Integration
+- Event-first ingestion (Kafka or managed pub/sub) for replayability and resiliency.
+- Lightweight edge adapters for OT/PLC systems to avoid plant disruption.
+- Schema evolution patterns & data contracts to prevent downstream breakages.
+
+### Leadership Philosophy
+Technology is only as valuable as the business outcome it enables. Every investment I drive is anchored to a measurable result — cost, speed, quality, or revenue — agreed upfront and tracked rigorously.
+Align technology with business outcomes
+Every platform decision traces back to a KPI. I reject technology for its own sake — if it does not move the needle, it does not get built.
+Build scalable, future-ready platforms
+Foundations matter. I design systems that outlast the immediate project — with governance, observability, and extensibility built in from the start.
+Drive innovation with execution discipline
+Ideas are easy; delivery is hard. I combine ambitious technical vision with milestone-driven execution, keeping teams focused and stakeholders confident.
+Bridge business, operations, and technology
+The best solutions come from understanding the shop floor as well as the boardroom. I translate between these worlds — eliminating the gap that derails most transformations.
+Develop talent, empower decisions
+I build teams that own outcomes, not just tasks. Strong leaders emerge from environments where ownership, accountability, and learning are non-negotiable.
+Practical execution over theoretical design
+A working pilot beats a perfect plan. I favour early value delivery that informs architecture decisions — reducing risk while building organizational confidence.
+
+#### Want a customised transformation plan?
+I prepare bespoke, phased plans aligned to your priorities — from a short discovery to full delivery. Share your challenge and I’ll propose a concrete next step.
+Book a discussion Download the detailed CV
+Keep exploring Expertise → Depth across the stack Keep exploring Contact → Board, executive and advisory Keep exploring Experience → 28+ years, role by role
+
+
+---
+
+## Case Studies | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies
+
+Home / All case studies
+
+## Case Studies
+Selected initiatives that delivered measurable impact — from cost reduction and efficiency gains to enterprise adoption of digital platforms.
+
+#### Tata Steel — Digital Engineering Transformation
+Drone cameras, LiDAR, photogrammetry, GIS and BIM — a 3D model of a live plant, ~30% revenue leakage recovered and rework down 20%.
+
+#### OpenLM — Reporting & License Optimization
+Telemetry, automation, and policy-driven reclamation to cut license waste and improve governance.
+
+#### GRP — Manufacturing Modernization & Industry 4.0
+OT/IT convergence, ERP across 25+ departments, AI vision scrap grading and C-suite dashboards through an IPO.
+
+#### M. N. Dastur — BIM Transformation at Scale
+Converted 50+ years of classical 2D engineering to BIM-based virtual engineering across 32 disciplines, with one controlled home for drawings and documents (DMS).
+
+#### Live Analytics & BI Platform
+Monolith re-architected to microservices with Spark ETL and streaming — live BI, what-if analysis and plain-language questions, latency from hours to near real time.
+
+#### Manufacturing Analytics ROI
+ERP and plant data joined into decisions in heavy industry — AI vision scrap grading, executive dashboards and Industry 4.0 workflows.
+
+#### Executive Dashboards at Scale
+Power BI and QuickSight on governed semantic models — 85%+ monthly active executive adoption and standardised KPIs enterprise-wide.
+
+#### Tata Steel — Digital Engineering at Plant Scale
+Drone inspection, LiDAR/GIS and digital twins applied across live plant operations.
+Keep exploring Tata Steel → Drone, LiDAR and digital twin Keep exploring Tata Steel digital engineering → Engineering digitalisation Keep exploring M. N. Dastur BIM → BIM across 32 disciplines
+
+
+---
+
+## Executive Dashboards at Scale | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/executive-dashboards-scale
+
+Home / Case studies / Executive dashboards at scale
+
+## Executive Dashboards at Scale
+Rolled out governed enterprise dashboards and semantic models to power C-suite decisioning across multiple business units and regions. The program focused on building trusted metrics , repeatable dataset governance, and performant dashboards that executives actually use.
+
+### Context & Challenge
+Large organizations often suffer from multiple versions of the truth: many teams build dashboards against different data extracts and transformation logic. This case targeted a global enterprise effort to replace ad-hoc reports with governed executive dashboards that provide a single source of truth and fast answers for leadership.
+- Multiple BI tools in use (Power BI, QuickSight, legacy Excel-based reporting).
+- Inconsistent KPIs across business units and regions.
+- Long lead times for dashboard requests due to manual dataset preparation.
+- Performance issues — some dashboards took minutes to render, harming adoption.
+
+### Approach
+We used a three-layer approach: governance, semantic modeling, and performance engineering . The work was split into discovery, pilot, and enterprise roll-out phases with clear acceptance criteria at each stage.
+- Discovery: aligned stakeholders on top 10 executive KPIs and source-of-truth datasets.
+- Pilot: built canonical semantic models and a few high-impact dashboards with Power BI/QuickSight connectors.
+- Roll-out: operationalised dataset certification, scheduling, and access controls; established change-control for KPI evolution.
+
+### Solution — What We Built
+Delivered a repeatable pattern for enterprise dashboards that combined governed datasets (served from the data platform), semantic models, and optimized dashboard design.
+- Certified datasets: curated, tested datasets in the data lakehouse (Iceberg/Parquet) exposed via semantic views.
+- Semantic layer: reusable semantic models (calculated measures, hierarchies) that Power BI & QuickSight teams consumed.
+- Performance layer: pre-aggregations and query acceleration (materialized views / serving tables) to ensure sub-second to few-second dashboard loads.
+- Governance: dataset certification process, role-based access, a KPI registry, and a lightweight data contract process for downstream owners.
+- Onboarding & docs: dashboard design patterns, performance checklists, and training for analysts and report authors.
+
+### Representative Tech Stack
+Apache Iceberg / Parquet, Presto/Trino or Spark SQL, materialized serving tables (Redshift/ClickHouse/Postgres), Power BI, AWS QuickSight, dbt or Spark-based transforms, Airflow/GitHub Actions for orchestration, RBAC via IAM/ABAC, and monitoring via Prometheus/Grafana.
+
+### Results & Business Impact
+The program shifted dashboards from being a cost center to a strategic asset — executives began using dashboards daily for decision making.
+- Adoption: executive dashboard usage grew from ad-hoc (sporadic) to daily active use among leadership teams.
+- Trust: certified datasets reduced KPI disputes by >80% in pilot units.
+- Performance: majority of executive dashboards rendered within 2–5 seconds (where previously many took minutes).
+- Delivery speed: average time to deliver a new executive dashboard dropped from weeks to days due to semantic model reuse.
+
+### Sample Metrics
+- Trusted KPI ratio (certified KPIs / requested KPIs): increased to ~90% in rolled-out divisions.
+- Dashboard render time: median reduced to 2–5s for executive views.
+- Time-to-delivery: mean time to create a new certified dashboard reduced by ~60%.
+
+### How we ensured sustainability
+To keep dashboards healthy after rollout, we introduced governance cadence (dataset owners, monthly KPI reviews), automated freshness alerts, and a lightweight SLA for dataset issues. Analysts were empowered with semantic models and a “pattern library” to avoid one-off reports.
+Explore how executive dashboards can accelerate decision-making →
+Keep exploring Live analytics and BI platform → Monolith to microservices Keep exploring OpenLM → Enterprise SaaS platform Keep exploring Tata Steel → Drone, LiDAR and digital twin
+
+
+---
+
+## GRP — Manufacturing Modernization & Industry 4.0 | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/grp
+
+Home / Case studies / Gunung Raja Paksi ← Back to Case Studies
+
+## GRP — Manufacturing Modernization & Industry 4.0
+Jan 2019 – Sept 2022 · Head – Business Process (Indonesia)
+80%
+Inventory movement improvement →
+25+
+ERP departments re-architected →
+AI vision
+Scrap graded by camera →
+IPO
+Transition to a public company →
+I led the digital transformation of Gunung Raja Paksi — Indonesia's largest privately-owned steelmaker — during one of the most consequential periods in its history: its transition from a private company to a publicly listed entity. The mandate covered ERP modernization across 25+ departments, AI vision at the scrap yard, C-suite analytics, and operational digitalization — all while keeping a 50-year-old steel plant running at full capacity.
+
+### Key Contributions
+- Cross-functional program leadership: managed engineering, OT, IT and analytics teams to deliver plant modernization roadmaps.
+- Process digitization & automation: replaced manual handoffs with automated data capture, sequence control and alarm analytics.
+- Real-time operations analytics: designed and rolled out dashboards and alerts for production, quality and maintenance KPIs.
+- Data platform & integrations: built ingestion pipelines from PLCs/SCADA to a central lake, enabling near-real-time analytics and reporting.
+- AI vision scrap grading: cameras and AI models at the metal scrap yard grade incoming scrap into grades, replacing grading by eye and saving the company significant money.
+- Sensor to MIS to ERP: sensor data turned into operational data, fed into MIS and integrated with ERP, so plant and business ran on the same numbers.
+- Change management & capability building: trained plant teams on new dashboards, SOPs and decision workflows to ensure adoption.
+
+### Context & Challenges
+GRP operated multiple brownfield facilities with heterogeneous control systems and fragmented reporting. Key challenges included:
+- Legacy SCADA/PLC systems with inconsistent data models across lines.
+- Lack of near-real-time visibility into yield losses and scrap drivers.
+- Manual quality reconciliation and slow root-cause analysis cycles.
+- Pressure to increase throughput while maintaining product quality and safety.
+
+### Approach
+The program used a phased, risk-managed approach:
+- Phase 1 — Rapid assessment and quick wins (data collection, pilot dashboards).
+- Phase 2 — Stabilize OT integrations (protocol adapters, unified tags, edge buffering).
+- Phase 3 — Central data platform (ingest, storage, near-real-time transforms) and enterprise reporting.
+- Phase 4 — Optimization loops: predictive maintenance, scrap reduction models and operator decision support.
+
+### Solution & Technology
+Delivered an integrated stack combining OT adapters, streaming ingestion, curated serving layer and BI/visualization:
+- Edge adapters & buffering (MQTT / Kafka edge bridges) for reliable PLC/SCADA telemetry.
+- Streaming and batch pipelines (Kafka + Spark/Flink) to produce operational data streams and aggregates.
+- Serving layer (ClickHouse / Postgres) for sub-second KPI queries consumed by dashboards.
+- Model operationalization for scrap prediction and yield optimization (Python ML pipelines).
+- BI & dashboards (Power BI / QuickSight) with governed semantic models for leadership & operations.
+
+### Business Impact
+- AI vision scrap grading — consistent, camera-based grading of incoming scrap at the yard, saving the company significant money.
+- Inventory movement improved 80% — QR-code tracking, mobile asset management, and just-in-time availability eliminated stock bottlenecks.
+- ERP modernized across 25+ departments — unified finance, HR, production, and maintenance data for the first time in the company's history.
+- Board-level data governance enabled — C-suite dashboards delivered data-driven strategic decisions during the IPO transition process.
+- Operational transparency at scale — real-time dashboards for production, quality, maintenance and scrap across the plant.
+
+### Selected Visuals
+Click any image to enlarge.
+Explore how Industry 4.0 modernization can improve plant performance → Book a 20-min Intro
+Keep exploring Manufacturing analytics → ERP and plant data into decisions Keep exploring Executive dashboards at scale → Governed KPIs for the C-suite Keep exploring Live analytics and BI platform → Monolith to microservices
+
+
+---
+
+## Manufacturing Analytics ROI | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/manufacturing-analytics-roi
+
+Home / Case studies / Manufacturing analytics
+
+## Manufacturing Analytics ROI — Gunung Raja Paksi (GRP)
+At GRP, Indonesia’s largest private steelmaker, I spearheaded an enterprise-wide analytics and Industry 4.0 transformation — integrating ERP + plant data, AI vision at the scrap yard, and executive dashboards to deliver measurable ROI and modernize legacy workflows.
+
+### My Contributions
+- ERP & Plant Data Integration: Turned sensor data into operational data, fed it into MIS and unified it with ERP and plant historians in a governed data backbone with audit trails and lineage.
+- AI Vision Scrap Grading: Cameras and AI models at the metal scrap yard grade incoming scrap into grades, replacing grading by eye and saving the company significant money.
+- Executive Dashboards: Delivered semantic BI models (Power BI / QuickSight) with standardized KPIs across production, operations and finance; implemented row-level security (RLS).
+- Industry 4.0 Transformation: Re-engineered legacy production and inventory workflows into automated, IoT- and data-driven processes. Introduced predictive maintenance, real-time monitoring, and digital twins to shift GRP’s operating model from reactive to proactive.
+- Governance & Change Management: Established KPI governance, standardized reporting hierarchies, and trained operations staff, plant teams and finance leaders — moving the org from static reports to weekly executive reviews.
+
+#### Context
+Siloed ERP vs. plant data, scrap graded by eye, and manual reporting slowed decisions and raised costs. Legacy workflows lacked predictive insight or automation.
+
+#### Mission
+Establish a governed analytics & Industry 4.0 foundation — integrating ERP + plant data, bringing AI to the scrap yard, automating workflows, and providing trusted KPIs through executive dashboards.
+
+### Architecture Overview
+Sensors + plant historian → MIS + ERP → curated data warehouse → ML models (including AI vision grading at the scrap yard) → Industry 4.0 workflows → governed BI dashboards.
+The scrap supply chain digitised end to end in ERP: contract and order, shipment, customs, weighbridge and goods receipt
+
+### Executive & Operations Dashboards
+Role-based dashboards for operations and finance — enabling a shift from reactive to predictive, and aligning all functions on governed KPIs.
+Production throughput, quality, and utilization trends Working capital, cost-to-serve, and budget variance tracking
+
+### Results
+- Scrap grading ROI: Consistent, camera-based grading of incoming scrap, saving the company significant money.
+- Operational Efficiency: Weekly decision cadence established around trusted KPIs.
+- Industry 4.0 Adoption: Legacy manual flows upgraded into digital, automated, and predictive workflows, positioning GRP as a modern, competitive steelmaker in Southeast Asia.
+- Executive Alignment: Dashboards and predictive insights became central to C-suite strategy.
+
+### Tech Stack
+Python • SQL • Power BI / QuickSight • Airflow • ERP Connectors • Cloud Data Warehouse • GitHub Actions • Terraform (IaC) • IoT / Industry 4.0 Integrations
+Explore how Industry 4.0 workflows can modernize your operations →
+Keep exploring Executive dashboards at scale → Governed KPIs for the C-suite Keep exploring Live analytics and BI platform → Monolith to microservices Keep exploring OpenLM → Enterprise SaaS platform
+
+
+---
+
+## Microservices Reporting Platform | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/microservices-reporting-platform
+
+Home / Case studies / Live analytics and BI platform
+
+## OpenLM: Microservices Reporting Platform
+As Head of Technology Transformation, I led OpenLM’s shift from a legacy, monolithic reporting system to a modern, event-driven microservices platform — scaling engineering, embedding analytics, and enabling SaaS expansion globally.
+
+### My Contributions
+At OpenLM, I was responsible for transforming the company’s reporting backbone and positioning it for enterprise SaaS growth. My key contributions spanned architecture, engineering leadership, analytics, and business impact:
+- Platform Modernization: Re-architected a batch-driven monolith into a microservices platform with Kafka, Spark, MongoDB, Postgres, and S3/MinIO, enabling real-time analytics and multi-tenancy.
+- Engineering Leadership: Built the Indian engineering organisation across 4 squads. Embedded CI/CD, IaC, and observability as cultural practices, and right-sized cloud infrastructure.
+- Live Data & Decisions: Spark ETL and streaming put live data into analytics and BI. What-if analysis lets customers test a decision on live data before they take it, and NLP lets people ask in their own words and get answers straight from BI.
+- Analytics Transformation: Delivered BI through Power BI, Superset, and embedded QuickSight portals with secure, branded, role-based access. Built self-service analytics for compliance, usage, denials, and cost optimization.
+- Product & Customer Impact: Enabled customers to cut reporting latency from hours to minutes, raise ingestion throughput, and reduce duplicative infra costs through a true multi-tenant model.
+- Strategic Value: Positioned OpenLM as a SaaS-ready SAM provider, opening pathways into contract management, ServiceNow/Monday integrations, and broader software asset optimization.
+
+### Product Dashboards
+Feature hubs and admin views that power OpenLM’s daily operations.
+Feature hubs & admin tools Reporting service shortcuts Process sessions detail
+
+### Architecture Overview
+Agents & Brokers stream data into Kafka; microservices and enrichment persist to MongoDB/Postgres; Spark ETL prepares datasets for reporting and S3/Athena. BI is served via Superset, Power BI, and embedded QuickSight.
+Event-driven architecture enabling real-time analytics and SaaS scale
+
+### BI Reporting
+Executives, compliance managers, and operations teams access actionable insights through dashboards covering cost, usage, denials, compliance, and project performance.
+Cost visibility by package, user, and license type Top features, users, idle time, and denials
+Server status, utilization and denials overview Usage by feature, vendor, server, and time
+Denied users, causes, and feature hotspots Utilization by project, priority and status
+Geo compliance view by user and feature Device usage, blacklist and time by host
+Concurrent usage by feature, server, and hour
+Ask how I’d replicate this for your org →
+Keep exploring OpenLM → Enterprise SaaS platform Keep exploring Tata Steel → Drone, LiDAR and digital twin Keep exploring Tata Steel digital engineering → Engineering digitalisation
+
+
+---
+
+## M. N. Dastur — BIM Transformation at Scale | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/mn-dastur-bim
+
+Home / Case studies / M. N. Dastur BIM ← Back to Case Studies
+
+## M. N. Dastur — BIM Transformation at Scale
+Led a multi-year change program to convert 50+ years of classical, 2D-centric engineering into BIM-based virtual engineering , rolled out across 32 engineering disciplines . Despite strong resistance from senior, experienced engineers, we institutionalized collaborative 3D ways of working, reduced waste, and made clash-free design the default.
+
+### Context & Challenge
+- Legacy processes optimized for 2D drawings, sequential hand-offs, and late discovery of issues.
+- High change-order rates and rework during construction due to coordination gaps.
+- Strong cultural resistance from senior engineers comfortable with historical methods and tools.
+- Fragmented toolchain and data silos; lack of governance for model lifecycle and ownership.
+
+### Key Contributions
+- BIM Playbook & Standards: LOD/LOI, naming, modeling conventions, QA gates, audit checklists.
+- Common Data Environment (CDE): Governed model/file lifecycle, versioning, approvals, and traceability.
+- Document & Drawing Management (DMS): One controlled home for every drawing and engineering document across disciplines — revisions, approvals and issue to site.
+- Discipline Templates & Libraries: Standard families and reusable components to accelerate multi-discipline delivery.
+- Model Coordination: Weekly clash detection, issue tracking, and closure SLAs; 3D review rituals.
+- Change Management: Champions network, role-based training, and “model is the contract” governance.
+- Toolchain & Interoperability: IFC/Navisworks workflows and CAD–BIM bridges; tuned LOD by project stage.
+- Value Tracking & Governance: KPIs (clash counts, rework %, turnaround time) with executive cadence reviews.
+- Scaled Rollout: Pilots → templates → production adoption across 32 disciplines .
+
+### Challenges & How We Overcame Them
+- Cultural resistance: Paired skeptics with champions, side-by-side mentoring, published productivity baselines; recognized early adopters to drive peer influence.
+- Time pressure on live projects: Phased adoption (pilot packages first), clear cut-off dates for 2D handover; protected critical path with gated readiness checks.
+- Data quality & ownership: Model QA gates, RACI for ownership, automated validation scripts, and “no QA, no issue closure” policy.
+- Performance constraints: Standardized workstations, federated models, and level-of-detail tuning to keep sessions performant.
+- Partner alignment: Contractualized 3D reviews, shared viewer exports, and clash-free acceptance criteria with EPCs/contractors.
+
+### BIM Advantages Implemented (at the time)
+- Single Source of Truth: Centralized models/data with controlled access & history.
+- 3D Coordination & Clash Detection: Early detection of structural/MEP/process interferences.
+- Constructability Reviews: Access, sequencing, maintainability validated pre-IFC.
+- Quantity Take-off (QTO): Model-driven quantities for bids and change-impact analysis.
+- 4D Scheduling: Plan vs. actual visualization and site readiness.
+- 5D Costing: Budget visibility tied to scope; earlier surfacing of cost risk.
+- Libraries & Reuse: Standard families/templates accelerated repeatable design.
+- Digital Deliverables: Model-based handover packages enabling operations readiness.
+- Stakeholder Communication: 3D/VR walk-throughs for non-CAD stakeholders and management.
+
+### Business Value Realized
+- Rework reduction: Fewer field clashes/change orders; earlier risk surfacing.
+- Schedule adherence: Improved construction readiness via 4D look-aheads and gated reviews.
+- Cost control: Tighter bids and fewer surprises via QTO/5D and governed changes.
+- Waste reduction: Material savings and lower site disruption through clash-free, constructible designs.
+- Faster decisions: Multi-discipline 3D reviews shortened turnaround for design queries.
+- Scalable collaboration: 32 disciplines coordinated in a shared model space.
+- Talent modernization: Upskilled workforce, improved hiring brand, standardized best practices.
+
+### Selected Visuals
+Click any image to enlarge.
+Explore how BIM modernization can improve project performance → Book a 20-min Intro
+Keep exploring Gunung Raja Paksi → Digital backbone for an IPO Keep exploring Manufacturing analytics → ERP and plant data into decisions Keep exploring Executive dashboards at scale → Governed KPIs for the C-suite
+
+
+---
+
+## OpenLM — SaaS Platform Transformation | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/openlm
+
+Home / Case studies / OpenLM ← Back to Case Studies
+
+## OpenLM — SaaS Platform Transformation
+Sept 2022 – Present · Engineering & Product Leadership
+Microservices
+From a monolith →
+Live BI
+Spark ETL and streaming (was twice-daily batch) →
+What-if
+Decisions tested on live data →
+NLP
+Questions in plain language →
+HPC
+Analytics on HPC data →
+Daily
+Releases (were yearly) →
+I was brought in with a clear mandate: transform OpenLM from a legacy, monolithic license management tool into a scalable, AI-first SaaS platform capable of serving global enterprise customers. Over two years I owned the full scope — product architecture, engineering team scaling, real-time data platform, AI integration, commercial strategy, and global expansion — working directly with the founders and leadership team.
+
+### Strategic Mandate
+OpenLM had a hard user ceiling, a twice-daily batch reporting architecture, and a customer base of SMB accounts. The business needed to move upmarket to win enterprise deals across US, Europe, and Japan — but the platform couldn't support it.
+- Legacy monolith — no multi-tenancy, no horizontal scale, no real-time data.
+- Yearly software releases — too slow for enterprise feature demands.
+- No AI capabilities, no NLP interface, no consumption-based pricing.
+- A small engineering team — insufficient for the scope of transformation needed.
+
+### What I Built
+
+#### SaaS Platform Re-architecture
+- Re-architected the legacy monolith into a microservices-based, cloud-native SaaS platform.
+- Enabled multi-tenant architecture with distributed data using Apache Spark and Kafka.
+- Removed the user ceiling — platform now supports enterprise-scale deployments.
+- Aligned product architecture with a consumption-based SaaS monetization strategy.
+
+#### Real-Time Data, Analytics & BI
+- Spark ETL and streaming that put live data into analytics and BI, replacing the batch-based reporting system.
+- Transitioned from twice-daily reporting to real-time license and usage insights.
+- Heavy data analytics behind live dashboards, with what-if analysis so customers can test a decision on live data before they take it.
+
+#### Analytics on HPC Data
+- Gathering data from high-performance computing (HPC) environments into analytics and BI.
+- The compute behind chip design: ready for the growth of the semiconductor and silicon industry.
+
+#### AI Engineering & DevOps
+- Introduced AI-assisted development, testing, and CI/CD automation.
+- Implemented predictive alerting and anomaly detection across microservices.
+- Release frequency: yearly → daily deployments.
+
+#### NLP-Based Product Innovation
+- Developed an NLP-based MCP reporting interface — people ask in their own words and get answers straight from analytics and BI.
+- Simplified product UX and improved enterprise customer adoption.
+
+#### Multi-Platform BI Ecosystem
+- Delivered a multi-platform BI architecture (Power BI, Superset, QuickSight) for flexibility.
+- Enabled upsell opportunities through analytics-driven value creation for customers.
+
+### Tech Stack
+Apache Spark, Kafka, Airflow · AWS / Azure · Kubernetes, Docker, Swarm · Power BI, Superset, QuickSight · NLP / LLM integration · AI-based monitoring & anomaly detection · CI/CD (GitHub Actions) · Postgres / ClickHouse
+
+### Business Outcomes
+- SMB to enterprise — enabled entry into the enterprise segment across US, Europe, and Japan.
+- An organisation built for scale — engineering and support across 4 product lines with 24×7 global coverage.
+- Right-sized infrastructure — consumption-based architecture eliminated Apache overhead.
+- Releases: yearly → daily — AI-assisted CI/CD.
+- Fewer incidents — AI-based monitoring and anomaly detection.
+- Customer onboarding in near real time — automated provisioning removed manual bottlenecks entirely.
+- GEM certified — unlocked government contract segment, demonstrating enterprise compliance standards.
+
+### Selected Visuals
+Click any image to enlarge.
+Explore how license automation can reduce your SaaS spend → Book a 20-min Intro
+Keep exploring Tata Steel → Drone, LiDAR and digital twin Keep exploring Tata Steel digital engineering → Engineering digitalisation Keep exploring M. N. Dastur BIM → BIM across 32 disciplines
+
+
+---
+
+## Tata Steel — Digital Engineering Transformation | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/tata-steel
+
+Home / Case studies / Tata Steel ← Back to Case Studies
+
+## Tata Steel — Driving Digital Engineering Transformation
+As Senior Manager – Virtual Engineering & Business Process at Tata Steel (2015–2018), I pioneered the adoption of Industry 4.0 technologies across one of India’s largest and most respected steel producers. My work focused on integrating drones, photogrammetry, GIS, BIM, and automation into engineering and plant operations, setting a new benchmark for digital transformation in heavy industry.
+
+### Key Contributions
+- 🚁 Pioneered Tata Steel’s first drone-based 3D modelling system for brownfield expansion and maintenance projects.
+- 🗺 Implemented GIS, BIM, and photogrammetry workflows to unify design, execution, and operations data.
+- 📷 Flew drone cameras over the live works and turned the imagery into a 3D model of the plant, the base of its digital twin.
+- 🔦 Introduced LiDAR scanning technology for rapid structural modelling and inspection.
+- 📉 Achieved a 20% reduction in engineering rework and turnaround time through digital workflows and automation.
+- 🛠 Developed CAD automation tools (AutoLISP) for rapid drafting and improved design productivity.
+- ✅ Applied Industry 4.0 technologies in QA & control systems, enhancing quality, safety, and resilience.
+
+### Selected Visuals
+Click any image to enlarge.
+Explore how Industry 4.0 engineering workflows can modernize your operations → Book a 20-min Intro
+Keep exploring Tata Steel digital engineering → Engineering digitalisation Keep exploring M. N. Dastur BIM → BIM across 32 disciplines Keep exploring Gunung Raja Paksi → Digital backbone for an IPO
+
+
+---
+
+## Tata Steel Digital Engineering | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/case-studies/tata-steel-digital-engineering
+
+Home / Case studies / Tata Steel digital engineering
+
+## Tata Steel — Digital Engineering & Industry 4.0
+At Tata Steel, I led the digital transformation of engineering and inspection workflows — applying drones, 3D modeling, BIM, GIS, and LiDAR to modernize operations, reduce downtime, and establish Industry 4.0 practices across plant and project engineering.
+
+### My Contributions
+- Drone-based Inspection: Introduced UAVs for plant & site inspection, cutting inspection time from weeks to days and improving worker safety.
+- 3D Modeling & BIM: Deployed Building Information Modeling (BIM) and 3D digital twins to re-engineer design and construction workflows.
+- GIS & LiDAR Integration: Implemented geospatial mapping and LiDAR scanning to digitize assets, pipelines, and layouts with centimeter-level accuracy.
+- Industry 4.0 Process Upgrades: Automated legacy engineering flows, enabling predictive maintenance, digital workflows, and real-time decision-making.
+- Engineering Automation: Built reusable automation templates for design, analysis, and reporting — accelerating project delivery and reducing rework.
+
+#### Context
+Traditional inspection and engineering methods were time-consuming, hazardous, and lacked integration. Manual processes slowed projects and limited visibility for leaders.
+
+#### Mission
+Modernize engineering and asset workflows with drones, BIM, GIS, LiDAR, and Industry 4.0, ensuring safer, faster, and smarter decisions at enterprise scale.
+
+### Digital Engineering in Action
+Integrating drones, 3D modeling, and LiDAR enabled digital twins and predictive maintenance workflows, giving Tata Steel a real-time lens into its assets.
+Drone-based plant inspection reducing downtime and improving safety 3D BIM model enabling digital workflows and clash detection
+LiDAR + GIS mapping for high-accuracy asset digitization Digital twin supporting Industry 4.0 workflows and predictive insights
+
+### Results
+- Inspection efficiency: Reduced inspection cycles from weeks to days with UAVs.
+- Safety: Lowered workforce exposure to hazardous environments.
+- Accuracy: Achieved centimeter-level asset mapping with LiDAR & GIS.
+- Speed: Faster project design cycles with reusable automation & 3D BIM workflows.
+- Transformation: Shifted Tata Steel’s engineering model towards Industry 4.0 standards.
+
+### Tech Stack
+Drones (UAVs) • BIM Tools (Revit/Navisworks) • LiDAR • GIS • Python • CAD Automation • Cloud Storage • Digital Twin Platforms • Industry 4.0 Integrations
+Explore how digital engineering can transform your enterprise →
+Keep exploring M. N. Dastur BIM → BIM across 32 disciplines Keep exploring Gunung Raja Paksi → Digital backbone for an IPO Keep exploring Manufacturing analytics → ERP and plant data into decisions
+
+
+---
+
+## Contact — Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/contact
+
+Home / About / Contact
+
+## Get in touch
+I consult on data platforms, Industry 4.0 and transformation programs. Use the form below to share a short brief and I’ll get back within 24–48 hours.
+
+### Direct contact
+Soumen Roy
+AI, SaaS & Enterprise Transformation Leader
+Email roysowmen@gmail.com
+Phone Shared on request — ask via the form
+LinkedIn linkedin.com/in/sowmenroy
+Resume Download CV (PDF)
+Detailed resume Download Detailed CV (PDF)
+References Senior professional references available on request
+
+#### Prefer a quick call?
+If you’d like a short intro call, include preferred time windows and your timezone in the message. I’ll propose a 20-minute slot.
+Request 20-min intro
+
+##### Getting started
+Tell me about your challenge, the outcomes you’re aiming for, and any context that will help me understand your current systems.
+
+### Send a message
+Share your project details or inquiry along with your contact information. I typically respond within 24–48 hours.
+Loading form…
+
+
+---
+
+## Countries of Impact | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/countries
+
+Home / Impact / Countries
+
+## 3 Countries
+My professional journey has extended across India, Indonesia, and Canada , where I have delivered large-scale transformation and digitalization projects in steel, manufacturing, construction, and technology domains.
+India
+Tata Steel, M. N. Dastur, L&T, RITES →
+Indonesia
+Gunung Raja Paksi through its IPO →
+Canada
+Photogrammetry with OSIG →
+3
+Countries, one career →
+
+### 🇮🇳 India
+Led technology and engineering teams at Tata Steel , one of the world’s largest integrated steel plants, as well as at Larsen & Toubro (L&T) , India’s largest construction and engineering conglomerate. Delivered digital transformation projects in ERP integration, automation, and project management systems.
+
+### 🇮🇩 Indonesia
+At Gunung Raja Paksi (GRP) , the largest privately owned steel plant in Indonesia, I led cross-functional teams driving Industry 4.0 adoption . Introduced predictive analytics, IoT-based monitoring, and enterprise dashboards to modernize steel manufacturing processes.
+
+### 🇨🇦 Canada
+Spearheaded the world’s first photogrammetry project with OSIG for Google . This pioneering initiative brought together advanced geospatial mapping and automation, demonstrating the global applicability of Indian-led engineering expertise.
+These cross-border experiences have not only broadened my professional perspective but also enabled me to integrate global best practices into digital transformation journeys across industries.
+Keep exploring Platforms built → Data and AI platforms Keep exploring Transformations → 10+ programmes, pilot to production Keep exploring Teams led → 200+ professionals
+
+
+---
+
+## Experience | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/experience
+
+Home / About / Experience
+
+## Experience
+28+ years delivering engineering automation, data platforms, and enterprise transformations across India, Southeast Asia and Canada.
+28+
+Years of Experience →
+10+
+Enterprise Transformations →
+200+
+People Led →
+3
+Countries — IN · ID · CA →
+
+### The Cross-Domain Advantage
+Most technology leaders operate within one domain — software or industry. My 28+ years span both: from surveying irrigation systems and mapping the earth for Google, to building BIM workflows at one of India's largest engineering firms, to leading Industry 4.0 at Tata Steel, to transforming a steel manufacturer into a publicly listed company, to re-architecting a global SaaS platform serving enterprise customers across US, Europe, and Japan.
+Engineering & Industrial Depth
+Drones, LiDAR, BIM, GIS, digital twins — built and operated at scale, not consulted on.
+Data & AI Platform Leadership
+Real-time analytics, NLP, ML models, streaming pipelines — each tied to measurable outcomes.
+SaaS Strategy & Revenue Alignment
+Product strategy, pricing design, go-to-market, and team scaling aligned with commercial growth.
+Survey & construction
+1997–2000
+→
+GIS & Geospatial
+2000–2005
+→
+Engineering & BIM
+2005–2015
+→
+Industry 4.0 & ERP
+2015–2022
+→
+SaaS, analytics & BI
+2022–Present
+
+### Career Timeline
+Own end-to-end product and technology strategy for a global SaaS platform serving enterprise customers across the US, Europe and Japan, with heavy data analytics and business intelligence at its core.
+Microservices
+From a monolith →
+Live BI
+Spark ETL and streaming →
+What-if + NLP
+Decisions on live data →
+HPC
+Analytics on HPC data →
+
+##### Key Responsibilities
+- › Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from yearly to daily.
+- › Built the data path end to end — Spark ETL and streaming that put live data into analytics and BI instead of twice-daily batch reports.
+- › Live decision-making — what-if analysis on live data, so customers can test a decision before they take it.
+- › Plain-language analytics — NLP that lets people ask questions in their own words and get answers straight from analytics and BI.
+- › HPC analytics — gathering data from high-performance computing environments for analytics and BI, the compute behind chip design and the silicon industry.
+- › Own the commercial model alongside product — introduced consumption-based pricing with per-customer profitability tracking, and moved the customer segment from SMB to enterprise.
+- › Built the organisation across multiple regions, owning hiring, operating model, SRE practice and vendor partnerships.
+- › Report to the CEO, founders and leadership on a weekly cadence — roadmap, transformation progress and business impact, informing decisions on product, expansion, hiring and infrastructure investment.
+- › Set data governance standards — governed semantic models, data contracts and quality SLAs underpinning multi-tenant analytics and ML-enabled license forecasting.
+Owned the digital and data agenda for Indonesia's largest private steelmaker through its transition to a public company — spanning executive reporting, plant operations and enterprise systems.
+80%
+Inventory improvement →
+25+
+Departments integrated →
+AI vision
+Scrap grading →
+IPO
+Transition to a public company →
+
+##### Key Responsibilities
+- › Own the enterprise systems agenda — ERP rollouts across 25+ departments, integrating finance, production and maintenance data into a single consolidated reporting layer.
+- › Establish board-level data governance — C-suite dashboards unifying finance, HR, production and maintenance, giving leadership a common set of numbers during the IPO transition.
+- › Brought AI vision to the scrap yard — cameras and AI models grading incoming metal scrap into grades, replacing manual grading and saving the company significant money.
+- › Connected the plant to the business — sensor data turned into operational data, fed into MIS and integrated with ERP.
+- › Modernise plant operations — mobile asset management and digital inventory flows replacing manual reconciliation, improving inventory movement by 80%.
+- › Set the Industry 4.0 direction for a brownfield steel plant — OT/IT convergence, real-time operational data, and the engineering practices to sustain it.
+Owned the digital engineering agenda at one of India's largest steel producers — bringing drone survey, LiDAR and digital twins into live plant operations across 800+ acres of brownfield site.
+~30%
+Revenue leakage recovered →
+20%
+Engineering rework reduced →
+800+ acres
+Live plant modelled →
+Industry first
+Drone 3D plant modelling →
+
+##### Key Responsibilities
+- › Set the Industry 4.0 direction for plant engineering — drone-based 3D modelling, photogrammetry and LiDAR replacing manual survey across 800+ acres of operating plant.
+- › Flew drone cameras over the live plant and turned the imagery into a 3D model of the works, the base for the digital twin.
+- › Made the data usable rather than merely captured: GIS, BIM and digital twin workflows wired into the engineering and maintenance processes that already governed the site.
+- › Converted pilots into standing practice — the step most Industry 4.0 programmes never complete, and the one that turns a demonstration into ~30% revenue leakage recovered.
+- › Built the CAD automation (AutoLISP) underneath it, so the new workflows reduced drafting effort instead of adding to it.
+Owned the conversion of a firm with 50 years of 2D drafting practice onto BIM-based virtual engineering — 32 disciplines, each with its own conventions and its own senior people to persuade.
+30%
+Delivery cycle reduced →
+68%
+Workforce dependency cut →
+32
+Engineering disciplines →
+
+##### Key Responsibilities
+- › Ran the BIM transformation across 32 engineering disciplines, sequencing by discipline rather than by project so that each group converted with people who had already done it.
+- › Owned the standards and governance that made the models authoritative — without which a BIM rollout produces expensive 3D pictures alongside the drawings that still decide things.
+- › Built the scripted CAD automation that cut delivery cycles by 30% and reduced dependency on scarce specialist capacity by 68%.
+- › Brought in a document management and drawing management system (DMS), so drawings and engineering documents had one controlled home across disciplines.
+- › Led the training and adoption programme, which was the actual constraint: the technology was available years before the practice changed.
+Led photogrammetry production and automation for global mapping clients — including an early integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.
+50%
+Team productivity gain →
+30
+Photogrammetry team led →
+
+##### Key Responsibilities
+- › Led a 30-member photogrammetry team delivering large-scale 3D mapping services to global infrastructure clients.
+- › Built a satellite-imagery + aerial-photography pipeline for high-fidelity 3D mapping at scale, at a time when no established workflow for combining the two existed.
+- › Built AutoLISP and DCL automation tools for civil CAD workflows, improving team productivity by 50%.
+- › Owned end-to-end geospatial production quality: flight path design, aero-triangulation, vector capture, orthophoto generation.
+Early-career engineering and automation work across EPC and infrastructure projects — greenfield refinery execution at L&T, then irrigation automation at RITES.
+
+##### Key Responsibilities
+- › Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.
+- › Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.
+✦ Select International Project
+
+### Photogrammetry — Cadworld / OSIG (Canada)
+Led a photogrammetry programme in partnership with OSIG (Canada) delivering high-fidelity 3D mapping datasets for a global platform. The project established the quality controls, processing pipelines and dataset handoff standards behind that output, which fed Google’s 3D mapping data pipeline.
+- › First integration of satellite imagery + aerial photography for 3D modelling at global scale.
+- › Formalised QA/QC and production SLAs for geospatial datasets delivered to a major technology platform.
+
+#### Want the full CV or project references?
+The detailed CV contains project artifacts, publication references, and contactable client references. Contact me or download the full PDF above.
+Keep exploring Approach → How I run a transformation Keep exploring Expertise → Depth across the stack Keep exploring Contact → Board, executive and advisory
+
+
+---
+
+## Technology Expertise | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/expertise
+
+Home / About / Expertise
+
+## Technology Expertise
+28+ years of hands-on depth across AI, SaaS, data engineering, cloud infrastructure, and industrial systems — always applied to measurable business outcomes rather than technology for its own sake.
+
+### The Cross-Domain Advantage
+Most technology leaders come from either software or engineering. I have led at depth in both — from drone surveying on a 800-acre steel plant to re-architecting a global SaaS platform serving enterprise customers across US, Europe, and Japan. This rare combination means I translate shop-floor realities into scalable software decisions and enterprise software thinking into operational impact — a bridge most organisations struggle to build.
+GIS & Geospatial
+1997–2005
+→ ↓
+Engineering & BIM
+2005–2015
+→ ↓
+Industry 4.0
+2015–2019
+→ ↓
+SaaS & AI
+2019–Present
+
+### Technology Domains
+
+#### Architecture & Platforms
+Designed and delivered cloud-native, multi-tenant SaaS platforms from the ground up — re-architecting legacy monoliths into event-driven microservices with full scalability and governance.
+Microservices Event-Driven Architecture SaaS Platform Design Multi-Tenant Architecture Cloud-Native Systems API Gateway & Service Mesh Domain-Driven Design
+
+#### Data Engineering & AI
+Built real-time streaming analytics pipelines and AI-driven decision systems — transitioning enterprises from batch reporting to live, predictive intelligence at TB scale.
+Apache Spark Apache Kafka Apache Airflow Apache NiFi NLP & Conversational AI Predictive Analytics ML-Based Forecasting LLM Integration (Claude, Gemini, GPT) Anomaly Detection Lakehouse Architecture
+
+#### BI & Analytics
+Delivered executive-grade BI platforms with governed semantic layers and standardized KPIs — enabling C-suite adoption and reducing manual deck preparation by 50–70%.
+Power BI Apache Superset AWS QuickSight Real-Time Dashboards Semantic Layer Design KPI Governance Executive Reporting Self-Service Analytics
+
+#### Cloud & DevOps
+Deployed and operated global cloud infrastructure with full CI/CD automation — increasing release cadence from 1–2 per year to daily deployments and cutting cloud costs by 30%.
+AWS Microsoft Azure Kubernetes Docker CI/CD Pipelines Docker Swarm Infrastructure as Code SRE & Observability AI-Based Monitoring
+
+#### Enterprise Systems
+Re-architected ERP systems across 25+ departments and integrated enterprise platforms to deliver unified data and operational transparency at board level.
+SAP Oracle RPA (UiPath) Power Automate ERP Integration SCM Platforms License Management (SAM) Consumption-Based Pricing Models
+
+#### Engineering & Digital Twin
+Pioneered industry-first digital engineering practices — drone-based 3D modelling, LiDAR, BIM, and digital twins — reducing engineering rework by 20% across large brownfield sites.
+BIM (Revit / AutoCAD) LiDAR & Photogrammetry Drone Survey Systems GIS Platforms Digital Twin AR / VR AutoLISP / VisualLISP CAD Automation Satellite Imagery 3D Plant Modelling
+
+### Certifications & Credentials
+Process Excellence
+Six Sigma Green Belt
+Project Management
+PMP
+Artificial Intelligence
+AI/ML Certifications
+Business Intelligence
+BI & Analytics Certifications
+Automation
+RPA Certifications
+Government Enterprise
+GEM Certified
+
+### Signature Technical Achievements
+✦ Satellite + aerial photogrammetry integration for global 3D mapping
+Led the photogrammetry production team at Cadworld, delivering 3D mapping datasets with OSIG (Canada) that fed Google's 3D mapping data pipeline.
+✦ Industry-first drone-based 3D modelling system at Tata Steel
+Pioneered drone survey and LiDAR workflows across 800+ acres of brownfield plant — reducing planning time and recovering ~30% revenue leakage.
+✦ Monolith → microservices SaaS re-architecture at enterprise scale
+Re-architected a legacy system into a cloud-native, multi-tenant SaaS platform using Spark, Kafka, and Kubernetes — removing the old user ceiling entirely.
+✦ AI vision scrap grading at a steel plant
+Cameras and AI models grading incoming metal scrap into grades at the scrap yard, replacing grading by eye and saving the company significant money.
+✦ NLP-based conversational BI interface
+Developed an MCP reporting layer that converted complex BI queries into natural language — improving product adoption and reducing analyst dependency.
+✦ Real-time streaming analytics replacing twice-daily batch reporting
+Built a Spark + Kafka streaming platform delivering live insights and improving executive decision-making speed across global enterprise customers.
+✦ What-if analysis for live decisions
+Scenario analysis on live data, so customers can test a decision in the BI layer before they take it.
+✦ Analytics on HPC data
+Gathering data from high-performance computing environments into analytics and BI — the compute behind chip design and the silicon industry.
+
+#### Want to discuss a specific technology challenge?
+I work best at the intersection of business strategy and deep technical execution. Share your challenge and I'll tell you how I'd approach it.
+Start a conversation See my approach →
+Keep exploring Contact → Board, executive and advisory Keep exploring Experience → 28+ years, role by role Keep exploring Approach → How I run a transformation
+
+
+---
+
+## Imotara — CSR & Philanthropic Initiative | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/imotara
+
+Home / Perspectives / Imotara CSR & Philanthropic Initiative · Founded by Soumen Roy
+
+## Imotara ↗
+An Emotion-Aware Companion for Human Flourishing
+Imotara is a CSR and philanthropic mental-wellness movement that I started and continue to carry forward. It answers a quiet but growing crisis: the erosion of genuine emotional intelligence and authentic human connection in an age of algorithmic dependency. For young people, it builds resilience and a healthier relationship with technology. For older people, it is a place of trust and company that eases loneliness.
+
+### The Challenge We Must Address
+We have built remarkable AI systems — and in doing so, created a generation that increasingly outsources its inner life to them. Gen Z and Gen Alpha have grown up entirely surrounded by algorithmic content, AI assistants, and social platforms engineered for maximum engagement. The consequence is not just screen addiction — it is a deeper fragility: a reduced capacity to sit with discomfort, name emotions, or navigate difficulty without an external prompt.
+The mental health data is stark. Anxiety, loneliness, and emotional dysregulation among young people are at generational highs — yet the dominant technological response has been to offer more AI, more engagement, more algorithmic mediation. This is the wrong answer. The right answer is technology that teaches humans to need it less.
+That conviction is the foundation of Imotara ↗ .
+
+### Where This Began ↗
+Imotara was not born in a boardroom. It began in a quieter place — in the concern of two mothers, Saswati and Parbati, who noticed what no report card could show: a child smiling less, a door closing faster, a growing silence that didn't have words.
+They didn't want a perfect child. They wanted a safe one. They wished there was a gentle space where feelings could be spoken without fear, without judgement, without turning into a fight. That wish became the seed of this initiative.
+"For Saswati. For Parbati. For every parent who loves deeply — and every child who needs a place to breathe."
+After 28+ years in technology, I recognised both the possibility and the moral responsibility. The principles that matter in serious enterprise work — privacy by design, respect for people's data, reaching people in their own language — could be turned toward a more fundamental challenge: helping human beings understand themselves, and making sure nobody, young or old, has to feel alone with what they feel.
+
+### What Imotara Is ↗
+Imotara is a gentle, emotion-aware companion — designed to listen quietly, reflect softly, and grow with a user's inner world over time. It is available as both a web application ↗ and native mobile apps (iOS and Android). It supports 22 languages with native-script emotion detection, works fully offline for core features, and is built without ads, without engagement manipulation, and without paywalls on essential support.
+Chat & Reflection ↗
+A private, non-judgemental space to express thoughts and feelings. The AI listens, helps users name emotions they may not have words for, and responds with calm, contextual support — not prescriptions or platitudes.
+Emotional History & Patterns ↗
+Users can track emotional patterns over time — building self-awareness through a personal timeline of moods, reflections, and insights. Trends, not diagnoses. Patterns, not labels.
+Daily Growth Prompts ↗
+Guided daily reflection prompts designed for intentional inner work — not viral challenges or social performance. Growth measured privately, for the individual alone.
+Crisis Safety Layer ↗
+Multilingual crisis detection with appropriate escalation paths. Designed with care for younger and vulnerable users who may be in genuine distress — in their own language.
+
+### Design Philosophy ↗
+The principles that govern how Imotara ↗ is built — and what it deliberately refuses to become.
+Calm technology, not addictive technology
+Every interaction is designed to reduce anxiety, not amplify it. No algorithmic feeds, no engagement streaks, no dopamine loops — just a quiet space for reflection and emotional clarity.
+Data sovereignty as a human right
+User data lives locally by default. Cloud sync requires explicit opt-in. Every record can be exported or deleted on demand. Technology that profits from emotional data is technology misaligned with human dignity.
+AI as a scaffold, not a crutch
+Imotara's AI guides users toward self-awareness, not dependency. The goal is to build emotional vocabulary and resilience — so the tool becomes less necessary over time, not more.
+Radical accessibility across languages and borders
+Mental health support should not be a privilege of English speakers. Imotara supports 22 languages — including 9 Indian regional languages — with native-script emotion detection and crisis support.
+Safety-first architecture for vulnerable users
+The platform includes crisis detection, escalation paths, and content moderation designed specifically for younger users who may be experiencing distress and lack the language to ask for help.
+Offline resilience for underserved communities
+Core capabilities work without internet connectivity. Local AI fallbacks ensure that a child in a low-connectivity area still has access to emotional support — without their data ever leaving their device.
+
+### Reaching Across Languages ↗
+Mental health support should not be a privilege of those who speak English. Imotara's ↗ emotion detection, reflection prompts, and crisis support are built natively for 22 languages — with particular depth for Indian regional languages, ensuring that children across the subcontinent can express themselves in the tongue they think and dream in.
+Bengali Hindi Tamil Telugu Kannada Malayalam Gujarati Punjabi Odia Marathi Arabic Chinese Japanese Spanish French German Portuguese Russian Indonesian Hebrew English + more
+
+### A Philanthropic, Not Commercial, Model
+Imotara is deliberately structured to resist the incentives that corrupt most consumer technology. There are no ads. There is no engagement optimisation. The core emotional support experience has no paywall. Donations are strictly optional and never influence what any user can access.
+- No paywall on emotional support. Every core feature — chat, history, reflection prompts, crisis support — is free and ungated.
+- Donations fund reach, not features. Optional contributions help expand language support, maintain offline capabilities, and keep servers running — not unlock premium tiers.
+- No data monetisation, ever. Emotional conversations are the most intimate form of human expression. They are not an asset class.
+- Open to partnerships with schools, NGOs, and mental health organisations who share the mission of making emotional wellness accessible to all young people.
+
+### Why This Matters — Now
+The leaders who built the internet did not fully anticipate the social consequences of algorithmic engagement. We are living with those consequences today — in youth mental health statistics, in declining attention spans, in a generation that finds it harder to be alone with their thoughts than any generation before them.
+Those of us who understand how these systems work — who have built data platforms, designed AI pipelines, and led technology organisations — carry a specific responsibility. We cannot simply build more powerful systems and leave the consequences to be sorted out later. We must also build systems that repair, that restore, that serve human flourishing rather than merely human attention.
+Imotara is my attempt to honour that responsibility — a movement I started and carry forward, toward a goal that is entirely non-commercial: helping a child find words for what they feel, and giving an older person trust and company, in the language they speak, on the device they have, wherever they are.
+
+#### Interested in partnering or learning more?
+If you represent a school, mental health NGO, research institution, or community organisation and want to explore how Imotara ↗ could support the young people in your care — I would be glad to speak with you.
+Get in touch Visit Imotara →
+Keep exploring Before approving a platform rewrite → Keep exploring How OT/IT convergence fails → Keep exploring Change across 32 disciplines →
+
+
+---
+
+## Platforms Built | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/platforms-built
+
+Home / Impact / Platforms built
+
+## Platforms Built — Data & Microservices
+I have architected and delivered end-to-end data platforms and microservice ecosystems that enabled self-service analytics, operational resilience, and measurable business outcomes. These platforms span data lakes, governed semantic layers, real-time event streams, and microservices-based reporting systems for large industrial and SaaS customers.
+
+### Enterprise Data Platform Modernization
+Consolidated siloed on-prem and cloud data into a governed data lake using Apache Iceberg on object storage (Parquet format). The platform provided:
+- ACID-compliant table formats with time-travel and schema evolution (Iceberg).
+- Parquet storage for performant columnar analytics and reduced storage cost.
+- Object storage integration (MinIO / S3 compatible) for cheap, scalable storage.
+- Data cataloging, dataset lineage, and role-based access for governed self-service.
+Impact: much shorter analytical ETL windows, trusted metrics across teams, and accelerated dashboard delivery for business stakeholders.
+
+### Microservices Reporting Platform
+Designed a microservices-first reporting architecture to replace a monolithic reporting stack. Key elements:
+- Event-driven ingestion with Kafka (high-throughput buffering & replayability).
+- Stream processing (Spark/Flink) for near-real-time aggregation and feature extraction.
+- Isolated reporting microservices exposing semantic APIs consumed by BI tools.
+- Multi-tenant design with quota and governance boundaries for each tenant/region.
+Outcome: report latency cut from hours to minutes, elastic scale to handle peak ingestion, and a clear separation between platform and BI layers for faster feature rollout.
+
+### NLP-Based Conversational Analytics Platform
+Built an NLP/MCP reporting interface that converts complex BI queries into plain language — enabling non-technical users to interrogate license and usage data without analyst dependency.
+- LLM integration (Claude, Gemini, GPT) for natural language query parsing.
+- Semantic layer mapping user intent to governed dataset APIs.
+- Context-aware responses with drill-down into underlying data.
+Impact: simplified BI adoption for enterprise customers — reduced onboarding friction and improved product stickiness.
+
+### AI-Based Monitoring & Anomaly Detection Platform
+Implemented predictive alerting and AI-driven anomaly detection across microservices — replacing reactive incident response with proactive intelligence.
+- ML-based baseline modelling for service health metrics.
+- Automated anomaly classification and severity scoring.
+- Integrated runbook triggers for common incident patterns.
+Outcomes: less downtime and fewer support tickets.
+
+### SaaS Activation, License Monitoring & Optimization
+Built SaaS lifecycle services for activation/deactivation, usage telemetry, and license optimization (used within OpenLM product initiatives).
+- Centralized license registry with usage events streamed to analytics.
+- Automation for license provisioning and policy-driven deactivation.
+- Cost dashboards and recommendations to reclaim unused licences.
+Resulted in measurable license cost reduction for customers and improved governance over SaaS spend.
+
+### Operational Observability & CI/CD
+Delivered platform reliability through robust CI/CD pipelines, infra-as-code, and observability stacks:
+- Automated builds, tests, and canary deployments for microservices (GitHub Actions / Jenkins).
+- Logging/metrics tracing (Prometheus + Grafana + OpenTelemetry) for end-to-end visibility.
+- Alerting and runbook integration to reduce MTTR and support SRE workflows.
+Effect: stable rollouts with predictable lead times and a visible reduction in incident durations.
+
+### Governance, Security & Data Contracts
+Implemented governance controls and data contracts to enable safe self-service:
+- Row/column-level access controls and attribute-based access for datasets.
+- Data contracts and schema checks preventing downstream breakages.
+- Secure credentials management and auditing for object stores and service principals.
+This provided the confidence for analytics teams to ship new dashboards without manual gatekeeping.
+
+### Case Study: Migrating to Apache Iceberg + Parquet
+At one of the largest privately owned steel companies in Indonesia, I led the migration of analytics data from traditional relational data stores into a modern data lakehouse architecture based on Apache Iceberg with Parquet as the columnar format. The project required balancing cost, governance, and analytical performance across multiple regions.
+
+#### Objectives
+- Unify siloed departmental data into a central, queryable store.
+- Enable schema evolution without downtime or re-ingestion.
+- Reduce report generation time for management dashboards.
+- Lay a foundation for real-time analytics pipelines.
+
+#### Approach
+- Deployed MinIO for object storage with S3 compatibility.
+- Adopted Apache Iceberg table format for ACID guarantees and time-travel queries.
+- Re-partitioned raw data into Parquet files for efficient scanning.
+- Introduced Spark SQL as the query engine, connected to BI tools (Power BI / QuickSight).
+- Implemented metadata refresh jobs and catalog sync for governance.
+
+#### Results
+- Batch ETL windows reduced from hours to a fraction of that.
+- Ad-hoc queries markedly faster.
+- Enabled reproducible analysis with time-travel queries.
+- Storage costs reduced by leveraging compressed Parquet.
+
+#### Migration Checklist
+- 🔍 Assess current data volume, schema complexity, and retention needs.
+- 📂 Identify landing zone (object storage, MinIO/S3, HDFS).
+- ⚙️ Define partition strategy (by time, region, product, etc.).
+- 🧩 Convert legacy tables to Parquet, validate against queries.
+- 📑 Register tables in Iceberg catalog (Glue/Hive/REST catalog).
+- 🛠️ Update ETL jobs to write to Iceberg instead of RDBMS.
+- 📊 Connect BI tools (Power BI, QuickSight, Superset) to new tables.
+- 🔄 Monitor performance, optimize file sizes, compaction, and caching.
+This case study demonstrated how open formats and modern table management systems can transform traditional industrial analytics into a future-ready lakehouse platform.
+Figure: Migration from legacy RDBMS to Iceberg + Parquet Lakehouse (S3/MinIO).
+
+### Representative Tech Stack
+Kafka, Spark/Flink, Apache Iceberg, Parquet, MinIO / S3, PostgreSQL / ClickHouse, Docker & Kubernetes, Prometheus/Grafana, OpenTelemetry, GitHub Actions / Jenkins, Python, Java, and Node.js.
+
+### Business Outcomes
+- Report latency: from hours to minutes for core business reports.
+- ETL windows: much shorter batch processing (Parquet + Iceberg optimizations).
+- License spend: less wasted SaaS licensing via automated reclamation.
+- Incidents: resolved faster after observability and runbook automation.
+
+### How I work with clients / teams
+I partner with product owners, architects, and operations to translate business outcomes into a phased technical roadmap. Early emphasis is placed on:
+- Clearly defined SLAs and success metrics.
+- Small, deliverable-aligned milestones to show early ROI.
+- Automation and governance that scale without bottlenecks.
+Keep exploring Transformations → 10+ programmes, pilot to production Keep exploring Teams led → 200+ professionals Keep exploring Countries → India, Indonesia and Canada
+
+
+---
+
+## Publications | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/publications
+
+Home / Perspectives / Publications Visit the book's website ↗
+
+## Mastering 3D Plant Engineering, Digitalisation & Automation
+A practical field guide blending plant engineering fundamentals with modern digital workflows — photogrammetry, BIM, LiDAR, CAD automation and Industry 4.0 patterns for engineering teams and digital leaders.
+Author: Soumen Roy
+Role: AI, SaaS & Enterprise Transformation Leader
+Formats: Paperback / PDF
+Book website: 3dplantengineering.com
+Buy on Amazon → Amazon India → All 15 Amazon stores, Flipkart & publisher →
+
+#### Soumen Roy
+AI, SaaS & Enterprise Transformation Leader
+Soumen Roy is an executive technology and transformation leader with 28+ years of experience leading digital engineering, Industry 4.0, and data platform programs for heavy industry and enterprise software. He has led large multi-disciplinary teams, delivered 10+ enterprise transformations and built platforms that reduced analytic lead-times and delivered measurable ROI across India, Indonesia and Canada.
+- Focus areas: photogrammetry & drone surveying, BIM/CAD automation, data platforms (lakehouse), microservices & analytics.
+- Audience: plant engineers, BIM managers, digital leaders and architects looking to modernise brownfield and greenfield projects.
+View all publications Talks & presentations LinkedIn Email the author
+
+### Short Summary
+Mastering 3D Plant Engineering is a hands-on guide for plant engineers, BIM specialists, surveyors and engineering managers who want to convert legacy engineering processes into repeatable, digital-first workflows. The book walks through end-to-end pipelines — from site capture (drones, LiDAR, satellite) to model creation (photogrammetry, BIM) to engineering delivery (CAD automation, semantic layers) and operational integration (digital twins, analytics).
+
+### Detailed Description
+The book combines engineering fundamentals with practical recipes and case studies. It opens with an overview of common plant engineering problems (brownfield complexity, inconsistent as-built documentation, long survey cycles) and then demonstrates how modern data capture and processing eliminate bottlenecks. Chapters include real-world patterns for:
+- Site Capture: drone flight planning, photogrammetry basics, LiDAR capture and satellite imagery integration.
+- Data Processing: image-to-pointcloud workflows, orthophoto generation, pointcloud cleanup, and mesh / DSM production.
+- BIM & CAD Integration: translating pointclouds into Revit / AutoCAD assets, model cleanup, and maintaining coordinate systems.
+- Automation: AutoLISP and script-driven CAD automation to accelerate drafting, reduce errors, and standardize deliverables.
+- Digital Twin & Analytics: building a semantic layer, linking model attributes to operational KPIs and integrating with analytics pipelines.
+- Governance & Scale: QA/QC checklists, processing SLAs, storage strategy (object stores), and team roles for repeatable delivery.
+
+### Recommended viewing
+External talks and webinars I point people to on these topics. These are other speakers’ recordings, not my own sessions — for those, see Talks & Presentations .
+Industry 4.0 — Connected enterprises (overview / keynote)
+Authoritative industry-level view useful for hiring managers
+Watch recording
+IT/OT Convergence: Proactive Threat Detection (webinar)
+Practical OT/IT security & monitoring concerns
+Watch recording
+IT/OT Convergence for a Connected Factory (webinar)
+Factory use-cases and IIoT integration patterns
+Watch recording
+Data Mesh — Zhamak Dehghani (architecture talk)
+Foundational talk on modern data platform thinking
+Watch recording
+Apache Iceberg — overview / deep-dive
+Relevant to Parquet / Iceberg / modern lakehouses
+Watch recording
+Pix4Dmatic / Photogrammetry intro (practical demo)
+Vendor demo and practical tips for photogrammetry at scale
+Watch recording
+
+### Review & Endorsements
+“A practical and rare field guide that bridges classic plant engineering with modern digital practice. This book demystifies photogrammetry, BIM and CAD automation in a way that engineers can actually adopt on-site.” — Industry peer
+Buy on Amazon → Contact the author
+Keep exploring Imotara → CSR & philanthropic mental-wellness initiative Keep exploring Before approving a platform rewrite → Keep exploring How OT/IT convergence fails →
+
+
+---
+
+## ROI & Business Impact — Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/roi
+
+Home / ROI & business impact
+
+## ROI & Business Impact
+Over 28+ years of leadership I have aligned technology investments with business outcomes — generating $50M+ in cumulative measured ROI across 10+ transformation programmes in manufacturing, engineering, SaaS and enterprise modernisation. Every figure below opens the story behind it.
+$50M+
+Total ROI delivered →
+~30%
+Revenue leakage recovered · Tata Steel →
+68%
+Workforce dependency cut · M. N. Dastur →
+80%
+Inventory movement improved · GRP →
+
+### Manufacturing & Industrial Impact
+Operational results from Industry 4.0 and digital transformation in steel
+~30%
+Revenue leakage recovered at Tata Steel →
+20%
+Engineering rework reduced at Tata Steel →
+80%
+Inventory movement improvement at GRP →
+25+
+Departments on one ERP at GRP →
+- ✦ AI vision scrap grading: cameras and AI models grading incoming metal scrap into grades at the scrap yard, replacing grading by eye and saving the company significant money.
+- ✦ Plant to boardroom: sensor data turned into operational data, fed into MIS and integrated with ERP, then into C-suite dashboards unifying finance, HR, production and maintenance during the IPO transition.
+- ✦ Industry 4.0 at Tata Steel: pioneered drone-based 3D modelling across 800+ acres — an industry first — recovering ~30% revenue leakage and reducing engineering rework by 20%.
+
+### Enterprise Software Value
+What modernising a global enterprise SaaS platform changed for its customers
+- ✦ Live analytics and BI: Spark ETL and streaming replaced twice-daily batch reports, with what-if analysis for decisions on live data and plain-language (NLP) questions answered from BI. The platform →
+- ✦ SMB to enterprise market shift: enabled entry into large global deals across US, Europe and Japan.
+- ✦ Consumption-based pricing model: profitability tracking per customer, replacing flat-fee licensing that obscured true margin.
+- ✦ HPC analytics: data from high-performance computing environments brought into analytics and BI, the compute behind chip design and the silicon industry.
+
+### ROI from Analytics in Manufacturing
+ERP and plant data joined into one picture, with AI where it pays: grading scrap by camera at the yard, and dashboards that turn plant data into faster decisions with traceable KPIs. The case study →
+
+### Reporting Modernization (Monolith → Microservices)
+Re-architected enterprise reporting using Kafka/Spark and object storage: report latency from hours to near real time, executive-ready multi-tenant analytics across regions, and legacy jobs decommissioned. The case study →
+
+### Engineering Digitalization & Industry 4.0
+Introduced digital workflows and twins to reduce rework and delays in complex engineering programs, improving schedule adherence and capital efficiency. The case study →
+- Design rework reduced by 20–30% .
+- Field-change orders down by 10–15% .
+- Commissioning readiness improved; handover defects down 25%+ .
+
+### Executive Dashboards & Governed KPIs
+Rolled out C-suite analytics with semantic models and governed metrics, standardizing reviews and reducing shadow-IT reporting costs. The case study →
+- KPI standardization across BUs; reduced conflicting numbers by 80%+ .
+- Manual deck preparation time down by 50–70% .
+- Adoption (monthly active execs): 85%+ within two quarters.
+
+### Representative KPIs & Outcomes
+- Cloud & infra optimization: 15–25% cost reduction via right-sizing and tiering.
+- SLA/MTTR improvements: incidents resolved 30–40% faster with proactive observability.
+- Revenue enablement: faster quoting & on-boarding → 2–5% uplift in conversion in targeted lines.
+- Compliance risk: auditable lineage & access controls; findings reduced in subsequent audits.
+
+### How the $50M+ Was Built Up
+Cumulative measured impact across 10+ transformation programmes and four organisations. Each line below is a result published elsewhere on this site — the total combines realised savings, avoided cost, and revenue enabled.
+Programme Contribution Published result
+Enterprise SaaS platform modernisation → 2022 – present
+Revenue enablement + cost savings Monolith to microservices; live analytics and BI; SMB to enterprise
+ERP, AI and analytics, steel manufacturing → 2019 – 2022
+Cost savings Inventory movement +80%; ERP across 25+ departments; AI vision scrap grading
+Industry 4.0 & digital engineering, Tata Steel → Earlier
+Cost avoidance ~30% revenue leakage recovered; engineering rework −20%
+BIM transformation, M. N. Dastur → Earlier
+Cost avoidance 32 disciplines moved from 2D drafting to BIM-based virtual engineering
+Global 3D mapping pipeline, Cadworld / OSIG → 2000 – 2005
+Cost savings Team productivity +50% through CAD and photogrammetry automation
+What is counted: realised cost savings and revenue enabled, measured against before/after baselines agreed with Finance and business-unit leaders; cost avoidance is included where that baseline was agreed at the outset. Figures are cumulative across programmes and organisations over 28+ years — not annual, and not attributable to any single organisation.
+
+### Governance & Measurement
+- ROI model agreed upfront with Finance & BU leaders; tracked quarterly.
+- Before/After baselines; independent validation for major initiatives.
+- Adoption metrics (MAU/WAU), SLA targets, and value-realization dashboards.
+Keep exploring Platforms built → Data and AI platforms Keep exploring Transformations → 10+ programmes, pilot to production Keep exploring Teams led → 200+ professionals
+
+
+---
+
+## Talks & Presentations | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/talks
+
+Home / Perspectives / Talks
+
+## Talks & Presentations
+Talks, conference presentations and workshop sessions delivered by Soumen Roy . Below are selected sessions with slides and short abstracts — for additional references or to invite a talk, please use the contact page.
+
+### Photogrammetry at Industrial Scale — Lessons & Patterns
+International Mapping Conference • Toronto, Canada • Aug 2022
+Overview of high-fidelity photogrammetry workflows, QA practices and enterprise handoffs used in large mapping & plant projects.
+Download slides Invite to speak
+
+### Industry 4.0: OT/IT Convergence for Steel Plants
+Manufacturing Analytics Summit • Jakarta, Indonesia • Mar 2021
+Case studies from brownfield steel plants — edge adapters, streaming ingestion and KPI-driven operations dashboards.
+Download slides Invite to speak
+
+### Scaling Data Platforms for Industrial BI
+Data Platforms Exchange • Virtual • Nov 2020
+Technical patterns for lakehouse adoption, Iceberg/Parquet best practices and governance for trusted executive dashboards.
+Download slides Invite to speak
+
+#### Speaking Topics
+AI-First SaaS Transformation
+From monolith to microservices — how to re-architect a legacy platform for enterprise scale without stopping the business.
+Real-Time Analytics in Heavy Industry
+Replacing batch reporting with streaming platforms in manufacturing environments — architecture, pitfalls, and measurable ROI.
+Engineering Digitalization & Industry 4.0
+Drone surveying, LiDAR, BIM, and digital twins in practice — lessons from deploying these at Tata Steel for the first time in the industry.
+Photogrammetry at Industrial Scale
+High-fidelity 3D mapping workflows, QA practices, and enterprise handoffs — including early satellite + aerial imagery integration for global mapping.
+Revenue-Aligned Technology Strategy
+How technology leaders can directly influence ARR, pricing models, and customer retention — not just cost and delivery.
+Global Team Scaling for SaaS
+Building engineering teams across geographies — hiring strategy, culture, and operating model for fast-growth SaaS companies.
+
+#### Workshops & Custom Training
+Hands-on workshops (half-day to multi-day) on photogrammetry pipelines, BIM integration, CAD automation and operational analytics for engineering and digital teams. Sessions include practical labs, sample datasets and deployment recommendations.
+Request a workshop → Invite to speak →
+Keep exploring Publications → The book and papers Keep exploring Imotara → CSR & philanthropic mental-wellness initiative Keep exploring Before approving a platform rewrite →
+
+
+---
+
+## Global Teams Led | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/teams-led
+
+Home / Impact / Teams led
+
+## 200+ Professionals Led
+Over 28+ years I have had the privilege of leading and mentoring diverse teams of engineers, technologists, and business analysts across some of the world's most challenging industrial and digital transformation programs. These teams — often numbering over 200 professionals — operated in highly complex, multi-disciplinary environments where precision, safety, and innovation were non-negotiable.
+30
+Photogrammetry team at Cadworld →
+32
+Engineering disciplines at M. N. Dastur →
+25+
+Departments on one ERP at GRP →
+4
+Product lines in enterprise SaaS →
+
+### OpenLM — SaaS & AI Platform (India & Global)
+My most concentrated team-building achievement: scaling the engineering and support organisation from a small core team across 4 product lines. I designed the hiring strategy, org structure, and operating model from scratch — building squads across product engineering, data platform, AI/ML, BI, DevOps, and customer support. The team achieved GEM certification for government contracts and delivered daily deployments at global enterprise scale.
+
+### Steel Plant Consultancy — India
+Early in my career at one of India’s largest steel plant consultancies, I was entrusted with building and guiding project teams responsible for greenfield and brownfield steel plant design . These groups brought together civil, mechanical, electrical, and process engineers. I played a central role in aligning multi-disciplinary expertise, ensuring integration between design, automation, and cost optimization.
+
+### Tata Steel — Largest Steel Plant in India
+At Tata Steel, one of India’s most prestigious and largest steel producers, I managed technology and automation teams embedded within critical production units. The teams I led drove digitalization, ERP integration, and process automation , delivering measurable ROI while scaling operations. I developed leaders from within, building a culture of ownership and continuous improvement.
+
+### GRP — Largest Privately Owned Steel Plant in Indonesia
+In Indonesia, I assumed responsibility for large cross-functional teams at Gunung Raja Paksi (GRP) , the country’s largest privately owned steel company. I guided process engineers, IT specialists, and data professionals in modernizing plant operations. My leadership helped transform legacy systems into modern Industry 4.0 platforms — enabling predictive analytics, real-time dashboards, and global reporting visibility across management layers.
+
+### L&T — Largest Construction Company in India
+At Larsen & Toubro, India’s largest construction and engineering conglomerate, I led teams working on large-scale infrastructure and project management systems . My leadership focused on bridging the gap between field operations and corporate systems, introducing automation and digital tools that improved collaboration, resource allocation, and reporting across thousands of project sites.
+Across these assignments, my approach to leadership has remained consistent: develop talent, empower decision-making, and instill accountability . The result has been resilient teams capable of scaling operations, embracing transformation, and consistently delivering measurable outcomes.
+Keep exploring Countries → India, Indonesia and Canada Keep exploring Platforms built → Data and AI platforms Keep exploring Transformations → 10+ programmes, pilot to production
+
+
+---
+
+## Enterprise Transformations | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/transformations
+
+Home / Impact / Transformations
+
+## 10+ Enterprise Transformations
+Each transformation below started with a specific business problem and ended with measurable outcomes — cost savings, revenue growth, or capability that did not exist before.
+- 01
+
+### SaaS Platform Re-Architecture →
+2022–Present
+OpenLM
+Before: Legacy monolith with a 1,000-user ceiling serving SMB customers.
+Outcome: Microservices-based, cloud-native SaaS platform — scale without the old ceiling, releases from yearly to daily, and entry into the enterprise market.
+SaaS Microservices Kafka Spark AI
+- 02
+
+### Real-Time Analytics Platform →
+2022–Present
+OpenLM
+Before: Twice-daily batch reporting with no real-time visibility for customers.
+Outcome: Spark ETL and streaming feeding live analytics and BI, with what-if analysis so customers can test a decision on live data before they take it.
+Streaming Kafka Spark BI What-if
+- 03
+
+### NLP-Based Conversational BI Interface →
+2023–Present
+OpenLM
+Before: Complex BI requiring analyst expertise to query — limiting self-service adoption.
+Outcome: NLP/MCP reporting interface: people ask in their own words and get answers straight from analytics and BI — improved usability and reduced support overhead.
+NLP LLM Product Innovation
+- 04
+
+### Analytics on HPC Data →
+Recent
+OpenLM
+Before: High-performance computing environments, the compute behind chip design, produce usage data that rarely reaches analytics.
+Outcome: Gathering HPC data into analytics and BI, ready for the growth of chip design and the silicon industry.
+HPC Analytics BI Semiconductors
+- 05
+
+### Enterprise Digital Backbone (IPO Transition) →
+2019–2022
+Gunung Raja Paksi, Indonesia
+Before: 50-year-old steel plant preparing for public listing with fragmented, siloed data across departments.
+Outcome: ERP re-architected across 25+ departments; unified C-suite dashboards enabled data-driven strategic decisions during IPO.
+ERP BI Industry 4.0 IPO
+- 06
+
+### AI Vision Scrap Grading →
+2019–2022
+Gunung Raja Paksi, Indonesia
+Before: Incoming metal scrap graded by eye at the scrap yard — slow, inconsistent and costly.
+Outcome: Cameras and AI models grading scrap into grades at the yard, saving the company significant money.
+AI/ML Computer Vision Manufacturing
+- 07
+
+### Inventory & Asset Digitalization →
+2019–2022
+Gunung Raja Paksi, Indonesia
+Before: Manual inventory reconciliation with poor stock visibility across the plant.
+Outcome: 80% improvement in inventory movement — QR-code tracking and mobile asset management enabled just-in-time availability.
+IoT Mobile Operations
+- 08
+
+### Industry 4.0 — Drone & Digital Twin →
+2015–2018
+Tata Steel, India
+Before: Brownfield plant engineering relying on manual surveying over 800+ acres with high rework rates.
+Outcome: Industry-first drone-based 3D modelling system — recovered ~30% revenue leakage, reduced engineering rework by 20%.
+Drones LiDAR BIM Digital Twin
+- 09
+
+### CAD & Engineering Automation →
+2005–2015
+M. N. Dastur & Co.
+Before: Manual drafting workflows across multi-discipline engineering teams causing slow delivery cycles.
+Outcome: Engineering delivery cycles cut by 30%; workforce dependency reduced by 68% through scripted CAD automation.
+CAD Automation BIM AutoLISP DMS
+- 10
+
+### Satellite + Aerial Photogrammetry Pipeline →
+2000–2005
+Cadworld / OSIG (Canada)
+Before: No established pipeline for integrating satellite + aerial imagery for 3D mapping at global scale.
+Outcome: Built an early satellite + aerial photogrammetry integration feeding Google's 3D mapping data pipeline; productivity improved 50%.
+Photogrammetry GIS 3D Mapping
+- 11
+
+### Executive Dashboards at Scale →
+Ongoing
+Multiple engagements
+Before: Siloed reporting, conflicting KPI definitions, and manual deck preparation slowing C-suite decisions.
+Outcome: Governed semantic models and standardized KPIs — 85%+ monthly active executive adoption within two quarters.
+Power BI QuickSight Governance Executive BI
+Keep exploring Teams led → 200+ professionals Keep exploring Countries → India, Indonesia and Canada Keep exploring Platforms built → Data and AI platforms
+
+
+---
+
+## Writing | Soumen Roy | Soumen Roy
+URL: https://soumenroy.com/writing
+
+Home / Writing
+
+## Writing
+Short pieces on platform strategy, engineering leadership and industrial digital transformation. Everything here comes out of a programme I actually ran, including the parts that did not go to plan.
+16 August 2026 · 6 min read
+
+### What I check before approving a platform rewrite
+Most rewrite proposals I have seen were arguments about code that were really arguments about something else. Five questions that surface which one you have.
+Platform strategy Engineering leadership Technical debt
+14 August 2026 · 7 min read
+
+### How OT/IT convergence actually fails in brownfield plants
+The pilot works. The rollout does not. After doing this across steel plants in two countries, the failure is almost never the technology.
+Industry 4.0 OT/IT convergence Manufacturing
+12 August 2026 · 6 min read
+
+### What 32 engineering disciplines taught me about change management
+Moving a 50-year-old engineering firm from drawing boards to BIM. The technology was the easy half.
+BIM Change management Engineering leadership
+10 August 2026 · 7 min read
+
+### Moving a SaaS product from SMB to enterprise: what actually has to change
+Not the sales deck. The architecture, the pricing model, the support structure and the security posture — usually in that order, and usually underestimated.
+SaaS Pricing strategy Product strategy
+8 August 2026 · 6 min read
+
+### The numbers that survive an IPO, and the ones that don't
+Sitting inside a steelmaker's transition to a public company changes what you consider a metric. A short account of which numbers held up.
+Data governance Executive reporting Manufacturing
+More to come. If a topic here is live for you right now, start a conversation .
+Keep exploring Before approving a platform rewrite → Keep exploring How OT/IT convergence fails → Keep exploring Change across 32 disciplines →
+
+
+---
+
+## What I check before approving a platform rewrite | Soumen Roy
+URL: https://soumenroy.com/writing/before-approving-a-platform-rewrite
+
+Home / Perspectives / Before approving a platform rewrite ← Writing 16 August 2026 · 6 min read
+
+## What I check before approving a platform rewrite
+Most rewrite proposals I have seen were arguments about code that were really arguments about something else. Five questions that surface which one you have.
+I have been on both sides of this conversation. I have asked for a rewrite and been told no, and I have had one asked of me and said yes — most recently to replace a monolithic licensing product with container-native microservices, a programme that took release cadence from twice a year to daily and right-sized the infrastructure beneath it.
+That one worked. Plenty do not, and the failures rarely come from the engineering. They come from approving a rewrite that was solving a problem nobody had named out loud. These are the five questions I ask before I sign, in the order I ask them.
+
+### 1. What breaks in the business if we do nothing for eighteen months?
+Not what annoys engineering — what breaks commercially. When we rewrote, the answer was concrete and awkward: the product could not go past a thousand users, so every enterprise conversation ended the same way. That is not a technical complaint, it is a ceiling on the addressable market, and it makes the rewrite a revenue argument rather than a hygiene one.
+If the honest answer is “nothing much, it just stays unpleasant to work in”, you do not have a rewrite. You have a refactoring budget and a morale problem, and those are cheaper to fix separately.
+
+### 2. Can you name the constraint, or only the symptom?
+Slow releases, brittle deploys and long onboarding are symptoms. They can be caused by architecture, or by a test suite nobody trusts, or by one person being the only reviewer for a critical module. Two of those three are not fixed by a rewrite, and a rewrite will faithfully reproduce them in the new system.
+The test I use: describe the constraint without naming a technology. If you cannot, the diagnosis is not finished.
+
+### 3. What does the business get before the end?
+A rewrite that delivers nothing until it delivers everything is a bet on an unbroken eighteen months of organisational patience. I have never seen that patience survive contact with a bad quarter.
+Insist on a sequence where each stage is independently valuable — the streaming data path before the full platform, the new pricing model before the last service is migrated. This is not just risk management. It changes the conversation when a sponsor asks in month seven what they have bought, because you have an answer that is already in production.
+
+### 4. Who owns the old system while the new one is built?
+The most predictable failure in a rewrite is not technical, it is staffing. The strong engineers move to the new platform, the old one becomes a maintenance posting nobody wants, and its reliability quietly degrades over exactly the period you need it to be boring. Customers experience the rewrite as a decline in service, which is the opposite of the story you are trying to tell.
+Name the owner of the old system, staff it properly, and make that role visibly a good one. If you cannot fill it, you have learned something about how long the migration will really take.
+
+### 5. What number did Finance agree to, before we started?
+I get the ROI model agreed with Finance and the business unit leads before a programme begins, and reported against quarterly afterwards. Not as governance theatre — because a number nobody signed up to in advance is a number nobody believes at the end. It also forces a useful argument early, while it is still cheap to have: if Finance will not agree the baseline, you and they have different beliefs about the problem, and better to find that out in week one.
+
+### The uncomfortable version
+Most rewrite proposals I have seen were arguments about code that were really arguments about something else: an org design that put too much in one team’s hands, a commercial model the architecture could not express, or an engineering group that had lost confidence and wanted a fresh start. All three are real problems. None is best solved by rewriting the software, and a rewrite launched to solve them tends to end with the same problem in a newer codebase.
+The five questions are really one question asked five ways: do we know what we are actually fixing? When the answer is yes, rewrites work — ours did. When it is no, no amount of architecture rescues it.
+I have run this decision at a SaaS platform, a steelmaker going public, and a 50-year-old engineering firm. Start a conversation .
+Keep exploring How OT/IT convergence fails → Keep exploring Change across 32 disciplines → Keep exploring SMB to enterprise SaaS →
+
+
+---
+
+## How OT/IT convergence actually fails in brownfield plants | Soumen Roy
+URL: https://soumenroy.com/writing/how-ot-it-convergence-fails
+
+Home / Perspectives / How OT/IT convergence fails ← Writing 14 August 2026 · 7 min read
+
+## How OT/IT convergence actually fails in brownfield plants
+The pilot works. The rollout does not. After doing this across steel plants in two countries, the failure is almost never the technology.
+Every OT/IT programme I have been near started the same way: a pilot on one line, one furnace, one area. The pilot works. Data flows, a dashboard appears, someone senior is pleased. Then the rollout stalls, and the post-mortem blames integration complexity.
+Having done this across brownfield steel plants in two countries, I think integration complexity is almost never the real cause. It is the thing that becomes visible when the actual causes are left unaddressed. There are four, and they are all organisational before they are technical.
+
+### 1. The pilot was chosen because it was easy
+Pilots get sited where the equipment is newest, the supervisor is enthusiastic and the tags are already documented. That is a sensible way to prove a concept and a terrible way to estimate a rollout. The second area has a twenty-year-old PLC with undocumented tag names, a sample rate that makes your analytics meaningless, and a supervisor who has watched three previous digital initiatives arrive and leave.
+If you want a plan you can trust, pilot somewhere representative and awkward. The number you need is not “can this work” — it is “how long does one difficult area take”, because that is the number the rollout is made of.
+
+### 2. Nobody owns the tag dictionary
+This sounds like a detail and it is the single largest hidden cost in brownfield work. A plant that has grown over decades has instrument tags named by whoever installed them, in conventions that changed three times, with the same physical measurement appearing under different names in different systems.
+Until someone owns the mapping — one named person, with the authority to settle disputes about what a signal means — every downstream analysis is a negotiation. I have seen more Industry 4.0 schedules slip on this than on any platform decision. Budget for it explicitly, as a workstream with a name, not as part of “integration”.
+
+### 3. The safety culture is treated as an obstacle
+In a plant, the reflex against unplanned change is not conservatism, it is the reason people go home intact. An IT team that arrives talking about rapid iteration and moving fast is speaking a language that, in that context, sounds like recklessness — and will be resisted for reasons the resisters may not articulate but are entirely right about.
+The convergence that works runs in the other direction: adopt the plant’s change discipline for anything touching operations, and keep the fast-moving practice for the analytics layer sitting safely downstream of it. Two different tempos, deliberately separated. Trying to impose one tempo on both is how you lose the operations team, and without them you have a data project, not a transformation.
+
+### 4. The KPI is agreed after the data arrives
+The most common sequence is: build the pipeline, surface everything available, then ask the business what it wants to see. This produces dashboards that are impressive and unused, because the measure that would change a decision was never something the instrumentation captured.
+Invert it. Start from the decision somebody wants to make differently — when to schedule the reline, which scrap mix to buy this week, whether that motor is degrading. Work back to the measurement that would change it, then instrument for that. It sounds obvious. It is also the step most often skipped, because starting from available data feels like progress and starting from decisions feels like meetings.
+
+### What good looks like
+At the plants where this went well, the pattern was consistent: a representative pilot with an honest per-area estimate, a named owner for the tag dictionary, an explicit two-tempo change process, and a KPI agreed before the pipeline was built. None of that is a technology choice. The technology choices — which broker, which historian, which lakehouse — mattered far less than any of them, and were also the only part anyone argued about in the steering meetings.
+The uncomfortable summary is that OT/IT convergence is an organisational programme wearing a technical costume. Staffed as a technical programme, it produces a very good pilot.
+I have run this in steel plants in India and Indonesia, on live sites rather than greenfield ones. Start a conversation .
+Keep exploring Change across 32 disciplines → Keep exploring SMB to enterprise SaaS → Keep exploring Numbers that survive an IPO →
+
+
+---
+
+## The numbers that survive an IPO, and the ones that don't | Soumen Roy
+URL: https://soumenroy.com/writing/numbers-that-survive-an-ipo
+
+Home / Perspectives / Numbers that survive an IPO ← Writing 8 August 2026 · 6 min read
+
+## The numbers that survive an IPO, and the ones that don't
+Sitting inside a steelmaker's transition to a public company changes what you consider a metric. A short account of which numbers held up.
+Gunung Raja Paksi is Indonesia’s largest private steelmaker, and while I was there it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, and a consolidated reporting layer that gave the board one set of numbers instead of several.
+That process is the most useful education in metrics I have had, because it applies a test most internal reporting never faces: someone outside the company, with no stake in your narrative, asks how the number was produced. A surprising proportion of numbers do not survive that question. Here is what separated the ones that did.
+
+### A number needs one owner, not one source
+The standard prescription is a single source of truth. Necessary and insufficient. We had figures that came from exactly one system and still could not be defended, because nobody could say who decided what the number meant — which transactions were in scope, how returns were handled, when the period closed.
+What survived scrutiny was a number with a named human owner who could answer definitional questions without consulting anyone. One source stops contradiction. One owner produces an answer.
+
+### If the definition changed, the history is fiction
+The most painful discoveries were metrics whose definition had drifted. Someone had improved the calculation two years earlier — correctly — and nobody had restated the prior periods. The trend line therefore showed a change in the business that was actually a change in the arithmetic.
+This is invisible internally, because everyone remembers the improvement and mentally adjusts. It is glaring to an outsider reading the series cold. Now I treat any definition change as requiring either a restatement or a visible break in the series. Silent improvement of a metric is a form of data loss.
+
+### Operational numbers get promoted, and they are not ready
+A plant runs on figures produced for operational use: yield, downtime, inventory movement. They are accurate enough for the decisions they were built for, which often means accurate to a shift, reconciled informally, with local conventions about edge cases.
+In an IPO those same figures get promoted into reporting where the tolerance is entirely different. The number does not change; the standard it is held to does. Anticipate which operational metrics will be promoted, and harden them before someone external asks — because the alternative is doing it under time pressure, which is when you find that two plants counted the same thing differently for a decade.
+
+### Timeliness is a control, not a convenience
+Before, a monthly consolidation taking three weeks was an irritation. Under public reporting it is a risk: a long close means a long window in which the numbers are unknown, and errors found late are found expensively.
+Shortening the close was not a reporting improvement, it was a control improvement. That reframing is what unlocked the investment — as an efficiency argument it had been declined for years.
+
+### What I took with me
+Ask of any metric: who owns the definition, has it changed, what standard was it built for, and how long after the fact do we know it? Four questions, and they separate numbers that inform decisions from numbers that decorate slides.
+It is also why, on any programme since, I get the ROI model agreed with Finance before the work starts rather than after. Not governance theatre — I have simply watched what happens to a number that nobody agreed to in advance when someone finally examines it.
+I owned the digital and data agenda for a steelmaker through its transition to a public company. Start a conversation .
+Keep exploring Talks → Conferences and keynotes Keep exploring Publications → The book and papers Keep exploring Imotara → CSR & philanthropic mental-wellness initiative
+
+
+---
+
+## Moving a SaaS product from SMB to enterprise: what actually has to change | Soumen Roy
+URL: https://soumenroy.com/writing/smb-to-enterprise-saas
+
+Home / Perspectives / SMB to enterprise SaaS ← Writing 10 August 2026 · 7 min read
+
+## Moving a SaaS product from SMB to enterprise: what actually has to change
+Not the sales deck. The architecture, the pricing model, the support structure and the security posture — usually in that order, and usually underestimated.
+Moving upmarket is usually discussed as a go-to-market decision: hire enterprise sellers, rebuild the deck, attend different conferences. That part is real and it is the smallest part. The reason companies stall is that four other things have to change first, and each takes longer than the sales motion it is meant to support.
+This is the order I found them in.
+
+### 1. The ceiling you did not know was a ceiling
+Ours was a thousand users. Not a stated limit — an emergent one, the point at which the architecture stopped behaving. Every enterprise conversation reached it and ended politely.
+Most SMB-native products have one of these. It is worth finding yours deliberately rather than discovering it in a proof of concept with the largest prospect you have ever had. Load it past where you think it breaks, then look at what broke: it is rarely the thing the engineers predicted, and it usually turns out to be a data model decision made years earlier for entirely good reasons.
+
+### 2. Pricing has to express the value, not the seat
+Flat-fee licensing is legible to a small buyer and unhelpful to a large one. It also hides something from you: with a flat fee you cannot see which customers are profitable, because cost to serve varies enormously and revenue does not vary at all.
+Moving to consumption-based pricing did two things. It let large customers buy in a shape that matched how they actually used the product, which unblocked deals. And it gave us per-customer profitability for the first time — which changed which deals we pursued, and was arguably worth more internally than the revenue it unlocked externally.
+Expect the pricing change to be the most contested decision in the whole move. It touches sales compensation, forecasting and every existing contract, and the people who object are not being obstructive; they are the ones who will have to renegotiate.
+
+### 3. Procurement is the real evaluator
+An SMB deal is won with the person who uses the product. An enterprise deal is won with that person and then survived through security review, legal, procurement and often an architecture board. Those are different audiences asking different questions, and none of them care about your feature set.
+Practically: SSO, audit logging, data residency answers, a real DPA, penetration test results, uptime history you can evidence, and a support model with named response times. Each is unglamorous and each is a hard gate. Nothing in the product roadmap gets you past them, and building them reactively during a live deal is how you lose the deal slowly.
+
+### 4. Support becomes part of the product
+A small customer with a problem opens a ticket. A large customer with a problem escalates to someone whose name they know, and treats the response as evidence about whether the relationship is sound. Response structure — who owns the account, what happens at 2am, how an incident is communicated — becomes something they evaluate before signing, not after.
+This is where an engineering-led company most often underinvests, because it does not look like product work. It is product work. For an enterprise buyer it is frequently the difference between two technically similar options.
+
+### The sequencing that worked
+Architecture first, because it gates everything and takes longest. Pricing next, because it is contested and the argument should happen before there are enterprise contracts written under the old model. Compliance and support in parallel with the first enterprise pipeline, so they are built against real requirements rather than imagined ones.
+The mistake I would warn against most strongly is hiring the enterprise sales team first. It is the most visible step, it makes the intention feel real, and it puts expensive people in front of buyers you cannot yet serve. The deals they lose are not lost because of them, and the cost is not only the salaries — it is the prospects who now believe they have evaluated you.
+I have taken a platform through this move, and most of the work was not in the product. Start a conversation .
+Keep exploring Numbers that survive an IPO → Keep exploring Talks → Conferences and keynotes Keep exploring Publications → The book and papers
+
+
+---
+
+## What 32 engineering disciplines taught me about change management | Soumen Roy
+URL: https://soumenroy.com/writing/thirty-two-disciplines-change-management
+
+Home / Perspectives / Change across 32 disciplines ← Writing 12 August 2026 · 6 min read
+
+## What 32 engineering disciplines taught me about change management
+Moving a 50-year-old engineering firm from drawing boards to BIM. The technology was the easy half.
+M. N. Dastur had been doing engineering since the 1950s. When I took on moving it to BIM-based virtual engineering, the scope was 32 disciplines — structural, piping, electrical, HVAC, and a long tail of specialisms each with its own conventions, its own drawing standards, and its own senior people who had been right about things for thirty years.
+The software was the easy half. Here is what the other half actually consisted of.
+
+### Expertise is stored in the medium, not just the head
+A senior engineer reading a 2D drawing is not decoding a picture. Decades of judgement are bound up in how that drawing is laid out — what gets shown, what is deliberately omitted, which conventions signal what. Ask that person to work in a model instead and you have not merely changed a tool. You have invalidated part of the apparatus their expertise runs on.
+The resistance that follows gets labelled “change resistance”, which is dismissive and wrong. It is a rational response to being made a beginner at something you were the best at. Naming it accurately changed how I ran the programme: less training, more pairing, and a lot more listening to what the drawing had been carrying that the model was not yet.
+
+### Convert by discipline, not by project
+The instinct is to pick a project and do it fully in BIM. It is the wrong unit. A project touches many disciplines at once, so a project-first rollout means every discipline is a beginner simultaneously, on a live deliverable, with a client deadline.
+Discipline-first is slower to look impressive and far more likely to finish. One discipline converts, builds its own conventions, and produces people who can teach the next. By the time you reach the disciplines with the most entrenched practice, the argument is no longer theoretical — it is being made by their peers, in their own language.
+
+### The first converts should be respected, not enthusiastic
+There is always someone eager to go first. Frequently they are eager because they are junior, curious and have little standing to lose. Their success proves nothing to the people you need, and can actively harm you: if BIM becomes what the young engineers do, it acquires exactly the wrong association.
+Spend the effort recruiting a respected sceptic instead. Slower to win, worth several times more when won — because the question everyone else is silently asking is not “does this work” but “do people like me do this”.
+
+### Keep a bilingual period, and mean it
+Every conversion programme is tempted to set a date after which the old way is forbidden. It feels decisive. In practice it converts a technical migration into a loyalty test, and drives the remaining 2D work underground where you cannot see it.
+A deliberate bilingual period — where both are legitimate and the model is authoritative for defined things — costs more in the middle and finishes sooner. It also surfaces the genuine cases where the old way was still better, which exist, and which you want to know about rather than have concealed from you.
+
+### What actually convinced people
+Not the demonstrations. What convinced people was clash detection catching a collision between two disciplines’ work before it reached site — the specific class of error that, in the 2D world, is found by a fabricator on a phone call, expensively and with someone blamed.
+That was the argument, and it was not an argument about technology. It was: this stops the thing that makes your month terrible. Every conversion programme has an equivalent, and finding it is more valuable than any amount of training material. Ours took eight months to identify and about a week to spread once it had.
+If you are converting an engineering practice rather than installing a tool, that distinction is where the whole programme lives. Start a conversation .
+Keep exploring SMB to enterprise SaaS → Keep exploring Numbers that survive an IPO → Keep exploring Talks → Conferences and keynotes

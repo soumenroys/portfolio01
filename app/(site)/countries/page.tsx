@@ -1,5 +1,6 @@
 // /app/countries/page.tsx
 import type { Metadata } from "next";
+import FigureLinks from "@/components/FigureLinks";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
@@ -11,12 +12,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Countries of Impact | Soumen Roy",
     url: canonical("/countries"),
+    images: [{ url: "/og?title=Countries+of+Impact&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 
 export default function CountriesPage() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Countries of Impact", href: "/countries" }]} />
       <h1 className="text-3xl font-bold mb-6 text-accent">3 Countries</h1>
 
@@ -26,6 +28,15 @@ export default function CountriesPage() {
         large-scale transformation and digitalization projects in steel,
         manufacturing, construction, and technology domains.
       </p>
+
+      <FigureLinks
+        items={[
+          { value: "India", label: "Tata Steel, M. N. Dastur, L&T, RITES", href: "/case-studies/tata-steel" },
+          { value: "Indonesia", label: "Gunung Raja Paksi through its IPO", href: "/case-studies/grp" },
+          { value: "Canada", label: "Photogrammetry with OSIG", href: "/experience" },
+          { value: "3", label: "Countries, one career", href: "/about" },
+        ]}
+      />
 
       <div className="space-y-8 text-slate-400">
         <div>

@@ -1,12 +1,19 @@
 // /app/experience/page.tsx
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
+import type { Route } from "next";
 import { RESUME_URL, DETAILED_RESUME_URL } from "@/lib/constants";
 import ContactForm from "@/components/ContactForm";
 
-const roles = [
+type Outcome = { value: string; label: string; href?: string };
+
+const roles: {
+  title: string; company: string; period: string; location: string; domain: string;
+  domainColor: string; dotColor: string; badge?: { text: string; color: string };
+  summary: string; responsibilities: string[]; outcomes: Outcome[];
+}[] = [
   {
     title: "Engineering & Product Leadership",
     company: "OpenLM",
@@ -16,20 +23,23 @@ const roles = [
     domainColor: "bg-violet-500/15 text-violet-300 border-violet-500/20",
     dotColor: "bg-violet-400",
     summary:
-      "Own end-to-end product and technology strategy for a global SaaS platform serving enterprise customers across the US, Europe and Japan. 85+ people across 4 squads.",
+      "Own end-to-end product and technology strategy for a global SaaS platform serving enterprise customers across the US, Europe and Japan, with heavy data analytics and business intelligence at its core.",
     responsibilities: [
-      "Set technology direction — re-architected a monolithic product into container-native microservices, taking release cadence from 1–2 per year to daily and cutting downtime by 50%.",
+      "Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from yearly to daily.",
+      "Built the data path end to end — Spark ETL and streaming that put live data into analytics and BI instead of twice-daily batch reports.",
+      "Live decision-making — what-if analysis on live data, so customers can test a decision before they take it.",
+      "Plain-language analytics — NLP that lets people ask questions in their own words and get answers straight from analytics and BI.",
+      "HPC analytics — gathering data from high-performance computing environments for analytics and BI, the compute behind chip design and the silicon industry.",
       "Own the commercial model alongside product — introduced consumption-based pricing with per-customer profitability tracking, and moved the customer segment from SMB to enterprise.",
-      "Built the organisation — grew engineering from 3 to 85+ across 4 squads and multiple regions, owning hiring, operating model, SRE practice and vendor partnerships.",
+      "Built the organisation across multiple regions, owning hiring, operating model, SRE practice and vendor partnerships.",
       "Report to the CEO, founders and leadership on a weekly cadence — roadmap, transformation progress and business impact, informing decisions on product, expansion, hiring and infrastructure investment.",
-      "Own infrastructure spend and platform strategy — right-sized cloud architecture cut infrastructure cost by 70% while improving performance and reliability.",
       "Set data governance standards — governed semantic models, data contracts and quality SLAs underpinning multi-tenant analytics and ML-enabled license forecasting.",
     ],
     outcomes: [
-      { value: "3 → 85+", label: "Team scaled" },
-      { value: "$2K → $35K+", label: "Avg. customer ARR" },
-      { value: "70%", label: "Infrastructure cost cut" },
-      { value: "Daily", label: "Release cadence" },
+      { value: "Microservices", label: "From a monolith", href: "/case-studies/microservices-reporting-platform" },
+      { value: "Live BI", label: "Spark ETL and streaming", href: "/platforms-built" },
+      { value: "What-if + NLP", label: "Decisions on live data", href: "/case-studies/microservices-reporting-platform" },
+      { value: "HPC", label: "Analytics on HPC data", href: "/case-studies/openlm" },
     ],
   },
   {
@@ -41,19 +51,20 @@ const roles = [
     domainColor: "bg-amber-500/15 text-amber-300 border-amber-500/20",
     dotColor: "bg-amber-400",
     summary:
-      "Owned the digital and data agenda for Indonesia's largest private steelmaker through its transition to a public company — spanning executive reporting, plant operations, procurement and enterprise systems.",
+      "Owned the digital and data agenda for Indonesia's largest private steelmaker through its transition to a public company — spanning executive reporting, plant operations and enterprise systems.",
     responsibilities: [
       "Own the enterprise systems agenda — ERP rollouts across 25+ departments, integrating finance, production and maintenance data into a single consolidated reporting layer.",
       "Establish board-level data governance — C-suite dashboards unifying finance, HR, production and maintenance, giving leadership a common set of numbers during the IPO transition.",
-      "Direct analytics-driven procurement strategy — predictive scrap-price and FX models enabling just-in-time sourcing and reducing cost volatility, worth $1M+ annually.",
+      "Brought AI vision to the scrap yard — cameras and AI models grading incoming metal scrap into grades, replacing manual grading and saving the company significant money.",
+      "Connected the plant to the business — sensor data turned into operational data, fed into MIS and integrated with ERP.",
       "Modernise plant operations — mobile asset management and digital inventory flows replacing manual reconciliation, improving inventory movement by 80%.",
       "Set the Industry 4.0 direction for a brownfield steel plant — OT/IT convergence, real-time operational data, and the engineering practices to sustain it.",
     ],
     outcomes: [
-      { value: "$1M+", label: "Annual savings" },
-      { value: "80%", label: "Inventory improvement" },
-      { value: "Months → Days", label: "Procurement cycle" },
-      { value: "25+", label: "Departments integrated" },
+      { value: "80%", label: "Inventory improvement", href: "/case-studies/grp" },
+      { value: "25+", label: "Departments integrated", href: "/case-studies/grp" },
+      { value: "AI vision", label: "Scrap grading", href: "/case-studies/grp" },
+      { value: "IPO", label: "Transition to a public company", href: "/case-studies/grp" },
     ],
   },
   {
@@ -69,14 +80,16 @@ const roles = [
       "Owned the digital engineering agenda at one of India's largest steel producers — bringing drone survey, LiDAR and digital twins into live plant operations across 800+ acres of brownfield site.",
     responsibilities: [
       "Set the Industry 4.0 direction for plant engineering — drone-based 3D modelling, photogrammetry and LiDAR replacing manual survey across 800+ acres of operating plant.",
+      "Flew drone cameras over the live plant and turned the imagery into a 3D model of the works, the base for the digital twin.",
       "Made the data usable rather than merely captured: GIS, BIM and digital twin workflows wired into the engineering and maintenance processes that already governed the site.",
       "Converted pilots into standing practice — the step most Industry 4.0 programmes never complete, and the one that turns a demonstration into ~30% revenue leakage recovered.",
       "Built the CAD automation (AutoLISP) underneath it, so the new workflows reduced drafting effort instead of adding to it.",
     ],
     outcomes: [
-      { value: "~30%", label: "Revenue leakage recovered" },
-      { value: "20%", label: "Engineering rework reduced" },
-      { value: "Industry first", label: "Drone 3D plant modelling" },
+      { value: "~30%", label: "Revenue leakage recovered", href: "/case-studies/tata-steel" },
+      { value: "20%", label: "Engineering rework reduced", href: "/case-studies/tata-steel" },
+      { value: "800+ acres", label: "Live plant modelled", href: "/case-studies/tata-steel-digital-engineering" },
+      { value: "Industry first", label: "Drone 3D plant modelling", href: "/case-studies/tata-steel" },
     ],
   },
   {
@@ -93,11 +106,13 @@ const roles = [
       "Ran the BIM transformation across 32 engineering disciplines, sequencing by discipline rather than by project so that each group converted with people who had already done it.",
       "Owned the standards and governance that made the models authoritative — without which a BIM rollout produces expensive 3D pictures alongside the drawings that still decide things.",
       "Built the scripted CAD automation that cut delivery cycles by 30% and reduced dependency on scarce specialist capacity by 68%.",
+      "Brought in a document management and drawing management system (DMS), so drawings and engineering documents had one controlled home across disciplines.",
       "Led the training and adoption programme, which was the actual constraint: the technology was available years before the practice changed.",
     ],
     outcomes: [
-      { value: "30%", label: "Delivery cycle reduced" },
-      { value: "68%", label: "Workforce dependency cut" },
+      { value: "30%", label: "Delivery cycle reduced", href: "/case-studies/mn-dastur-bim" },
+      { value: "68%", label: "Workforce dependency cut", href: "/case-studies/mn-dastur-bim" },
+      { value: "32", label: "Engineering disciplines", href: "/writing/thirty-two-disciplines-change-management" },
     ],
   },
   {
@@ -118,32 +133,59 @@ const roles = [
       "Owned end-to-end geospatial production quality: flight path design, aero-triangulation, vector capture, orthophoto generation.",
     ],
     outcomes: [
-      { value: "50%", label: "Team productivity gain" },
-      { value: "30", label: "Photogrammetry team led" },
+      { value: "50%", label: "Team productivity gain", href: "/transformations" },
+      { value: "30", label: "Photogrammetry team led", href: "/teams-led" },
     ],
   },
   {
     title: "Early Roles",
-    company: "RITES Ltd. & Larsen & Toubro ECC",
+    company: "Larsen & Toubro ECC & RITES Ltd.",
     period: "1997 – 2000",
     location: "India",
     domain: "EPC / Infrastructure",
     domainColor: "bg-slate-500/15 text-slate-400 border-slate-500/20",
     dotColor: "bg-slate-500",
     summary:
-      "Early-career engineering and automation work across EPC and infrastructure projects — irrigation automation at RITES, greenfield refinery execution at L&T.",
+      "Early-career engineering and automation work across EPC and infrastructure projects — greenfield refinery execution at L&T, then irrigation automation at RITES.",
     responsibilities: [
-      "Automated irrigation gate control and survey plotting; reduced manual reporting time by ~50% at RITES.",
       "Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.",
+      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.",
     ],
     outcomes: [],
   },
 ];
 
+const ROLE_IDS: Record<string, string> = {
+  "OpenLM": "openlm",
+  "Gunung Raja Paksi (GRP)": "grp",
+  "Tata Steel": "tata-steel",
+  "M. N. Dastur & Co.": "mn-dastur",
+  "Cadworld Infosystems": "cadworld",
+  "Larsen & Toubro ECC & RITES Ltd.": "early-roles",
+};
+const roleId = (company: string) => ROLE_IDS[company] ?? company.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
 export default function ExperiencePage() {
   const [openDownloadForm, setOpenDownloadForm] = useState(false);
   const [downloadUrl, setDownloadUrl] = useState<string | null>(null);
   const [expanded, setExpanded] = useState<string | null>("OpenLM");
+
+  // Open the role named in the URL hash (e.g. /experience#cadworld) and scroll to it.
+  useEffect(() => {
+    const open = () => {
+      const id = window.location.hash.slice(1);
+      const company = Object.keys(ROLE_IDS).find((c) => ROLE_IDS[c] === id);
+      if (!company) return;
+      setExpanded(company);
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    };
+    const raf = requestAnimationFrame(open);
+    window.addEventListener("hashchange", open);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("hashchange", open);
+    };
+  }, []);
 
   const openFormFor = (url: string) => {
     setDownloadUrl(url);
@@ -157,7 +199,7 @@ export default function ExperiencePage() {
         <h1 className="text-3xl md:text-4xl font-bold text-accent">
           Experience
         </h1>
-        <p className="mt-3 text-slate-400 max-w-2xl">
+        <p className="mt-3 text-slate-400">
           28+ years delivering engineering automation, data platforms, and enterprise transformations
           across India, Southeast Asia and Canada.
         </p>
@@ -165,7 +207,7 @@ export default function ExperiencePage() {
         <div className="mt-5 flex flex-wrap gap-3">
           <button
             onClick={() => openFormFor(RESUME_URL as string)}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium text-sm hover:opacity-90 transition"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium text-sm hover:opacity-90 transition"
           >
             Download CV
           </button>
@@ -181,15 +223,15 @@ export default function ExperiencePage() {
       {/* Summary stats */}
       <section className="mb-10 grid grid-cols-2 md:grid-cols-4 gap-3">
         {[
-          { value: "28+", label: "Years of Experience", color: "text-accent" },
-          { value: "10+", label: "Enterprise Transformations", color: "text-violet-400" },
-          { value: "200+", label: "People Led", color: "text-cyan-400" },
-          { value: "3", label: "Countries — IN · ID · CA", color: "text-emerald-400" },
+          { value: "28+", label: "Years of Experience", color: "text-accent", href: "/about" },
+          { value: "10+", label: "Enterprise Transformations", color: "text-violet-400", href: "/transformations" },
+          { value: "200+", label: "People Led", color: "text-cyan-400", href: "/teams-led" },
+          { value: "3", label: "Countries — IN · ID · CA", color: "text-emerald-400", href: "/countries" },
         ].map((s) => (
-          <div key={s.label} className="rounded-xl border border-white/8 bg-white/2 p-4 text-center">
-            <div className={`text-2xl font-bold ${s.color}`}>{s.value}</div>
-            <div className="text-xs text-slate-500 mt-1 leading-snug">{s.label}</div>
-          </div>
+          <Link key={s.label} href={s.href as Route} className="stat-link rounded-xl border border-white/8 bg-white/2 p-4 text-center">
+            <div className={`stat-v text-2xl font-bold ${s.color}`}>{s.value}</div>
+            <div className="text-xs text-slate-500 mt-1 leading-snug">{s.label} →</div>
+          </Link>
         ))}
       </section>
 
@@ -218,10 +260,11 @@ export default function ExperiencePage() {
         {/* Career arc */}
         <div className="flex flex-wrap gap-2 items-center text-xs">
           {[
-            { stage: "GIS & Geospatial", years: "1997–2005" },
+            { stage: "Survey & construction", years: "1997–2000" },
+            { stage: "GIS & Geospatial", years: "2000–2005" },
             { stage: "Engineering & BIM", years: "2005–2015" },
-            { stage: "Industry 4.0", years: "2015–2019" },
-            { stage: "SaaS & AI", years: "2019–Present" },
+            { stage: "Industry 4.0 & ERP", years: "2015–2022" },
+            { stage: "SaaS, analytics & BI", years: "2022–Present" },
           ].map((item, i, arr) => (
             <div key={item.stage} className="flex items-center gap-2">
               <div className="rounded-lg border border-white/12 bg-white/4 px-3 py-1.5 text-center">
@@ -245,7 +288,7 @@ export default function ExperiencePage() {
             {roles.map((role) => {
               const isOpen = expanded === role.company;
               return (
-                <div key={role.company} className="sm:pl-10 relative">
+                <div key={role.company} id={roleId(role.company)} className="sm:pl-10 relative scroll-mt-28">
                   {/* Timeline dot */}
                   <div
                     className={`absolute left-0 top-5 w-6 h-6 rounded-full border-2 border-slate-900 hidden sm:flex items-center justify-center ${role.dotColor}`}
@@ -307,10 +350,10 @@ export default function ExperiencePage() {
                         {role.outcomes.length > 0 && (
                           <div className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2">
                             {role.outcomes.map((o) => (
-                              <div key={o.label} className="rounded-lg border border-white/8 bg-white/3 p-3 text-center">
-                                <div className="text-base font-bold text-accent">{o.value}</div>
-                                <div className="text-xs text-slate-500 mt-0.5 leading-snug">{o.label}</div>
-                              </div>
+                              <Link key={o.label} href={(o.href ?? "/roi") as Route} className="stat-link rounded-lg border border-white/8 bg-white/3 p-3 text-center">
+                                <div className="stat-v text-base font-bold text-accent">{o.value}</div>
+                                <div className="text-xs text-slate-500 mt-0.5 leading-snug">{o.label} →</div>
+                              </Link>
                             ))}
                           </div>
                         )}

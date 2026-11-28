@@ -12,12 +12,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Executive Dashboards at Scale | Soumen Roy",
     url: canonical("/case-studies/executive-dashboards-scale"),
+    images: [{ url: "/og?title=Executive+Dashboards+at+Scale&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 
 export default function ExecutiveDashboardsScale() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "Executive Dashboards", href: "/case-studies/executive-dashboards-scale" }]} />
       <h1 className="text-3xl font-bold mb-4 text-accent">Executive Dashboards at Scale</h1>
 
@@ -105,7 +106,7 @@ export default function ExecutiveDashboardsScale() {
         <div className="mt-8 flex gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
             aria-label="Explore how executive dashboards can accelerate decision-making"
           >
             Explore how executive dashboards can accelerate decision-making →

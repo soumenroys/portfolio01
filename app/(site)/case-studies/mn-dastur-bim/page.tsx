@@ -47,7 +47,7 @@ export default function MNDasturBIM() {
     <>
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "M. N. Dastur", href: "/case-studies/mn-dastur-bim" }]} />
 
-      <div className="max-w-4xl mx-auto py-12 px-6">
+      <div className="max-w-6xl mx-auto py-12 px-6">
         {/* Top back link */}
         <Link
           href="/case-studies"
@@ -89,6 +89,7 @@ export default function MNDasturBIM() {
             <ul className="mt-2 list-disc list-inside text-slate-300 space-y-2">
               <li><span className="font-semibold">BIM Playbook &amp; Standards:</span> LOD/LOI, naming, modeling conventions, QA gates, audit checklists.</li>
               <li><span className="font-semibold">Common Data Environment (CDE):</span> Governed model/file lifecycle, versioning, approvals, and traceability.</li>
+              <li><span className="font-semibold">Document &amp; Drawing Management (DMS):</span> One controlled home for every drawing and engineering document across disciplines — revisions, approvals and issue to site.</li>
               <li><span className="font-semibold">Discipline Templates &amp; Libraries:</span> Standard families and reusable components to accelerate multi-discipline delivery.</li>
               <li><span className="font-semibold">Model Coordination:</span> Weekly clash detection, issue tracking, and closure SLAs; 3D review rituals.</li>
               <li><span className="font-semibold">Change Management:</span> Champions network, role-based training, and “model is the contract” governance.</li>
@@ -155,13 +156,13 @@ export default function MNDasturBIM() {
         <div className="mt-10 flex flex-wrap gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-black hover:bg-accent/90 transition"
+            className="inline-flex items-center rounded-lg bg-accent px-5 py-2 text-sm font-medium text-accent-ink hover:bg-accent/90 transition"
           >
             Explore how BIM modernization can improve project performance →
           </Link>
           <Link
             href="/contact"
-            className="inline-flex items-center rounded-lg border border-accent px-5 py-2 text-sm font-medium text-accent hover:bg-accent hover:text-white transition"
+            className="inline-flex items-center rounded-lg border border-accent px-5 py-2 text-sm font-medium text-accent hover:bg-accent hover:text-accent-ink transition"
           >
             Book a 20-min Intro
           </Link>

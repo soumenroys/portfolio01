@@ -1,408 +1,190 @@
-// /components/Navbar.tsx
+// components/Navbar.tsx
+// Sticky pill navigation in the "executive console" style. Desktop shows the
+// four page groups as menus; small screens get a full-height drawer listing
+// every page. The theme button flips html[data-theme] and remembers the choice.
 "use client";
 
-import { useState, useRef, useEffect } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import type { Route } from "next";
-import { motion, AnimatePresence } from "framer-motion";
-import {
-  ChevronDown,
-  Menu,
-  X,
-  Home,
-  Briefcase,
-  BookOpen,
-  Compass,
-  MessageCircle,
-  FolderOpen,
-  Factory,
-  BarChart3,
-  Database,
-  Cpu,
-  TrendingUp,
-  Mic,
-  Heart,
-  User,
-  PenLine,
-} from "lucide-react";
+import { usePathname } from "next/navigation";
+import { GROUPS } from "@/lib/sitemap";
 
-type ChildItem = { href: Route; label: string; icon?: React.ReactNode; dividerBefore?: boolean };
-type NavItem = {
-  href: Route;
-  label: string;
-  icon?: React.ReactNode;
-  children?: ChildItem[];
-};
+function subscribeTheme(cb: () => void) {
+  const obs = new MutationObserver(cb);
+  obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  return () => obs.disconnect();
+}
+const readTheme = (): "light" | "dark" => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+
+function useTheme() {
+  const theme = useSyncExternalStore(subscribeTheme, readTheme, () => "light" as const);
+  const toggle = () => {
+    const next = theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try {
+      localStorage.setItem("theme", next);
+    } catch {}
+  };
+  return { theme, toggle };
+}
+
+export function ThemeIcon({ theme }: { theme: "light" | "dark" }) {
+  return theme === "dark" ? (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <circle cx="12" cy="12" r="4.5" />
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+    </svg>
+  ) : (
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+      <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" />
+    </svg>
+  );
+}
 
 export default function Navbar() {
   const pathname = usePathname();
-
-  const [activeDropdown, setActiveDropdown] = useState<number | null>(null);
-  const [mobileOpen, setMobileOpen] = useState(false);
+  const { theme, toggle } = useTheme();
+  const [open, setOpen] = useState<number | null>(null);
+  const [drawer, setDrawer] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const navRef = useRef<HTMLElement | null>(null);
 
-  const dropdownRefs = useRef<Array<HTMLElement | null>>([]);
-  const openedViaKeyboard = useRef(false);
-
-  // Scroll-aware background
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", onScroll, { passive: true });
+    const onScroll = () => setScrolled(window.scrollY > 12);
     onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const links: NavItem[] = [
-    { href: "/", label: "Home", icon: <Home size={16} /> },
-    { href: "/about", label: "About", icon: <User size={16} /> },
-    {
-      href: "/case-studies",
-      label: "Case Studies",
-      icon: <FolderOpen size={16} />,
-      children: [
-        { href: "/case-studies/openlm", label: "OpenLM", icon: <BarChart3 size={16} /> },
-        { href: "/case-studies/grp", label: "GRP Steel", icon: <Database size={16} /> },
-        { href: "/case-studies/tata-steel", label: "Tata Steel", icon: <Factory size={16} /> },
-        { href: "/case-studies/mn-dastur-bim", label: "M. N. Dastur", icon: <Factory size={16} /> },
-        { href: "/roi", label: "ROI & Business Impact", icon: <TrendingUp size={16} />, dividerBefore: true },
-        { href: "/talks", label: "Talks & Presentations", icon: <Mic size={16} /> },
-      ],
-    },
-    { href: "/experience", label: "Experience", icon: <Briefcase size={16} /> },
-    { href: "/expertise", label: "Expertise", icon: <Cpu size={16} /> },
-    { href: "/publications", label: "Publications", icon: <BookOpen size={16} /> },
-    { href: "/writing", label: "Writing", icon: <PenLine size={16} /> },
-    { href: "/approach", label: "Approach", icon: <Compass size={16} /> },
-    { href: "/imotara", label: "Initiatives", icon: <Heart size={16} /> },
-    { href: "/contact", label: "Contact", icon: <MessageCircle size={16} /> },
-  ];
-
-  const isCaseStudiesActive =
-    pathname?.startsWith?.("/case-studies") ||
-    pathname === "/roi" ||
-    pathname === "/talks" ||
-    false;
-
-  // Move focus into the submenu only when it was opened from the keyboard.
-  // This used to run on every activeDropdown change, and since hovering sets
-  // activeDropdown, merely passing the mouse over "Case Studies" yanked focus
-  // out of whatever the user was typing in and could scroll the page.
+  // Close menus on navigation (adjusting state during render, not in an effect),
+  // and on outside click and Escape.
+  const [navPath, setNavPath] = useState(pathname);
+  if (navPath !== pathname) {
+    setNavPath(pathname);
+    setOpen(null);
+    setDrawer(false);
+  }
   useEffect(() => {
-    if (activeDropdown !== null && openedViaKeyboard.current) {
-      dropdownRefs.current[0]?.focus();
-      openedViaKeyboard.current = false;
-    }
-  }, [activeDropdown]);
-
-  useEffect(() => {
+    const onDown = (e: PointerEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) setOpen(null);
+    };
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
-        setActiveDropdown(null);
-        setMobileOpen(false);
+        setOpen(null);
+        setDrawer(false);
       }
     };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
   }, []);
-
   useEffect(() => {
-    function handleClickOutside(e: MouseEvent) {
-      const target = e.target as HTMLElement;
-      if (!target.closest("nav")) setActiveDropdown(null);
-    }
-    if (activeDropdown !== null) {
-      document.addEventListener("mousedown", handleClickOutside);
-    }
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, [activeDropdown]);
+    document.body.style.overflow = drawer ? "hidden" : "";
+  }, [drawer]);
 
-  useEffect(() => {
-    function handleClickOutside(e: MouseEvent) {
-      const target = e.target as HTMLElement;
-      if (!target.closest("nav") && !target.closest("[aria-label='Mobile menu']")) {
-        setMobileOpen(false);
-      }
-    }
-    if (mobileOpen) {
-      document.addEventListener("mousedown", handleClickOutside);
-    }
-    return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, [mobileOpen]);
-
-  // Close both menus when the route changes — including browser back/forward,
-  // which never fires the links' own onClick handlers.
-  //
-  // Adjusted during render rather than in an effect. React handles a setState
-  // during render of the same component by re-running it before committing, so
-  // the menus never paint open on the new route; an effect would let one frame
-  // through first. This is also what react-hooks/set-state-in-effect asks for.
-  const [lastPathname, setLastPathname] = useState(pathname);
-  if (lastPathname !== pathname) {
-    setLastPathname(pathname);
-    setActiveDropdown(null);
-    setMobileOpen(false);
-  }
-
-  const handleKeyDown = (
-    e: React.KeyboardEvent<HTMLElement>,
-    parentIndex: number,
-    childIndex?: number
-  ) => {
-    if ((e.key === "Enter" || e.key === " ") && childIndex === undefined) {
-      if (links[parentIndex].children) {
-        e.preventDefault();
-        openedViaKeyboard.current = true;
-        setActiveDropdown(parentIndex);
-      }
-      return;
-    }
-    if (activeDropdown !== parentIndex || !links[parentIndex].children) return;
-    const total = links[parentIndex].children!.length;
-    if (e.key === "ArrowDown") {
-      e.preventDefault();
-      const next = childIndex === undefined ? 0 : (childIndex + 1) % total;
-      dropdownRefs.current[next]?.focus();
-      return;
-    }
-    if (e.key === "ArrowUp") {
-      e.preventDefault();
-      const prev = childIndex === undefined ? total - 1 : (childIndex - 1 + total) % total;
-      dropdownRefs.current[prev]?.focus();
-      return;
-    }
-    if (e.key === "Escape") {
-      e.preventDefault();
-      setActiveDropdown(null);
-      return;
-    }
-    if (e.key === "Tab") {
-      if (e.shiftKey) {
-        if (childIndex === 0) {
-          e.preventDefault();
-          setActiveDropdown(null);
-          const parentAnchors = document.querySelectorAll<HTMLElement>("nav a, nav [role='menuitem']");
-          parentAnchors[parentIndex]?.focus();
-        } else {
-          e.preventDefault();
-          dropdownRefs.current[(childIndex! - 1 + total) % total]?.focus();
-        }
-      } else {
-        if (childIndex === total - 1) {
-          e.preventDefault();
-          setActiveDropdown(null);
-          const parentAnchors = document.querySelectorAll<HTMLElement>("nav a, nav [role='menuitem']");
-          parentAnchors[parentIndex + 1]?.focus();
-        } else {
-          e.preventDefault();
-          dropdownRefs.current[childIndex === undefined ? 0 : childIndex + 1]?.focus();
-        }
-      }
-    }
-  };
+  const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(href + "/"));
+  const groupActive = (i: number) => GROUPS[i].pages.some((p) => isActive(p.href));
 
   return (
-    <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-slate-900/92 backdrop-blur-md border-b border-white/8 shadow-lg shadow-black/25"
-          : "bg-transparent border-b border-transparent"
-      }`}
-    >
-      <nav
-        className="mx-auto max-w-6xl px-4 py-3 flex items-center justify-between"
-        aria-label="Main navigation"
-      >
-        {/* Logo */}
-        <Link
-          href="/"
-          className="font-semibold tracking-tight inline-flex items-center gap-1 group"
-        >
-          <span className="text-accent group-hover:text-accent/80 transition-colors">Soumen</span>
-          <span className="group-hover:text-slate-300 transition-colors">Roy</span>
+    <header className={`site-head${scrolled ? " scrolled" : ""}`}>
+      <div className="wrap">
+        <Link className="brand" href="/">
+          Soumen Roy
+          <small>Technology &amp; transformation leadership</small>
         </Link>
 
-        {/* Desktop nav */}
-        <ul className="hidden md:flex gap-1 text-sm items-center">
-          {links.map((item, index) => {
-            const isActive =
-              item.href === "/case-studies"
-                ? isCaseStudiesActive
-                : pathname === item.href;
-
-            if (item.children) {
-              const isOpen = activeDropdown === index;
-              return (
-                <li
-                  key={item.href}
-                  className="relative"
-                  onMouseEnter={() => setActiveDropdown(index)}
-                  onMouseLeave={() => setActiveDropdown(null)}
-                >
-                  <button
-                    onClick={() => setActiveDropdown((p) => (p === index ? null : index))}
-                    aria-expanded={isOpen}
-                    aria-haspopup="true"
-                    onKeyDown={(e) => handleKeyDown(e, index)}
-                    className={`px-3 py-2 rounded-md transition font-medium inline-flex items-center gap-1.5 ${
-                      isActive
-                        ? "bg-accent/15 text-accent"
-                        : "text-slate-300 hover:text-white hover:bg-white/8"
-                    } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-1 focus-visible:ring-offset-slate-900`}
-                  >
-                    <span>{item.label}</span>
-                    <motion.span
-                      animate={{ rotate: isOpen ? 180 : 0 }}
-                      transition={{ duration: 0.18 }}
-                      className="inline-block text-slate-500"
-                      aria-hidden
-                    >
-                      <ChevronDown size={14} />
-                    </motion.span>
-                  </button>
-                  <AnimatePresence>
-                    {isOpen && (
-                      <motion.ul
-                        key="submenu"
-                        initial={{ opacity: 0, y: -6, scale: 0.98 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        exit={{ opacity: 0, y: -6, scale: 0.98 }}
-                        transition={{ duration: 0.18, ease: "easeOut" }}
-                        className="absolute mt-1.5 bg-slate-950/95 backdrop-blur-sm border border-white/10 rounded-xl shadow-xl shadow-black/40 py-2 w-64 z-50"
-                        role="menu"
-                        aria-label={`${item.label} submenu`}
+        <nav className="nav" aria-label="Main" ref={navRef}>
+          {GROUPS.map((g, i) => (
+            <div className="dd" key={g.title}>
+              <button
+                aria-expanded={open === i}
+                aria-haspopup="true"
+                aria-current={groupActive(i) ? "page" : undefined}
+                onClick={() => setOpen(open === i ? null : i)}
+                onMouseEnter={() => setOpen(i)}
+              >
+                {g.title}
+                <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" aria-hidden="true">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </button>
+              {open === i && (
+                <div className="menu" role="menu" onMouseLeave={() => setOpen(null)}>
+                  {g.pages.map((p, k) => (
+                    <div key={p.href}>
+                      {k === 1 && g.pages[0].href === g.href && g.title !== "About" ? <hr /> : null}
+                      <Link
+                        role="menuitem"
+                        href={p.href as Route}
+                        aria-current={isActive(p.href) ? "page" : undefined}
                       >
-                        {item.children!.map((child, childIndex) => {
-                          const subActive = pathname === child.href;
-                          return (
-                            <li key={child.href} role="none">
-                              {child.dividerBefore && (
-                                <div className="my-1.5 mx-3 border-t border-white/8" />
-                              )}
-                              {/* Real anchors, not divs. As divs these had no href, so
-                                  cmd-click, open-in-new-tab and status-bar preview all
-                                  failed — and six case-study URLs were invisible to
-                                  crawlers following the nav. */}
-                              <Link
-                                href={child.href}
-                                role="menuitem"
-                                onClick={() => setActiveDropdown(null)}
-                                onKeyDown={(e) => handleKeyDown(e, index, childIndex)}
-                                ref={(el) => { dropdownRefs.current[childIndex] = el; }}
-                                className={`flex items-center gap-2.5 mx-2 px-3 py-2 rounded-lg text-sm transition focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-accent ${
-                                  subActive
-                                    ? "bg-accent/15 text-accent font-medium"
-                                    : "text-slate-300 hover:text-white hover:bg-white/8"
-                                }`}
-                              >
-                                <span className="text-slate-500">{child.icon}</span>
-                                <span>{child.label}</span>
-                              </Link>
-                            </li>
-                          );
-                        })}
-                      </motion.ul>
-                    )}
-                  </AnimatePresence>
-                </li>
-              );
-            }
-
-            return (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className={`px-3 py-2 rounded-md transition font-medium inline-flex items-center gap-1.5 ${
-                    isActive
-                      ? "bg-accent/15 text-accent"
-                      : "text-slate-300 hover:text-white hover:bg-white/8"
-                  } focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-1 focus-visible:ring-offset-slate-900`}
-                >
-                  <span>{item.label}</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-
-        {/* Mobile toggle */}
-        <div className="md:hidden">
-          <button
-            aria-label="Toggle menu"
-            onClick={() => setMobileOpen((s) => !s)}
-            className="p-2 rounded-md text-slate-400 hover:text-white hover:bg-white/8 transition"
-          >
-            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
-          </button>
-        </div>
-      </nav>
-
-      {/* Mobile menu */}
-      <AnimatePresence>
-        {mobileOpen && (
-          <motion.div
-            initial={{ opacity: 0, y: -8 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.2, ease: "easeOut" }}
-            className="md:hidden bg-slate-950/98 backdrop-blur-md border-t border-white/8 px-4 py-4"
-            role="dialog"
-            aria-label="Mobile menu"
-          >
-            <div className="space-y-1">
-              {links.map((item) => {
-                const isActive =
-                  item.href === "/case-studies"
-                    ? isCaseStudiesActive
-                    : pathname === item.href;
-                return (
-                  <div key={item.href}>
-                    <Link
-                      href={item.href}
-                      className={`flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition ${
-                        isActive
-                          ? "bg-accent/15 text-accent"
-                          : "text-slate-300 hover:text-white hover:bg-white/8"
-                      }`}
-                      onClick={() => setMobileOpen(false)}
-                    >
-                      <span className="text-slate-500">{item.icon}</span>
-                      <span>{item.label}</span>
-                    </Link>
-
-                    {item.children && (
-                      <div className="ml-9 mt-1 space-y-0.5 mb-2">
-                        {item.children.map((child) => {
-                          const subActive = pathname === child.href;
-                          return (
-                            <div key={child.href}>
-                              {child.dividerBefore && (
-                                <div className="my-1.5 border-t border-white/8" />
-                              )}
-                              <Link
-                                href={child.href}
-                                className={`flex items-center gap-2.5 px-3 py-2 rounded-lg text-sm transition ${
-                                  subActive
-                                    ? "bg-accent/15 text-accent font-medium"
-                                    : "text-slate-400 hover:text-white hover:bg-white/8"
-                                }`}
-                                onClick={() => setMobileOpen(false)}
-                              >
-                                <span className="text-slate-600">{child.icon}</span>
-                                <span>{child.label}</span>
-                              </Link>
-                            </div>
-                          );
-                        })}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
+                        {p.label}
+                        {p.note ? <small>{p.note}</small> : null}
+                      </Link>
+                    </div>
+                  ))}
+                </div>
+              )}
             </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+          ))}
+          <Link href={"/publications" as Route} aria-current={isActive("/publications") ? "page" : undefined}>
+            Book
+          </Link>
+          <Link href={"/imotara" as Route} aria-current={isActive("/imotara") ? "page" : undefined}>
+            Imotara
+          </Link>
+          <button className="theme-btn" onClick={toggle} aria-label={theme === "dark" ? "Switch to light theme" : "Switch to dark theme"}>
+            <ThemeIcon theme={theme} />
+          </button>
+          <Link className="cta" href={"/contact" as Route}>
+            Contact
+          </Link>
+        </nav>
+
+        <button className="burger" onClick={() => setDrawer(true)} aria-expanded={drawer} aria-controls="drawer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          Menu
+        </button>
+      </div>
+
+      {drawer && (
+        <div className="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="All pages">
+          <div className="top">
+            <Link className="brand" href="/">
+              Soumen Roy
+            </Link>
+            <div style={{ display: "flex", gap: 8 }}>
+              <button className="burger" onClick={toggle} aria-label="Switch theme">
+                <ThemeIcon theme={theme} />
+              </button>
+              <button className="burger" onClick={() => setDrawer(false)} aria-label="Close menu">
+                ✕
+              </button>
+            </div>
+          </div>
+          <div className="grp">
+            <Link href="/" aria-current={pathname === "/" ? "page" : undefined}>
+              Home
+            </Link>
+          </div>
+          {GROUPS.map((g) => (
+            <div className="grp" key={g.title}>
+              <b>{g.title}</b>
+              {g.pages.map((p) => (
+                <Link key={p.href} href={p.href as Route} aria-current={isActive(p.href) ? "page" : undefined}>
+                  {p.label}
+                </Link>
+              ))}
+            </div>
+          ))}
+        </div>
+      )}
     </header>
   );
 }

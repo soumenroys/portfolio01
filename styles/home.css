@@ -240,3 +240,9 @@ body.sheet-open .home .sheet{transform:none}
 .home .eyebrow a:hover{color:var(--accent)}
 .home .scrim{z-index:80}.home .sheet{z-index:81}
 .home .eyebrow{flex-wrap:wrap;row-gap:2px}.home .eyebrow a{white-space:nowrap}
+.home .me{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.home .me .ph{flex:0 0 auto;width:84px;height:84px;border-radius:50%;overflow:hidden;border:3px solid var(--card);box-shadow:var(--shadow);background:#fff}
+.home .me .ph img{width:100%;height:auto;transform:scale(1.2) translateY(4%);transform-origin:50% 20%}
+.home .me b{display:block;font-weight:800;font-size:20px;letter-spacing:-.01em;color:var(--ink)}
+.home .me span{font-size:13px;color:var(--muted)}
+.home .me a{text-decoration:none;font-weight:600}

@@ -64,9 +64,52 @@ export default function HomeClient() {
       router.push(href as Route);
     };
     root?.addEventListener("click", onClick);
+
+    // Full-screen view of the 3D plant. Uses the Fullscreen API where it
+    // exists and a fixed overlay elsewhere (iPhone Safari has no element
+    // fullscreen). The scene re-fits on the window resize event.
+    const box = document.getElementById("twinBox");
+    const refit = () => window.dispatchEvent(new Event("resize"));
+    const setMax = (on: boolean) => {
+      box?.classList.toggle("max", on);
+      document.body.classList.toggle("twin-max", on);
+      document.querySelectorAll<HTMLElement>("[data-fs]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(on));
+        if (b.classList.contains("fs-btn")) b.setAttribute("aria-label", on ? "Exit full screen" : "Full screen");
+      });
+      requestAnimationFrame(refit);
+    };
+    const isMax = () => !!box?.classList.contains("max");
+    const onFs = (e: Event) => {
+      const btn = (e.target as Element | null)?.closest?.("[data-fs]");
+      if (!btn || !box) return;
+      e.preventDefault();
+      if (isMax()) {
+        if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+        setMax(false);
+        return;
+      }
+      setMax(true);
+      if (box.requestFullscreen) box.requestFullscreen().catch(() => {});
+    };
+    const onFsChange = () => {
+      if (!document.fullscreenElement && isMax()) setMax(false);
+      else refit();
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && isMax()) setMax(false);
+    };
+    root?.addEventListener("click", onFs);
+    document.addEventListener("fullscreenchange", onFsChange);
+    document.addEventListener("keydown", onKey);
+
     return () => {
       cancelled = true;
       root?.removeEventListener("click", onClick);
+      root?.removeEventListener("click", onFs);
+      document.removeEventListener("fullscreenchange", onFsChange);
+      document.removeEventListener("keydown", onKey);
+      document.body.classList.remove("twin-max");
       destroy?.();
     };
   }, [router]);

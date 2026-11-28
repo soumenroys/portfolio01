@@ -246,3 +246,22 @@ body.sheet-open .home .sheet{transform:none}
 .home .me b{display:block;font-weight:800;font-size:20px;letter-spacing:-.01em;color:var(--ink)}
 .home .me span{font-size:13px;color:var(--muted)}
 .home .me a{text-decoration:none;font-weight:600}
+
+/* Hero text in two columns; the 3D plant gets its own full-width landscape band */
+.home .hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:end;gap:20px 48px;padding-bottom:18px}
+.home .hero-r{padding-bottom:6px}
+.home .hero-r .quote{margin-top:0}
+@media(max-width:900px){.home .hero{grid-template-columns:1fr;align-items:start}}
+.home .twinsec{padding:8px clamp(12px,2.2vw,32px) 10px;max-width:1680px;margin:0 auto}
+.home .twinsec .twin{aspect-ratio:2.15/1!important;max-height:80vh;min-height:440px;width:100%}
+@media(max-width:700px){.home .twinsec .twin{aspect-ratio:1/1.3!important;min-height:0;max-height:none}}
+.home .twin-cap{justify-content:space-between;flex-wrap:wrap}
+.home .twin-cap span{display:flex;align-items:center;gap:8px}
+.home .fs-open{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 13px "Plus Jakarta Sans",system-ui,sans-serif;border-radius:999px;padding:7px 14px;cursor:pointer;box-shadow:var(--shadow)}
+.home .fs-open:hover{background:var(--ink);color:var(--bg)}
+.home .twin .zoom .fs-btn{display:grid;place-items:center}
+/* Full screen (native API, or a fixed overlay where the API is missing, e.g. iPhone) */
+.home .twin.max{position:fixed!important;inset:0;z-index:200;width:100vw!important;height:100vh;height:100dvh;max-height:none!important;min-height:0!important;aspect-ratio:auto!important;border-radius:0;border:0}
+.home .twin:fullscreen{width:100vw;height:100vh;max-height:none;aspect-ratio:auto!important;border-radius:0;border:0}
+body.twin-max{overflow:hidden}
+.home .twin.max .fs-btn svg,.home .twin:fullscreen .fs-btn svg{display:none}.home .twin.max .fs-btn::after,.home .twin:fullscreen .fs-btn::after{content:"✕";font:600 15px system-ui}

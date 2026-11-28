@@ -84,6 +84,22 @@ export default function PublicationsPage() {
             >
               Buy on Amazon →
             </a>
+            <a
+              href="https://www.amazon.in/dp/B0F9GXGZ96"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/10 text-sm hover:bg-white/5 transition"
+            >
+              Amazon India →
+            </a>
+            <a
+              href="https://www.3dplantengineering.com/#buy"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl border border-white/10 text-sm hover:bg-white/5 transition"
+            >
+              All 15 Amazon stores, Flipkart &amp; publisher →
+            </a>
 
             {/* Buttons now open the contact/download form modal */}
             <button

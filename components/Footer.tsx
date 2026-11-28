@@ -1,43 +1,47 @@
-import { NAME, ROLE, LINKEDIN, TAGLINE } from "@/lib/constants";
+// components/Footer.tsx
+// Full sitemap on every page, so no page on the site is more than one click away.
+import Link from "next/link";
+import type { Route } from "next";
+import { NAME, ROLE, LINKEDIN, LOCATION } from "@/lib/constants";
 import { BUILD_DATE_ISO, BUILD_DATE_SHORT } from "@/lib/buildInfo";
+import { GROUPS } from "@/lib/sitemap";
 import EmailLink from "@/components/EmailLink";
 
 export default function Footer() {
   return (
-    <footer className="mt-20 border-t border-white/8">
-      <div className="mx-auto max-w-6xl px-4 py-10">
-        <div className="grid sm:grid-cols-2 gap-6 items-start">
-          {/* Left: identity */}
-          <div>
-            <p className="font-semibold text-slate-100">{NAME}</p>
-            <p className="text-sm text-slate-400 mt-0.5">{ROLE}</p>
-            <p className="text-xs text-slate-500 mt-2 max-w-xs leading-relaxed">{TAGLINE}</p>
+    <footer>
+      <nav className="sitemap" aria-label="All pages">
+        <div className="wrap cols">
+          <div className="id">
+            <p className="nm">{NAME}</p>
+            <p>{ROLE}</p>
+            <p style={{ marginTop: 12 }}>
+              <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">
+                LinkedIn
+              </a>
+              <EmailLink />
+              <Link href={"/contact" as Route}>Start a conversation</Link>
+            </p>
           </div>
-
-          {/* Right: links */}
-          <div className="flex flex-col gap-1.5 text-sm sm:items-end">
-            <a
-              href={LINKEDIN}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-400 hover:text-accent transition"
-            >
-              LinkedIn
-            </a>
-            <EmailLink className="text-slate-400 hover:text-accent transition" />
-            <a href="/contact" className="text-slate-400 hover:text-accent transition">
-              Start a Conversation
-            </a>
-          </div>
+          {GROUPS.map((g) => (
+            <div key={g.title}>
+              <b>{g.title}</b>
+              {g.pages.map((p) => (
+                <Link key={p.href} href={p.href as Route}>
+                  {p.label}
+                </Link>
+              ))}
+            </div>
+          ))}
         </div>
-
-        <div className="mt-8 pt-6 border-t border-white/6 text-xs text-slate-600 flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-          <span>© {new Date().getFullYear()} {NAME}. All rights reserved.</span>
-          <span>
-            Last Updated on{" "}
-            <time dateTime={BUILD_DATE_ISO}>{BUILD_DATE_SHORT}</time>
-          </span>
-        </div>
+      </nav>
+      <div className="wrap foot">
+        <span>
+          © {new Date().getFullYear()} {NAME} · {LOCATION}
+        </span>
+        <span>
+          Last updated <time dateTime={BUILD_DATE_ISO}>{BUILD_DATE_SHORT}</time>
+        </span>
       </div>
     </footer>
   );

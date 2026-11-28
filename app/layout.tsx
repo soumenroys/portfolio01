@@ -1,20 +1,35 @@
 // app/layout.tsx
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Plus_Jakarta_Sans, Newsreader, JetBrains_Mono } from "next/font/google";
 import "./../styles/globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import GAReporter from "@/components/GAReporter";
+import CvGate from "@/components/CvGate";
 import { Suspense } from "react";
 import { NAME, ROLE, TAGLINE } from "@/lib/constants";
 import Script from "next/script";
 import { site } from "@/lib/seo";
 
-const inter = Inter({
+const display = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-display",
   display: "swap",
 });
+const serif = Newsreader({
+  subsets: ["latin"],
+  style: ["italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
+const mono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+  display: "swap",
+});
+
+// Runs before first paint so a returning dark-theme visitor never sees a light flash.
+const THEME_INIT = `try{var t=localStorage.getItem("theme");if(t==="dark")document.documentElement.dataset.theme="dark"}catch(e){}`;
 
 const OG_IMAGE = "/og?title=Soumen+Roy&sub=AI%2C+SaaS+%26+Enterprise+Transformation+Leader";
 
@@ -102,21 +117,35 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  themeColor: "#0b0f1a",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#F3F5F8" },
+    { media: "(prefers-color-scheme: dark)", color: "#070C16" },
+  ],
   colorScheme: "dark light",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={inter.variable}>
+    <html
+      lang="en"
+      data-theme="light"
+      className={`${display.variable} ${serif.variable} ${mono.variable}`}
+      suppressHydrationWarning
+    >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: THEME_INIT }} />
+      </head>
       <body suppressHydrationWarning className="font-sans">
         <Navbar />
+        <Suspense fallback={null}>
+          <CvGate />
+        </Suspense>
         {/* Wrap hooks like useSearchParams/usePathname in Suspense */}
         <Suspense fallback={null}>
           <GAReporter />
         </Suspense>
 
-        <main className="mx-auto max-w-6xl px-4 py-10">{children}</main>
+        <main id="top">{children}</main>
         <Footer />
 
         {/* Google Analytics 4 */}
@@ -187,7 +216,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 "AI Strategy", "SaaS", "Digital Transformation",
                 "Industry 4.0", "Data Platforms", "Enterprise Architecture",
                 "3D Plant Engineering", "BIM", "Photogrammetry", "LiDAR",
-                "OT/IT Convergence", "Steel Manufacturing", "Mental Health Technology"
+                "OT/IT Convergence", "Steel Manufacturing", "Business Intelligence", "HPC Analytics"
               ],
               // Ties the Person entity to the book. Without this the authorship
               // credential is prose only — invisible to anything reading structured data.

@@ -67,7 +67,7 @@ export default function PublicationsWithLinks() {
               href={r.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+              className="inline-flex items-center gap-2 px-3 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
             >
               Watch recording
             </a>

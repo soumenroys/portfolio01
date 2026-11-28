@@ -105,7 +105,7 @@ export default function ExecutiveDashboardsScale() {
         <div className="mt-8 flex gap-4">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
             aria-label="Explore how executive dashboards can accelerate decision-making"
           >
             Explore how executive dashboards can accelerate decision-making →

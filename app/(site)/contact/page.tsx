@@ -104,7 +104,7 @@ export default function ContactPage() {
             <div className="mt-4">
               <Link
                 href={requestCallHref}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+                className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
               >
                 Request 20-min intro
               </Link>

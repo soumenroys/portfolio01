@@ -329,7 +329,7 @@ export default function ContactForm({
 
         <div className="flex items-center gap-3">
           <button type="submit" disabled={loading}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition disabled:opacity-50">
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition disabled:opacity-50">
             {loading ? "Sending code…" : "Send verification code"}
           </button>
           {mode === "modal" && onClose && (
@@ -374,7 +374,7 @@ export default function ContactForm({
 
         <div className="flex items-center gap-3 flex-wrap">
           <button type="submit" disabled={loading}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition disabled:opacity-50">
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition disabled:opacity-50">
             {loading ? "Verifying…" : "Verify & Download"}
           </button>
           <button type="button" disabled={loading}
@@ -497,7 +497,7 @@ export default function ContactForm({
 
       <div className="flex items-center gap-3 flex-wrap">
         <button type="submit" disabled={loading}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition disabled:opacity-50">
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition disabled:opacity-50">
           {loading ? "Sending…" : "Send message"}
         </button>
 

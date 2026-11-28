@@ -165,7 +165,7 @@ export default function ExperiencePage() {
         <div className="mt-5 flex flex-wrap gap-3">
           <button
             onClick={() => openFormFor(RESUME_URL as string)}
-            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium text-sm hover:opacity-90 transition"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium text-sm hover:opacity-90 transition"
           >
             Download CV
           </button>

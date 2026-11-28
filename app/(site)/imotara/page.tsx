@@ -417,7 +417,7 @@ export default function ImotaraPage() {
         <div className="mt-4 flex flex-wrap gap-3">
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
           >
             Get in touch
           </Link>

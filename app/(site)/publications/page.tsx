@@ -80,7 +80,7 @@ export default function PublicationsPage() {
               href="https://www.amazon.com/dp/B0F7M239VJ"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
             >
               Buy on Amazon →
             </a>
@@ -221,7 +221,7 @@ export default function PublicationsPage() {
           href="https://www.amazon.com/dp/B0F7M239VJ"
           target="_blank"
           rel="noreferrer"
-          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition"
+          className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition"
         >
           Buy on Amazon →
         </a>

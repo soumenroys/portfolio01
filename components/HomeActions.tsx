@@ -23,7 +23,7 @@ export default function HomeActions() {
       <div className="mt-5 flex flex-wrap gap-3 justify-center md:justify-start">
         <a
           href="/contact"
-          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition text-sm"
+          className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition text-sm"
         >
           Start a Conversation
         </a>

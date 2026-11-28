@@ -215,7 +215,7 @@ export default function AboutPage() {
         </p>
         <Link
           href="/contact"
-          className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent text-white font-medium hover:opacity-95 transition text-sm"
+          className="mt-4 inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-accent text-accent-ink font-medium hover:opacity-95 transition text-sm"
         >
           Start a conversation
         </Link>

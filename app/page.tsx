@@ -10,7 +10,7 @@ import "./../styles/home.css";
 export const metadata: Metadata = {
   title: `${NAME} — ${ROLE}`,
   description:
-    "AI, SaaS & Enterprise Transformation Leader with 28+ years of experience delivering scalable platforms, $50M+ ROI, and digital transformation across manufacturing, SaaS, and industrial engineering.",
+    "Soumen Roy, AI, SaaS & Enterprise Transformation Leader (Kolkata, India): 28+ years from construction and plant engineering to steel and enterprise SaaS. Digital twins, Industry 4.0, BIM, photogrammetry, AI/ML for manufacturing, data platforms and live BI; $50M+ measured ROI. Author of Mastering 3D Plant Engineering.",
   alternates: { canonical: canonical("/") },
   openGraph: {
     url: canonical("/"),
@@ -69,7 +69,23 @@ const faqSchema = {
       "name": "What is Imotara?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Imotara is a philanthropic mental-wellness movement that Soumen Roy started and continues to carry forward. For young people it builds resilience and a healthier relationship with technology; for older people it offers trust and company that ease loneliness. It is free, private and available in 22 languages."
+        "text": "Imotara is a CSR and philanthropic mental-wellness movement that Soumen Roy started and continues to carry forward. For young people it builds resilience and a healthier relationship with technology; for older people it offers trust and company that ease loneliness. It is free, private and available in 22 languages."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is Soumen Roy's career path?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Soumen Roy started in construction at Larsen & Toubro ECC on a greenfield refinery, then did site surveying and irrigation automation at RITES. At Cadworld (2000–2005) he led a 30-member R&D team on satellite and aerial photogrammetry that fed Google's 3D mapping data pipeline. At M. N. Dastur (2005–2015) he moved engineering onto BIM across 32 disciplines. At Tata Steel (2015–2018) he led drone, LiDAR and digital-twin work across 800+ acres of a live plant. At Gunung Raja Paksi in Indonesia (2019–2022) he re-architected ERP across 25+ departments ahead of the company's IPO. Since 2022 he has led engineering and product at OpenLM, building a microservices platform with Spark streaming, live BI, what-if analysis and plain-language questions answered from BI."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What can Soumen Roy advise on?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Board, executive and advisory conversations on technology and product strategy, enterprise and digital transformation, Industry 4.0 and OT/IT convergence, digital twins, 3D plant engineering and BIM, photogrammetry, LiDAR and GIS, ERP and business process, data platforms and live analytics, AI/ML for manufacturing and engineering, and moving SaaS products from monolith to microservices. Enquiries go through soumenroy.com/contact."
       }
     },
     {
@@ -83,12 +99,22 @@ const faqSchema = {
   ]
 };
 
+const profileSchema = {
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": canonical("/"),
+  "name": `${NAME} — ${ROLE}`,
+  "dateModified": "2026-11-29",
+  "mainEntity": { "@id": `${site.url}/#person` },
+};
+
 export default function HomePage() {
   return (
     <>
       <div className="home" dangerouslySetInnerHTML={{ __html: HOME_MARKUP }} />
       <HomeClient />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(profileSchema) }} />
     </>
   );
 }

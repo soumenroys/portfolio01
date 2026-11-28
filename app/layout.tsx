@@ -55,6 +55,18 @@ export const metadata: Metadata = {
     "BIM",
     "OpenLM",
     "Kolkata",
+    "Digital Twin",
+    "Photogrammetry",
+    "LiDAR",
+    "GIS",
+    "Steel Industry",
+    "ERP",
+    "Data Platforms",
+    "Microservices",
+    "Business Intelligence",
+    "AI/ML for Manufacturing",
+    "Technology Advisory",
+    "Engineering Leadership",
   ],
   authors: [{ name: NAME, url: site.url }],
   creator: NAME,
@@ -198,7 +210,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Person",
+              "@id": `${site.url}/#person`,
               "name": NAME,
+              "alternateName": "Sowmen Roy",
+              "nationality": { "@type": "Country", "name": "India" },
               "jobTitle": ROLE,
               "description": TAGLINE,
               "url": site.url,
@@ -215,10 +230,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 "addressLocality": "Kolkata"
               },
               "knowsAbout": [
-                "AI Strategy", "SaaS", "Digital Transformation",
-                "Industry 4.0", "Data Platforms", "Enterprise Architecture",
-                "3D Plant Engineering", "BIM", "Photogrammetry", "LiDAR",
-                "OT/IT Convergence", "Steel Manufacturing", "Business Intelligence", "HPC Analytics"
+                "AI Strategy", "SaaS", "Digital Transformation", "Enterprise Transformation",
+                "Industry 4.0", "Industry 5.0", "Digital Twin", "Data Platforms", "Enterprise Architecture",
+                "Microservices", "Apache Spark", "Streaming Analytics", "Business Intelligence", "What-if Analysis",
+                "Natural Language Query (NLP to BI)", "HPC Analytics", "AI/ML for Manufacturing",
+                "3D Plant Engineering", "Plant Design", "BIM", "Virtual Engineering", "CAD Automation",
+                "Photogrammetry", "Satellite Remote Sensing", "GIS", "LiDAR", "Drone Survey",
+                "OT/IT Convergence", "MES", "ERP", "Business Process Re-engineering",
+                "Steel Manufacturing", "EPC Projects", "Capital Project Lifecycle Management", "Six Sigma"
               ],
               // Ties the Person entity to the book. Without this the authorship
               // credential is prose only — invisible to anything reading structured data.
@@ -229,11 +248,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               "workExample": {
                 "@type": "Book",
                 "name": "Mastering 3D Plant Engineering, Digitalisation & Automation",
-                "url": `${site.url}/publications`
+                "isbn": "978-93-49311-76-3",
+                "url": "https://www.3dplantengineering.com",
+                "publisher": { "@type": "Organization", "name": "White Falcon Publishing" },
+                "author": [
+                  { "@type": "Person", "name": "S. B. Sengupta" },
+                  { "@type": "Person", "@id": `${site.url}/#person`, "name": NAME }
+                ],
+                "sameAs": ["https://www.amazon.in/dp/B0F9GXGZ96", "https://www.amazon.com/dp/B0F7M239VJ"]
               },
               "sameAs": [
                 "https://www.linkedin.com/in/sowmenroy",
                 "https://www.goodreads.com/author/show/34690983-soumen-roy",
+                "https://www.goodreads.com/author/list/34690983.Soumen_Roy",
                 "https://www.3dplantengineering.com",
                 "https://www.imotara.com"
               ]

@@ -89,6 +89,7 @@ export default function MNDasturBIM() {
             <ul className="mt-2 list-disc list-inside text-slate-300 space-y-2">
               <li><span className="font-semibold">BIM Playbook &amp; Standards:</span> LOD/LOI, naming, modeling conventions, QA gates, audit checklists.</li>
               <li><span className="font-semibold">Common Data Environment (CDE):</span> Governed model/file lifecycle, versioning, approvals, and traceability.</li>
+              <li><span className="font-semibold">Document &amp; Drawing Management (DMS):</span> One controlled home for every drawing and engineering document across disciplines — revisions, approvals and issue to site.</li>
               <li><span className="font-semibold">Discipline Templates &amp; Libraries:</span> Standard families and reusable components to accelerate multi-discipline delivery.</li>
               <li><span className="font-semibold">Model Coordination:</span> Weekly clash detection, issue tracking, and closure SLAs; 3D review rituals.</li>
               <li><span className="font-semibold">Change Management:</span> Champions network, role-based training, and “model is the contract” governance.</li>

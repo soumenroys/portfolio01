@@ -4,22 +4,21 @@
 // every page. The theme button flips html[data-theme] and remembers the choice.
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import type { Route } from "next";
 import { usePathname } from "next/navigation";
 import { GROUPS } from "@/lib/sitemap";
 
+function subscribeTheme(cb: () => void) {
+  const obs = new MutationObserver(cb);
+  obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  return () => obs.disconnect();
+}
+const readTheme = (): "light" | "dark" => (document.documentElement.dataset.theme === "dark" ? "dark" : "light");
+
 function useTheme() {
-  const [theme, setTheme] = useState<"light" | "dark">("light");
-  useEffect(() => {
-    setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light");
-    const obs = new MutationObserver(() =>
-      setTheme(document.documentElement.dataset.theme === "dark" ? "dark" : "light"),
-    );
-    obs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-    return () => obs.disconnect();
-  }, []);
+  const theme = useSyncExternalStore(subscribeTheme, readTheme, () => "light" as const);
   const toggle = () => {
     const next = theme === "dark" ? "light" : "dark";
     document.documentElement.dataset.theme = next;
@@ -58,11 +57,14 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Close menus on navigation, outside click and Escape.
-  useEffect(() => {
+  // Close menus on navigation (adjusting state during render, not in an effect),
+  // and on outside click and Escape.
+  const [navPath, setNavPath] = useState(pathname);
+  if (navPath !== pathname) {
+    setNavPath(pathname);
     setOpen(null);
     setDrawer(false);
-  }, [pathname]);
+  }
   useEffect(() => {
     const onDown = (e: PointerEvent) => {
       if (navRef.current && !navRef.current.contains(e.target as Node)) setOpen(null);

@@ -1,5 +1,5 @@
 // app/page.tsx — server component for fast LCP
-// Only interactive download buttons are in a client island (HomeActions).
+// The interactive layer (3D plant, carousel, career dial) boots in HomeClient.
 import type { Metadata } from "next";
 import { canonical, site } from "@/lib/seo";
 import { NAME, ROLE } from "@/lib/constants";

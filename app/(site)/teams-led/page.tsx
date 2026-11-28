@@ -1,5 +1,6 @@
 // /app/teams-led/page.tsx
 import type { Metadata } from "next";
+import FigureLinks from "@/components/FigureLinks";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
@@ -29,6 +30,15 @@ export default function TeamsLedPage() {
         multi-disciplinary environments where precision, safety, and innovation
         were non-negotiable.
       </p>
+
+      <FigureLinks
+        items={[
+          { value: "30", label: "Photogrammetry team at Cadworld", href: "/experience" },
+          { value: "32", label: "Engineering disciplines at M. N. Dastur", href: "/case-studies/mn-dastur-bim" },
+          { value: "25+", label: "Departments on one ERP at GRP", href: "/case-studies/grp" },
+          { value: "4", label: "Product lines in enterprise SaaS", href: "/case-studies/openlm" },
+        ]}
+      />
 
       <div className="space-y-8 text-slate-400">
         <div>

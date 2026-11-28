@@ -1,5 +1,6 @@
 // /app/countries/page.tsx
 import type { Metadata } from "next";
+import FigureLinks from "@/components/FigureLinks";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { canonical } from "@/lib/seo";
 
@@ -26,6 +27,15 @@ export default function CountriesPage() {
         large-scale transformation and digitalization projects in steel,
         manufacturing, construction, and technology domains.
       </p>
+
+      <FigureLinks
+        items={[
+          { value: "India", label: "Tata Steel, M. N. Dastur, L&T, RITES", href: "/case-studies/tata-steel" },
+          { value: "Indonesia", label: "Gunung Raja Paksi through its IPO", href: "/case-studies/grp" },
+          { value: "Canada", label: "Photogrammetry with OSIG", href: "/experience" },
+          { value: "3", label: "Countries, one career", href: "/about" },
+        ]}
+      />
 
       <div className="space-y-8 text-slate-400">
         <div>

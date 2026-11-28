@@ -70,6 +70,7 @@ const transformations = [
     outcome: "Cameras and AI models grading scrap into grades at the yard, saving the company significant money.",
     tags: ["AI/ML", "Computer Vision", "Manufacturing"],
     href: "/case-studies/grp",
+  },
   {
     title: "Inventory & Asset Digitalization",
     company: "Gunung Raja Paksi, Indonesia",

@@ -39,7 +39,7 @@ export default function PublicationsPage() {
   };
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <header className="flex flex-col md:flex-row items-start gap-6 mb-6">
         <a
           href="https://www.3dplantengineering.com"

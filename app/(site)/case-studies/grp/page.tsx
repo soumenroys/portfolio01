@@ -45,7 +45,7 @@ export default function GRPCaseStudy() {
   ];
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "GRP Steel", href: "/case-studies/grp" }]} />
       {/* Back to Case Studies */}
       <Link

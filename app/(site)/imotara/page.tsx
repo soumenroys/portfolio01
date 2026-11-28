@@ -154,7 +154,7 @@ export default function ImotaraPage() {
           </div>
         </div>
 
-        <p className="mt-6 text-slate-300 max-w-3xl leading-relaxed">
+        <p className="mt-6 text-slate-300 leading-relaxed">
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
           is a CSR and philanthropic mental-wellness movement that I started and continue to carry
           forward. It answers a quiet but growing crisis: the erosion of genuine emotional

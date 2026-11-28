@@ -25,7 +25,7 @@ export default function WritingIndex() {
   const articles = sortedArticles();
 
   return (
-    <div className="max-w-3xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Writing", href: "/writing" }]} />
 
       <h1 className="text-3xl md:text-4xl font-bold text-accent tracking-tight">Writing</h1>

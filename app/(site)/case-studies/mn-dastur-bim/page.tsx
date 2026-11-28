@@ -47,7 +47,7 @@ export default function MNDasturBIM() {
     <>
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "M. N. Dastur", href: "/case-studies/mn-dastur-bim" }]} />
 
-      <div className="max-w-4xl mx-auto py-12 px-6">
+      <div className="max-w-6xl mx-auto py-12 px-6">
         {/* Top back link */}
         <Link
           href="/case-studies"

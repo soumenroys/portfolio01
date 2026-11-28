@@ -93,7 +93,7 @@ const studies = [
 
 export default function CaseStudies() {
   return (
-    <div className="max-w-5xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }]} />
       <h1 className="text-3xl md:text-4xl font-bold text-accent">Case Studies</h1>
       <p className="mt-3 text-slate-300">

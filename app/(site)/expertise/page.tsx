@@ -150,7 +150,7 @@ export default function ExpertisePage() {
         <h1 className="text-3xl md:text-4xl font-bold text-accent">
           Technology Expertise
         </h1>
-        <p className="mt-3 text-slate-300 max-w-3xl">
+        <p className="mt-3 text-slate-300">
           {YEARS} years of hands-on depth across AI, SaaS, data engineering, cloud
           infrastructure, and industrial systems — always applied to measurable business
           outcomes rather than technology for its own sake.

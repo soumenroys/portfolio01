@@ -20,7 +20,7 @@ export const metadata: Metadata = {
 
 export default function RoiPage() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "ROI & Business Impact", href: "/roi" }]} />
       <h1 className="text-3xl md:text-4xl font-bold text-accent">ROI &amp; Business Impact</h1>
 

@@ -97,7 +97,7 @@ const principles = [
 
 export default function AboutPage() {
   return (
-    <div className="max-w-3xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "About", href: "/about" }]} />
       <script
         type="application/ld+json"

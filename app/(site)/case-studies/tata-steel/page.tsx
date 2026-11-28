@@ -47,7 +47,7 @@ export default function TataSteelCaseStudy() {
   ];
 
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Case Studies", href: "/case-studies" }, { name: "Tata Steel", href: "/case-studies/tata-steel" }]} />
       {/* Back to Case Studies */}
       <Link href="/case-studies" className="text-sm underline hover:text-accent mb-6 inline-block">

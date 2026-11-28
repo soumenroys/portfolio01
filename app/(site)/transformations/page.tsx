@@ -120,7 +120,7 @@ const transformations = [
 
 export default function TransformationsPage() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Enterprise Transformations", href: "/transformations" }]} />
       <h1 className="text-3xl font-bold mb-3 text-accent">10+ Enterprise Transformations</h1>
       <p className="text-slate-300 mb-8">

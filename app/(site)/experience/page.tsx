@@ -199,7 +199,7 @@ export default function ExperiencePage() {
         <h1 className="text-3xl md:text-4xl font-bold text-accent">
           Experience
         </h1>
-        <p className="mt-3 text-slate-400 max-w-2xl">
+        <p className="mt-3 text-slate-400">
           28+ years delivering engineering automation, data platforms, and enterprise transformations
           across India, Southeast Asia and Canada.
         </p>

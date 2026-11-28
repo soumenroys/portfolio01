@@ -17,7 +17,7 @@ export const metadata: Metadata = {
 
 export default function CountriesPage() {
   return (
-    <div className="max-w-4xl mx-auto py-12 px-6">
+    <div className="max-w-6xl mx-auto py-12 px-6">
       <BreadcrumbJsonLd items={[{ name: "Countries of Impact", href: "/countries" }]} />
       <h1 className="text-3xl font-bold mb-6 text-accent">3 Countries</h1>
 

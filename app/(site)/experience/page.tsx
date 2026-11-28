@@ -1,7 +1,7 @@
 // /app/experience/page.tsx
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import type { Route } from "next";
 import { RESUME_URL, DETAILED_RESUME_URL } from "@/lib/constants";
@@ -155,10 +155,37 @@ const roles: {
   },
 ];
 
+const ROLE_IDS: Record<string, string> = {
+  "OpenLM": "openlm",
+  "Gunung Raja Paksi (GRP)": "grp",
+  "Tata Steel": "tata-steel",
+  "M. N. Dastur & Co.": "mn-dastur",
+  "Cadworld Infosystems": "cadworld",
+  "Larsen & Toubro ECC & RITES Ltd.": "early-roles",
+};
+const roleId = (company: string) => ROLE_IDS[company] ?? company.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
 export default function ExperiencePage() {
   const [openDownloadForm, setOpenDownloadForm] = useState(false);
   const [downloadUrl, setDownloadUrl] = useState<string | null>(null);
   const [expanded, setExpanded] = useState<string | null>("OpenLM");
+
+  // Open the role named in the URL hash (e.g. /experience#cadworld) and scroll to it.
+  useEffect(() => {
+    const open = () => {
+      const id = window.location.hash.slice(1);
+      const company = Object.keys(ROLE_IDS).find((c) => ROLE_IDS[c] === id);
+      if (!company) return;
+      setExpanded(company);
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" }));
+    };
+    const raf = requestAnimationFrame(open);
+    window.addEventListener("hashchange", open);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("hashchange", open);
+    };
+  }, []);
 
   const openFormFor = (url: string) => {
     setDownloadUrl(url);
@@ -261,7 +288,7 @@ export default function ExperiencePage() {
             {roles.map((role) => {
               const isOpen = expanded === role.company;
               return (
-                <div key={role.company} className="sm:pl-10 relative">
+                <div key={role.company} id={roleId(role.company)} className="sm:pl-10 relative scroll-mt-28">
                   {/* Timeline dot */}
                   <div
                     className={`absolute left-0 top-5 w-6 h-6 rounded-full border-2 border-slate-900 hidden sm:flex items-center justify-center ${role.dotColor}`}

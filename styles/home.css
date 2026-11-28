@@ -226,7 +226,7 @@ body.sheet-open .home .sheet{transform:none}
 .home .t-contact{grid-column:span 12}
 @media(max-width:980px){.home .t-career,.home .t-book,.home .t-imo,.home .t-pubs,.home .t-contact{grid-column:span 12}}
 .home .aud{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.home .aud span{background:var(--chip);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+.home .aud a{text-decoration:none;color:var(--ink2);border:1px solid transparent;background:var(--chip);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
 .home .t-contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 32px;align-items:center}
 .home .t-contact .k{grid-column:1/-1;margin:0}
 @media(max-width:900px){.home .t-contact{grid-template-columns:1fr}}
@@ -309,3 +309,13 @@ body.twin-max{overflow:hidden}
 .home .me .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 0;transform:scale(1.3);transform-origin:50% 8%}
 .home .book-title{color:inherit;text-decoration:none;background:linear-gradient(var(--accent),var(--accent)) 0 100%/0 2px no-repeat;transition:background-size .35s,color .2s}
 .home .book-title:hover{color:var(--accent);background-size:100% 2px}
+/* Drill-down affordances */
+.home a.st-b{display:block;text-decoration:none;color:inherit}
+.home .st-go{display:inline-block;margin-top:10px;font:600 12px var(--mono);color:var(--accent);opacity:.7;transition:opacity .2s,transform .2s}
+.home a.st-b:hover .st-go{opacity:1;transform:translateX(4px)}
+.home .st:hover::before{background:var(--accent);transform:scale(1.25)}
+.home .st::before{transition:background .25s,transform .25s}
+.home .skill-go{display:inline-block;margin:6px 0 4px;font-weight:600;font-size:14px;color:var(--accent);text-decoration:none;transition:transform .2s}
+.home .skill-go:hover{transform:translateX(4px);text-decoration:underline}
+.home .st-c b{transition:transform .25s}
+.home .st-b:hover .st-c b{transform:scale(1.06) rotate(-2deg)}

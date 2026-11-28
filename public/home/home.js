@@ -41,7 +41,7 @@ document.getElementById('nextC').addEventListener('click',function(){step(1);});
 
 /* skills */
 var sk=document.querySelectorAll('#skills button'),skT=document.getElementById('skillText');
-sk.forEach(function(b,i){b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',function(){sk.forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');skT.textContent=b.dataset.s;skT.classList.remove('fade');void skT.offsetWidth;skT.classList.add('fade');});});
+sk.forEach(function(b,i){b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',function(){sk.forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');skT.textContent=b.dataset.s;var sg=document.getElementById('skillGo');if(sg&&b.dataset.h){sg.setAttribute('href',b.dataset.h);}skT.classList.remove('fade');void skT.offsetWidth;skT.classList.add('fade');});});
 
 /* ROI bars fill on load */
 setTimeout(function(){document.getElementById('bars').classList.add('on');},400);

@@ -145,8 +145,8 @@ html.fx .rv.in{opacity:1;transform:none;transition:opacity .6s cubic-bezier(.2,.
 .home .btn:active,.fs-open:active,.home .twin .chips button:active,.home .skills button:active,.nav > a:active{transform:translateY(0) scale(.97)}
 
 /* Capsules and chips */
-.home .twin .chips button,.home .skills button,.home .aud span,.home .eyebrow a,.home .author,.home .acc button,.home .arrows button,.home .arrows a,.story-link,.home .twin-cap .fs-open,.home .twin .zoom button,.chip,.sub span[class*="rounded-full"],.sub a[class*="rounded-full"]{transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s,border-color .22s,color .22s,background-color .22s}
-.home .twin .chips button:hover,.home .skills button:hover,.home .aud span:hover,.home .author:hover,.home .arrows button:hover,.home .arrows a:hover,.chip:hover,.sub span[class*="rounded-full"]:hover,.sub a[class*="rounded-full"]:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--ink);box-shadow:0 8px 18px var(--hfx-glow);background-image:radial-gradient(90px circle at var(--mx,50%) var(--my,50%),var(--hfx-spot),transparent 70%)}
+.home .twin .chips button,.home .skills button,.home .aud a,.home .eyebrow a,.home .author,.home .acc button,.home .arrows button,.home .arrows a,.story-link,.home .twin-cap .fs-open,.home .twin .zoom button,.chip,.sub span[class*="rounded-full"],.sub a[class*="rounded-full"]{transition:transform .22s cubic-bezier(.2,.7,.2,1),box-shadow .22s,border-color .22s,color .22s,background-color .22s}
+.home .twin .chips button:hover,.home .skills button:hover,.home .aud a:hover,.home .author:hover,.home .arrows button:hover,.home .arrows a:hover,.chip:hover,.sub span[class*="rounded-full"]:hover,.sub a[class*="rounded-full"]:hover{transform:translateY(-2px);border-color:var(--accent);color:var(--ink);box-shadow:0 8px 18px var(--hfx-glow);background-image:radial-gradient(90px circle at var(--mx,50%) var(--my,50%),var(--hfx-spot),transparent 70%)}
 .home .twin .zoom button:hover{transform:scale(1.12);box-shadow:0 8px 18px var(--hfx-glow)}
 .home .eyebrow a{transition:color .2s}
 .home .eyebrow a:hover{color:var(--accent)}

@@ -80,3 +80,7 @@ citing him on:
 
 - Email: roysowmen@gmail.com
 - LinkedIn: https://www.linkedin.com/in/sowmenroy
+
+## Full text
+
+- [Every page as plain text](https://soumenroy.com/llms-full.txt)

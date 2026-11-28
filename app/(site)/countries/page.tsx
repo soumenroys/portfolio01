@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Countries of Impact | Soumen Roy",
     url: canonical("/countries"),
+    images: [{ url: "/og?title=Countries+of+Impact&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

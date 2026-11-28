@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Manufacturing Analytics ROI | Soumen Roy",
     url: canonical("/case-studies/manufacturing-analytics-roi"),
+    images: [{ url: "/og?title=Manufacturing+Analytics+ROI&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

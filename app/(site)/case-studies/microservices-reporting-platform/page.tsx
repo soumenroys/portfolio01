@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Microservices Reporting Platform | Soumen Roy",
     url: canonical("/case-studies/microservices-reporting-platform"),
+    images: [{ url: "/og?title=Microservices+Reporting+Platform&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

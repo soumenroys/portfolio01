@@ -13,6 +13,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Enterprise Transformations | Soumen Roy",
     url: canonical("/transformations"),
+    images: [{ url: "/og?title=Enterprise+Transformations&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

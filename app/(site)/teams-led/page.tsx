@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Global Teams Led | Soumen Roy",
     url: canonical("/teams-led"),
+    images: [{ url: "/og?title=Global+Teams+Led&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

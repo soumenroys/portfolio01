@@ -16,7 +16,7 @@ import {
 } from "@/lib/constants";
 
 export default function PublicationsPage() {
-  const coverSrc = "/images/publications/mastering-3d-plant-engineering-cover.png";
+  const coverSrc = "/images/publications/mastering-3d-plant-engineering-cover.webp";
   const avatarSrc = "/images/avatar.jpg";
 
   // local state to detect avatar load failure and show initials fallback
@@ -50,6 +50,9 @@ export default function PublicationsPage() {
         >
           <img
             src={coverSrc}
+            width={600}
+            height={828}
+            fetchPriority="high"
             alt="Mastering 3D Plant Engineering — book cover. Opens the book's website."
             className="w-48 rounded-lg border border-white/10 shadow-md"
           />

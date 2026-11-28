@@ -12,6 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Executive Dashboards at Scale | Soumen Roy",
     url: canonical("/case-studies/executive-dashboards-scale"),
+    images: [{ url: "/og?title=Executive+Dashboards+at+Scale&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 

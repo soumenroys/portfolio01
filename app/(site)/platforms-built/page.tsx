@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Platforms Built | Soumen Roy",
     url: canonical("/platforms-built"),
+    images: [{ url: "/og?title=Platforms+Built&sub=Soumen+Roy+%C2%B7+Technology+%26+transformation+leadership", width: 1200, height: 630 }],
   },
 };
 
@@ -224,7 +225,11 @@ export default function PlatformsBuiltPage() {
           <div className="mt-6 flex justify-center">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/iceberg-architecture.png"
+              src="/images/iceberg-architecture.webp"
+              loading="lazy"
+              decoding="async"
+              width={1024}
+              height={1024}
               alt="Apache Iceberg & Parquet Migration Architecture"
               className="rounded-lg border border-white/10 shadow-md max-w-full h-auto"
             />

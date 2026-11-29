@@ -13,7 +13,9 @@ export default function Footer() {
       <nav className="sitemap" aria-label="All pages">
         <div className="wrap cols">
           <div className="id">
-            <p className="nm">{NAME}</p>
+            <p className="nm">
+              <Link href={"/" as Route} title="Home">{NAME}</Link>
+            </p>
             <p>{ROLE}</p>
             <p style={{ marginTop: 12 }}>
               <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">
@@ -40,7 +42,7 @@ export default function Footer() {
       </nav>
       <div className="wrap foot">
         <span>
-          © {new Date().getFullYear()} {NAME} · {LOCATION}
+          © {new Date().getFullYear()} <Link href={"/" as Route}>{NAME}</Link> · {LOCATION}
         </span>
         <span>
           Last updated <time dateTime={BUILD_DATE_ISO}>{BUILD_DATE_SHORT}</time>

@@ -50,8 +50,8 @@ var C=[
  {co:'Cadworld Infosystems',y0:2000,y1:2005,meta:'Apr 2000 – Mar 2005 · R&D Lead, CAD/GIS Automation · India & Canada',p:'Led a 30-member photogrammetry team and built an early satellite + aerial imagery pipeline, delivered with OSIG (Canada) into the data pipeline behind Google\'s 3D mapping.',out:['30-member team','Satellite + aerial → 3D mapping','Productivity +50%']},
  {co:'M. N. Dastur',y0:2005,y1:2015,meta:'Apr 2005 – Apr 2015 · Technology Lead, Engineering Systems',p:'Moved a firm with 50 years of 2D drafting practice onto BIM-based virtual engineering across 32 disciplines.',out:['Delivery cycle −30%','Workforce dependency −68%','32 disciplines']},
  {co:'Tata Steel',y0:2015,y1:2019,meta:'May 2015 – Dec 2018 · Senior Manager, Virtual Engineering & Business Process',p:'Industry-first drone-based 3D modelling, LiDAR and digital twins across 800+ acres of a live brownfield steel plant.',out:['~30% revenue leakage recovered','Rework −20%','Industry first']},
- {co:'Gunung Raja Paksi',y0:2019,y1:2022,meta:'Jan 2019 – Sep 2022 · Enterprise Technology & Transformation Leadership, Indonesia',p:'Owned the digital and data agenda for Indonesia\'s largest private steelmaker through its transition to a public company.',out:['ERP across 25+ departments','IPO transition','Inventory movement +80%']},
- {co:'OpenLM',y0:2022,y1:2026,meta:'Sep 2022 – now · Engineering & Product Leadership',p:'Leading the move from a monolith to microservices, with Spark ETL and streaming that put live data into analytics and BI, what-if analysis for live decisions, plain-language (NLP) questions answered from BI, and new analytics on high-performance computing (HPC) data.',out:['Monolith → microservices','Live analytics &amp; BI','HPC analytics']}];
+ {co:'Gunung Raja Paksi',y0:2019,y1:2022,meta:'Jan 2019 – Sep 2022 · Enterprise Technology & Transformation Leadership, Indonesia',p:'Owned the digital and data agenda for Indonesia\'s largest private steelmaker through its transition to a public company: ERP across the business and C-suite dashboards, so leadership decided from one trusted set of numbers.',out:['ERP across 25+ departments','C-suite dashboards','IPO transition','Inventory movement +80%']},
+ {co:'OpenLM',y0:2022,y1:2026,meta:'Sep 2022 – now · Engineering & Product Leadership',p:'Building software that helps engineering and manufacturing organisations decide from their data. Leading the move from a monolith to microservices, with Spark ETL and streaming that put live data into analytics and BI, what-if analysis for live decisions, plain-language (NLP) questions answered from BI, and new analytics on high-performance computing (HPC) data.',out:['Monolith → microservices','Live analytics &amp; BI','What-if &amp; plain-language BI','HPC analytics']}];
 var track=document.getElementById('track'),roleEl=document.getElementById('role');
 var Y0=2000,Y1=2026;function pct(y){return (y-Y0)/(Y1-Y0)*100;}
 C.forEach(function(c,i){var s=document.createElement('div');s.className='seg';s.style.left=pct(c.y0)+'%';s.style.width='calc('+(pct(c.y1)-pct(c.y0))+'% - 4px)';s.addEventListener('click',function(){go(i);});track.appendChild(s);c.el=s;});
@@ -72,7 +72,7 @@ knob.addEventListener('pointerdown',function(e){knob.setPointerCapture(e.pointer
 knob.addEventListener('pointermove',function(e){if(knob.classList.contains('drag'))setYear(fromEvent(e));});
 knob.addEventListener('pointerup',function(e){knob.classList.remove('drag');setYear(fromEvent(e),true);});
 knob.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){go(Math.min(C.length-1,cur+1));e.preventDefault();}if(e.key==='ArrowLeft'){go(Math.max(0,cur-1));e.preventDefault();}});
-go(2);
+go(C.length-1);
 
 /* flip cards */
 document.querySelectorAll('.flip').forEach(function(f){f.addEventListener('click',function(){f.classList.toggle('on');});});

@@ -168,9 +168,9 @@ export default function AboutPage() {
         <h2 className="text-xl font-semibold text-slate-100 mb-4">Outside the day job</h2>
         <p className="text-slate-400 text-sm leading-relaxed">
           I wrote{" "}
-          <Link href="/publications" className="text-accent hover:underline underline-offset-2">
+          <a href="https://www.3dplantengineering.com" target="_blank" rel="noopener" className="text-accent hover:underline underline-offset-2">
             Mastering 3D Plant Engineering, Digitalisation &amp; Automation
-          </Link>{" "}
+          </a>{" "}
           because the field guide I wanted did not exist — something that treated photogrammetry,
           BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than
           as a technology survey.

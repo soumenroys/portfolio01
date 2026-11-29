@@ -19,6 +19,9 @@ export default function Footer() {
               <a href={LINKEDIN} target="_blank" rel="noopener noreferrer">
                 LinkedIn
               </a>
+              <a href="https://www.3dplantengineering.com" target="_blank" rel="noopener">
+                Book website ↗
+              </a>
               <EmailLink />
               <Link href={"/contact" as Route}>Start a conversation</Link>
             </p>

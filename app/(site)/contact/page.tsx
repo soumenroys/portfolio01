@@ -71,6 +71,13 @@ export default function ContactPage() {
               </div>
 
               <div>
+                <span className="block text-xs text-slate-400">Book</span>
+                <a className="underline hover:text-accent" href="https://www.3dplantengineering.com" target="_blank" rel="noopener">
+                  3dplantengineering.com
+                </a>
+              </div>
+
+              <div>
                 <span className="block text-xs text-slate-400">Resume</span>
                 <Link href={shortResumeHref} className="underline hover:text-accent">
                   Download CV (PDF)

@@ -9,10 +9,10 @@
    ───────────────────────────────────────────────────────────────────────── */
 :root{
   --bg:#F3F5F8; --bg2:#E8ECF2; --card:#FFFFFF; --ink:#0E1726; --ink2:#3A4659; --muted:#5E6B7E; --line:#DCE2EA;
-  --accent:#1F4E8C; --accent-ink:#FFFFFF; --warm:#B8771F; --chip:#EEF2F8;
+  --accent:#1F4E8C; --accent-ink:#FFFFFF; --warm:#94600F; --chip:#EEF2F8;
   --shadow:0 14px 36px rgba(14,23,38,.08); --shadow-sm:0 4px 16px rgba(14,23,38,.06);
   --scene-bg:#F7F9FC;
-  --bg-rgb:243 245 248; --card-rgb:255 255 255; --ink-rgb:14 23 38; --accent-rgb:31 78 140; --accent-ink-rgb:255 255 255; --warm-rgb:184 119 31;
+  --bg-rgb:243 245 248; --card-rgb:255 255 255; --ink-rgb:14 23 38; --accent-rgb:31 78 140; --accent-ink-rgb:255 255 255; --warm-rgb:148 96 15;
   --display:var(--font-display),'Plus Jakarta Sans',system-ui,sans-serif;
   --serif:var(--font-serif),'Newsreader',Georgia,serif;
   --mono:var(--font-mono),'JetBrains Mono',ui-monospace,monospace;

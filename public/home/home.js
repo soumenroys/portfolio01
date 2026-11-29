@@ -606,7 +606,7 @@ box.addEventListener('pointerup',function(e){drag=null;if(downAt&&Math.abs(e.cli
 box.addEventListener('pointerleave',function(){if(!drag)showTip(null);});
 
 var t0=performance.now(),last=t0,shN=0;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;
-function frame(now){requestAnimationFrame(frame);var br=box.getBoundingClientRect();if(document.hidden||br.bottom<0||br.top>(window.innerHeight||1e4)){last=now;return;}try{var t=(now-t0)/1000,dt=Math.min(.05,(now-last)/1000);last=now;
+function frame(now){requestAnimationFrame(frame);var br=box.getBoundingClientRect();if(document.hidden||br.bottom<0||br.top>(window.innerHeight||1e4)){last=now;return;}try{var t=Math.max(0,(now-t0)/1000),dt=Math.min(.05,(now-last)/1000);last=now;
   if(!drag){ang+=vel;vel*=.94;if(!reduce&&!hoverG)ang+=.0012;}
   target.lerp(tgt,.04);dist+=(distT-dist)*.04;
   var dd=dist*zoomK;camera.position.set(target.x+Math.cos(ang)*dd*Math.cos(tilt*.6+.35),target.y+dd*Math.sin(tilt*.6+.35),target.z+Math.sin(ang)*dd*Math.cos(tilt*.6+.35));camera.lookAt(target);

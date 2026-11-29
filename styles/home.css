@@ -322,3 +322,9 @@ body.twin-max{overflow:hidden}
 .home .skill-go:hover{transform:translateX(4px);text-decoration:underline}
 .home .st-c b{transition:transform .25s}
 .home .st-b:hover .st-c b{transform:scale(1.06) rotate(-2deg)}
+
+/* career heading: the three domains of the arc, in the same colours as the 3D model filters */
+.home .arc .dm{--c:#1F4E8C;color:var(--c);font-weight:800;-webkit-box-decoration-break:clone;box-decoration-break:clone;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--c) 18%,transparent) 62%);padding:0 2px;border-radius:2px}
+.home .arc .d-geo{--c:#1F4E8C}.home .arc .d-mfg{--c:#7A4FA0}.home .arc .d-sw{--c:#0E8A7B}
+:root[data-theme="dark"] .home .arc .d-geo{--c:#6CC4FF}:root[data-theme="dark"] .home .arc .d-mfg{--c:#C39BE6}:root[data-theme="dark"] .home .arc .d-sw{--c:#3FD3BE}
+@media(min-width:700px){.home .arc .dm{white-space:nowrap}}

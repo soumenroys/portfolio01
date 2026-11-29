@@ -328,3 +328,10 @@ body.twin-max{overflow:hidden}
 .home .arc .d-geo{--c:#1F4E8C}.home .arc .d-mfg{--c:#7A4FA0}.home .arc .d-sw{--c:#0E8A7B}
 :root[data-theme="dark"] .home .arc .d-geo{--c:#6CC4FF}:root[data-theme="dark"] .home .arc .d-mfg{--c:#C39BE6}:root[data-theme="dark"] .home .arc .d-sw{--c:#3FD3BE}
 @media(min-width:700px){.home .arc .dm{white-space:nowrap}}
+
+/* Imotara: the mark glows and swings on hover; three generations around it */
+.home .imo img{border-radius:50%;transition:transform .6s,filter .4s,box-shadow .4s}
+.home .imo img:hover{filter:drop-shadow(0 0 14px rgba(240,106,146,.55)) drop-shadow(0 0 4px rgba(240,106,146,.5));animation:imoSwing 1.2s ease-in-out}
+@keyframes imoSwing{0%{transform:rotate(0) scale(1)}25%{transform:rotate(-10deg) scale(1.12)}55%{transform:rotate(7deg) scale(1.12)}80%{transform:rotate(-3deg) scale(1.1)}100%{transform:rotate(0) scale(1.1)}}
+
+@media(prefers-reduced-motion:reduce){.home .imo img:hover{animation:none;transform:scale(1.06)}}

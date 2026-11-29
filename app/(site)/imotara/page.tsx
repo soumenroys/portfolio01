@@ -4,6 +4,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
+import ImotaraArt from "@/components/ImotaraArt";
 import { canonical, site } from "@/lib/seo";
 
 const IMOTARA_URL = "https://www.imotara.com/";
@@ -162,6 +163,8 @@ export default function ImotaraPage() {
           young people, it builds resilience and a healthier relationship with technology. For
           older people, it is a place of trust and company that eases loneliness.
         </p>
+
+        <ImotaraArt />
       </header>
 
       {/* ── The Challenge ───────────────────────────────────────────── */}

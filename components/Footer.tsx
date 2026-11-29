@@ -6,6 +6,7 @@ import { NAME, ROLE, LINKEDIN, LOCATION } from "@/lib/constants";
 import { BUILD_DATE_ISO, BUILD_DATE_SHORT } from "@/lib/buildInfo";
 import { GROUPS } from "@/lib/sitemap";
 import EmailLink from "@/components/EmailLink";
+import HomeLink from "@/components/HomeLink";
 
 export default function Footer() {
   return (
@@ -14,7 +15,7 @@ export default function Footer() {
         <div className="wrap cols">
           <div className="id">
             <p className="nm">
-              <Link href={"/" as Route} title="Home">{NAME}</Link>
+              <HomeLink title="Home">{NAME}</HomeLink>
             </p>
             <p>{ROLE}</p>
             <p style={{ marginTop: 12 }}>
@@ -42,7 +43,7 @@ export default function Footer() {
       </nav>
       <div className="wrap foot">
         <span>
-          © {new Date().getFullYear()} <Link href={"/" as Route}>{NAME}</Link> · {LOCATION}
+          © {new Date().getFullYear()} <HomeLink>{NAME}</HomeLink> · {LOCATION}
         </span>
         <span>
           Last updated <time dateTime={BUILD_DATE_ISO}>{BUILD_DATE_SHORT}</time>

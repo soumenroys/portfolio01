@@ -499,11 +499,17 @@ var chips=document.getElementById('chips');if(chips){chips.addEventListener('poi
 /* ---------- the career journey: numbered stops linked in sequence, capture → design → twin → operate → platform → people ---------- */
 var ORDER=[6,7,0,1,2,3,4,5];
 var STOP={6:['L&T','Construction',[-22,7.2,-5],[-19.2,1.6,-7.2]],7:['RITES','Survey',[-23,4.4,-12.6],[-20.5,1.3,-11.2]],0:['Cadworld','Geospatial',[-19,5.2,6],[-17.6,1.6,1]],1:['M. N. Dastur','Engineering',[3,5.6,4],[2,3.9,4]],2:['Tata Steel','Manufacturing',[-4.5,11.6,-3.6],[-4.5,3.2,1.6]],3:['GRP','ERP & operations',[4.2,11,-3.2],[4.2,2.4,-1.5]],4:['OpenLM','Software product',[13.6,4.4,10.8],[13.6,2.2,9.4]],5:['Imotara','People',[22.5,5.6,5],[21,1.4,5]]};
+/* depth-aware labels: capsules turning toward the viewer grow and glow, ones going behind shrink and fade */
+function glowFor(s,W,H,ax,path,col){var m=30,c=document.createElement('canvas');c.width=W+2*m;c.height=H+2*m;var g=c.getContext('2d');g.translate(m,m);g.shadowColor=col;g.shadowBlur=26;g.fillStyle=col;path(g);g.fill();g.fill();
+  var tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;var gs=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false,depthWrite:false,transparent:true,opacity:0}));gs.center.set((ax+m)/(W+2*m),.5);gs.userData.k=[(W+2*m)/W,(H+2*m)/H];s.userData.glow=gs;OV.add(gs);return gs;}
+function depthF(s){var dz=camera.position.distanceTo(s.position)-camera.position.distanceTo(target),fT=Math.max(0,Math.min(1,.5-dz/26));if(s.userData.f===undefined)s.userData.f=fT;s.userData.f+=(fT-s.userData.f)*.12;return s.userData.f;}
+function depthSet(s,w,h,k,op,f,boost){s.scale.set(w*k,h*k,1);s.material.opacity=op;s.renderOrder=20+Math.round(f*40);var g=s.userData.glow;if(g){g.visible=s.visible;g.position.copy(s.position);g.scale.set(s.scale.x*g.userData.k[0],s.scale.y*g.userData.k[1],1);g.material.opacity=Math.max(boost?.85:0,Math.pow(Math.max(0,f-.35)/.65,1.5)*.8);g.renderOrder=s.renderOrder-1;}}
 function badge(n,label,phase){var c=document.createElement('canvas');c.width=512;c.height=144;var g=c.getContext('2d');g.font='700 46px "Plus Jakarta Sans",system-ui,sans-serif';var w=g.measureText(label).width;g.font='700 28px "Plus Jakarta Sans",system-ui,sans-serif';w=Math.max(w,g.measureText(phase.toUpperCase()).width);var W2=Math.min(508,w+160);
-  g.fillStyle='rgba(255,255,255,.96)';g.beginPath();g.moveTo(72,8);g.lineTo(W2-64,8);g.arc(W2-64,72,64,-Math.PI/2,Math.PI/2);g.lineTo(72,136);g.arc(72,72,64,Math.PI/2,Math.PI*1.5);g.fill();
+  var bPath=function(g){g.beginPath();g.moveTo(72,8);g.lineTo(W2-64,8);g.arc(W2-64,72,64,-Math.PI/2,Math.PI/2);g.lineTo(72,136);g.arc(72,72,64,Math.PI/2,Math.PI*1.5);};
+  g.fillStyle='rgba(255,255,255,.96)';bPath(g);g.fill();
   g.fillStyle=label==='Imotara'?'#e2557a':'#1F4E8C';g.beginPath();g.arc(72,72,52,0,Math.PI*2);g.fill();g.fillStyle='#fff';g.textAlign='center';g.textBaseline='middle';g.font='800 56px "Plus Jakarta Sans",system-ui,sans-serif';g.fillText(n,72,75);
   g.textAlign='left';g.fillStyle=label==='Imotara'?'#e2557a':'#1F4E8C';g.font='700 28px "Plus Jakarta Sans",system-ui,sans-serif';g.fillText(phase.toUpperCase(),140,50);g.fillStyle='#0F1B2D';g.font='700 46px "Plus Jakarta Sans",system-ui,sans-serif';g.fillText(label,140,96);
-  var tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;tx.anisotropy=aniso;var s=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false,transparent:true}));s.center.set(72/512,.5);s.scale.set(3.6,1.01,1);s.renderOrder=10;return s;}
+  var tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;tx.anisotropy=aniso;var s=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false,transparent:true}));s.center.set(72/512,.5);s.scale.set(3.6,1.01,1);s.renderOrder=10;glowFor(s,512,144,72,bPath,label==='Imotara'?'#ff7aa2':'#4d9bff');return s;}
 var badges=ORDER.map(function(st,k){var b=badge(k+1,STOP[st][0],STOP[st][1]);b.position.fromArray(STOP[st][2]);OV.add(b);b.userData.stage=st;
   var pin=new THREE.Mesh(new THREE.CylinderGeometry(.02,.02,STOP[st][2][1]-STOP[st][3][1]-.5,4),new THREE.MeshBasicMaterial({color:0x1F4E8C,transparent:true,opacity:.35}));pin.position.set(STOP[st][2][0],(STOP[st][2][1]+STOP[st][3][1]-.5)/2,STOP[st][2][2]);OV.add(pin);return b;});
 var jPts=[];ORDER.forEach(function(st,k){var A=new THREE.Vector3().fromArray(STOP[st][3]);jPts.push(A);if(k<ORDER.length-1){var B=new THREE.Vector3().fromArray(STOP[ORDER[k+1]][3]);var mid=A.clone().add(B).multiplyScalar(.5);mid.y=Math.max(A.y,B.y)+1.3;jPts.push(mid);}});
@@ -518,9 +524,10 @@ var heartLink=new THREE.Mesh(new THREE.TubeGeometry(hc,80,.04,5,false),new THREE
 
 /* ---------- capabilities on the platform, each wired to the part of the plant where it was applied ---------- */
 function pill(label,col){var c=document.createElement('canvas');c.width=512;c.height=112;var g=c.getContext('2d');g.font='700 46px "Plus Jakarta Sans",system-ui,sans-serif';var w=Math.min(500,g.measureText(label).width+64);
-  g.fillStyle=col;g.beginPath();g.moveTo(52,6);g.lineTo(w-50,6);g.arc(w-50,56,50,-Math.PI/2,Math.PI/2);g.lineTo(52,106);g.arc(52,56,50,Math.PI/2,Math.PI*1.5);g.fill();
+  var pPath=function(g){g.beginPath();g.moveTo(52,6);g.lineTo(w-50,6);g.arc(w-50,56,50,-Math.PI/2,Math.PI/2);g.lineTo(52,106);g.arc(52,56,50,Math.PI/2,Math.PI*1.5);};
+  g.fillStyle=col;pPath(g);g.fill();
   g.fillStyle='#fff';g.textBaseline='middle';g.fillText(label,32,59);var tx=new THREE.CanvasTexture(c);tx.encoding=THREE.sRGBEncoding;tx.anisotropy=aniso;
-  var s=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false,transparent:true}));s.center.set(w/2/512,.5);s.scale.set(2.9,.64,1);s.renderOrder=11;return s;}
+  var s=new THREE.Sprite(new THREE.SpriteMaterial({map:tx,depthTest:false,transparent:true}));s.center.set(w/2/512,.5);s.scale.set(2.9,.64,1);s.renderOrder=11;glowFor(s,512,112,w/2,pPath,'#2fe0c8');return s;}
 var CAPS=[
  ['AI','AI for manufacturing, engineering and product development, from digital twins to plain-language reporting.',2,[-13,11.6,-5],[[-4.5,10.4,-3.6],[13.6,1.6,10.8]]],
  ['ML','Predictive analytics on process and operations data at Gunung Raja Paksi.',3,[-6.5,14.6,2.5],[[4.2,9.8,-3.2],[7.6,2.2,-1.6]]],
@@ -612,7 +619,8 @@ function frame(now){requestAnimationFrame(frame);var br=box.getBoundingClientRec
   var sa=reduce?.6:t*.18;sat.position.set(-19+Math.cos(sa)*5,17,6+Math.sin(sa)*4);sat.rotation.y=-sa;sat.lookAt(-19,0,6);sat.rotateX(Math.PI/2);
   beam.position.copy(sat.position);beam.scale.set(1,sat.position.y-.3,1);beam.lookAt(-19,0,6);beam.rotateX(-Math.PI/2);beam.material.opacity=focus===0?.1+.06*pulse:.05;
   scan.position.z=Math.sin(t*.8)*4.2;scan.position.y=.25+3.8*(.5+.5*Math.cos(t*.8))*0;scan.material.opacity=focus===0?.55:.25;
-  capSprites.forEach(function(s){var on=hoverG===s;s.userData.lines.opacity=on?.95:(focus===s.userData.stage?.45:.22);s.scale.set(on?3.4:2.9,on?.75:.64,1);});
+  capSprites.forEach(function(s){var on=hoverG===s;s.userData.lines.opacity=on?.95:(focus===s.userData.stage?.45:.22);var f=depthF(s),k=on?Math.max(1.45,.9+.7*f):.9+.7*f;depthSet(s,2.9,.64,k,on?1:.55+.45*f,f,on);});
+  badges.forEach(function(b){var on=b.userData.stage===focus,f=depthF(b),k=.95+.6*f;depthSet(b,on?4.2:3.6,on?1.18:1.01,k,Math.min(1,(focus<0?.85:(on?1:.78))*(.6+.4*f)+(f>.8?.15:0)),on?Math.max(f,.9):f,false);});
   var da=reduce?.8:t*.35;DR.position.set(-4.5+Math.cos(da)*5.5,12.5+Math.sin(t*.9)*.3,-3.6+Math.sin(da)*5.5);DR.rotation.y=-da;dCone.position.copy(DR.position);dCone.scale.set(1,DR.position.y-.5,1);dCone.material.opacity=focus===2?.14:.07;
   var ph=reduce?Math.PI*2:((da%(Math.PI*2))+Math.PI*2)%(Math.PI*2);pcG.setDrawRange(0,Math.floor(ph/(Math.PI*2)*NPC));pcM.opacity=focus===2||hoverG===DR?.95:.6;
   dRay.position.copy(DR.position).add(new THREE.Vector3(-4.5,4,-3.6)).multiplyScalar(.5);dRay.scale.y=DR.position.distanceTo(new THREE.Vector3(-4.5,4,-3.6));dRay.lookAt(-4.5,4,-3.6);dRay.rotateX(Math.PI/2);

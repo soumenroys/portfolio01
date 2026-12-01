@@ -59,7 +59,7 @@ export default function GRPCaseStudy() {
       <h1 className="text-3xl md:text-4xl font-bold mb-4 text-accent">
         GRP — Manufacturing Modernization &amp; Industry 4.0
       </h1>
-      <p className="text-slate-400 text-sm mb-6">Jan 2019 – Sept 2022 &nbsp;·&nbsp; Head – Business Process (Indonesia)</p>
+      <p className="text-slate-400 text-sm mb-6">Jan 2019 – Sept 2022 &nbsp;·&nbsp; Head – Business Process</p>
 
       {/* Metrics banner */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">

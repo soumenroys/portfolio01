@@ -15,7 +15,7 @@ const roles: {
   summary: string; responsibilities: string[]; outcomes: Outcome[];
 }[] = [
   {
-    title: "Engineering & Product Leadership",
+    title: "Tribe Lead – Technology, SaaS & AI Transformation",
     company: "OpenLM",
     period: "Sep 2022 – Present",
     location: "India · Global operations",
@@ -43,7 +43,7 @@ const roles: {
     ],
   },
   {
-    title: "Enterprise Technology & Transformation Leadership",
+    title: "Head – Business Process",
     company: "Gunung Raja Paksi (GRP)",
     period: "Jan 2019 – Sep 2022",
     location: "Indonesia",
@@ -68,7 +68,7 @@ const roles: {
     ],
   },
   {
-    title: "Senior Manager — Virtual Engineering & Business Process",
+    title: "Senior Manager – Industry 4.0 & Virtual Engineering",
     company: "Tata Steel",
     period: "May 2015 – Dec 2018",
     location: "India",
@@ -93,7 +93,7 @@ const roles: {
     ],
   },
   {
-    title: "Technology Lead — Engineering Systems",
+    title: "Tech Lead",
     company: "M. N. Dastur & Co.",
     period: "Apr 2005 – Apr 2015",
     location: "India",
@@ -116,7 +116,7 @@ const roles: {
     ],
   },
   {
-    title: "R&D Lead — CAD/GIS Automation",
+    title: "R&D – CAD/GIS Automation",
     company: "Cadworld Infosystems",
     period: "Apr 2000 – Mar 2005",
     location: "India & Canada",

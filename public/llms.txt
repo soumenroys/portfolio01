@@ -17,11 +17,11 @@ to software that turns data into decisions.
 
 1. Larsen & Toubro ECC (early career): construction of a greenfield refinery; EPC layout and concrete structure alignment.
 2. RITES (early career): site surveying, survey plotting and irrigation gate automation; manual reporting time cut by about 50%.
-3. Cadworld Infosystems (2000–2005): R&D Lead, CAD/GIS automation; 30-member team on satellite and aerial photogrammetry, delivered with OSIG (Canada), feeding Google's 3D mapping data pipeline; productivity +50%.
-4. M. N. Dastur (2005–2015): Technology Lead, Engineering Systems; BIM across 32 engineering disciplines; delivery cycle −30%, workforce dependency −68%.
-5. Tata Steel (2015–2018): Senior Manager, Virtual Engineering & Business Process; industry-first drone, LiDAR and digital-twin work across 800+ acres of a live brownfield plant; ~30% revenue leakage recovered, rework −20%.
-6. Gunung Raja Paksi, Indonesia (2019–2022): Enterprise Technology & Transformation Leadership; ERP across 25+ departments and C-suite dashboards through the company's IPO; inventory movement +80%.
-7. OpenLM (2022–now): Engineering & Product Leadership; monolith to microservices, Spark streaming into live BI, what-if analysis, plain-language (NLP) questions answered from BI, analytics on HPC data.
+3. Cadworld Infosystems (2000–2005): R&D – CAD/GIS Automation; 30-member team on satellite and aerial photogrammetry, delivered with OSIG (Canada), feeding Google's 3D mapping data pipeline; productivity +50%.
+4. M. N. Dastur (2005–2015): Tech Lead; BIM across 32 engineering disciplines; delivery cycle −30%, workforce dependency −68%.
+5. Tata Steel (2015–2018): Senior Manager – Industry 4.0 & Virtual Engineering; industry-first drone, LiDAR and digital-twin work across 800+ acres of a live brownfield plant; ~30% revenue leakage recovered, rework −20%.
+6. Gunung Raja Paksi, Indonesia (2019–2022): Head – Business Process; ERP across 25+ departments and C-suite dashboards through the company's IPO; inventory movement +80%.
+7. OpenLM (2022–now): Tribe Lead – Technology, SaaS & AI Transformation; monolith to microservices, Spark streaming into live BI, what-if analysis, plain-language (NLP) questions answered from BI, analytics on HPC data.
 
 Outside work: Imotara, a CSR and philanthropic mental-wellness movement he started (https://www.imotara.com).
 

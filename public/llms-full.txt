@@ -601,7 +601,7 @@ URL: https://soumenroy.com/case-studies/openlm
 Home / Case studies / OpenLM ← Back to Case Studies
 
 ## OpenLM — SaaS Platform Transformation
-Sept 2022 – Present · Tribe Lead – Technology, SaaS & AI Transformation
+Sept 2022 – Present · Tribe Lead
 Microservices
 From a monolith →
 Live BI

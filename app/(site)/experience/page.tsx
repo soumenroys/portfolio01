@@ -15,7 +15,7 @@ const roles: {
   summary: string; responsibilities: string[]; outcomes: Outcome[];
 }[] = [
   {
-    title: "Tribe Lead – Technology, SaaS & AI Transformation",
+    title: "Tribe Lead",
     company: "OpenLM",
     period: "Sep 2022 – Present",
     location: "India · Global operations",

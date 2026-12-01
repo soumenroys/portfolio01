@@ -171,7 +171,7 @@ export default function PlatformsBuiltPage() {
           </h2>
 
           <p className="mt-2">
-            At Indonesia's largest private steelmaker, I led the
+            At Indonesia&apos;s largest private steelmaker, I led the
             migration of analytics data from traditional relational data stores into a
             modern <strong>data lakehouse architecture</strong> based on Apache Iceberg
             with Parquet as the columnar format. The project required balancing cost,

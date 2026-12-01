@@ -1001,11 +1001,10 @@ Business Intelligence
 BI & Analytics Certifications
 Automation
 RPA Certifications
-Government Enterprise
-GEM Certified
+Organisational: played a part in OpenLM achieving GEM certification for government contracts (a company certification, not a personal one).
 
 ### Signature Technical Achievements
-✦ Satellite + aerial photogrammetry integration for global 3D mapping
+✦ World's first satellite + aerial photogrammetry integration for 3D mapping
 Led the photogrammetry production team at Cadworld, delivering 3D mapping datasets with OSIG (Canada) that fed Google's 3D mapping data pipeline.
 ✦ Industry-first drone-based 3D modelling system at Tata Steel
 Pioneered drone survey and LiDAR workflows across 800+ acres of brownfield plant — reducing planning time and recovering ~30% revenue leakage.

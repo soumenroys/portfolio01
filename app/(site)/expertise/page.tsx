@@ -139,7 +139,6 @@ const certifications = [
   { label: "AI/ML Certifications", area: "Artificial Intelligence" },
   { label: "BI & Analytics Certifications", area: "Business Intelligence" },
   { label: "RPA Certifications", area: "Automation" },
-  { label: "GEM Certified", area: "Government Enterprise" },
 ];
 
 export default function ExpertisePage() {
@@ -251,6 +250,10 @@ export default function ExpertisePage() {
             </div>
           ))}
         </div>
+        <p className="mt-3 text-xs text-slate-500">
+          Organisational: played a part in OpenLM achieving GEM certification for government
+          contracts (a company certification, not a personal one).
+        </p>
       </section>
 
       {/* Signature achievements tied to tech */}
@@ -261,7 +264,7 @@ export default function ExpertisePage() {
         <div className="space-y-3">
           {[
             {
-              headline: "Satellite + aerial photogrammetry integration for global 3D mapping",
+              headline: "World's first satellite + aerial photogrammetry integration for 3D mapping",
               context: "Led the photogrammetry production team at Cadworld, delivering 3D mapping datasets with OSIG (Canada) that fed Google's 3D mapping data pipeline.",
             },
             {

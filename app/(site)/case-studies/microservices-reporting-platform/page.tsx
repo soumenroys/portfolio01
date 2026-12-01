@@ -69,7 +69,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Product & Customer Impact:</strong> Enabled customers to cut
-              reporting latency from hours to minutes, raise ingestion
+              reporting latency from hours to near real time, raise ingestion
               throughput, and reduce duplicative infra costs through a true
               multi-tenant model.
             </li>

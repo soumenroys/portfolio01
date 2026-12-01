@@ -16,7 +16,7 @@ to modelling the plant, to making the model live, to running the business on its
 to software that turns data into decisions.
 
 1. Larsen & Toubro ECC (early career): construction of a greenfield refinery; EPC layout and concrete structure alignment.
-2. RITES (early career): site surveying, survey plotting and irrigation gate automation; manual reporting time cut by about 50%.
+2. RITES (early career): site surveying, survey plotting and irrigation gate automation; manual effort cut by 50%.
 3. Cadworld Infosystems (2000–2005): R&D – CAD/GIS Automation; 30-member team on satellite and aerial photogrammetry, delivered with OSIG (Canada), feeding Google's 3D mapping data pipeline; productivity +50%.
 4. M. N. Dastur (2005–2015): Tech Lead; BIM across 32 engineering disciplines; delivery cycle −30%, workforce dependency −68%.
 5. Tata Steel (2015–2018): Senior Manager; industry-first drone, LiDAR and digital-twin work across 800+ acres of a live brownfield plant; ~30% revenue leakage recovered, rework −20%.

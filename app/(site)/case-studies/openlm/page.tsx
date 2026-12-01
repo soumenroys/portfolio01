@@ -116,7 +116,7 @@ export default function OpenLMCaseStudy() {
           <h3 id="data" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">Real-Time Data, Analytics &amp; BI</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Spark ETL and streaming that put live data into analytics and BI, replacing the batch-based reporting system.</li>
-            <li>Transitioned from twice-daily reporting to real-time license and usage insights.</li>
+            <li>Transitioned from twice-daily reporting to near-real-time license and usage insights.</li>
             <li>Heavy data analytics behind live dashboards, with what-if analysis so customers can test a decision on live data before they take it.</li>
           </ul>
 

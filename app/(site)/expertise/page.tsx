@@ -281,7 +281,7 @@ export default function ExpertisePage() {
               context: "Developed an MCP reporting layer that converted complex BI queries into natural language — improving product adoption and reducing analyst dependency.",
             },
             {
-              headline: "Real-time streaming analytics replacing twice-daily batch reporting",
+              headline: "Near-real-time streaming analytics replacing twice-daily batch reporting",
               context: "Built a Spark + Kafka streaming platform delivering live insights and improving executive decision-making speed across global enterprise customers.",
             },
             {

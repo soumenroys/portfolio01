@@ -149,7 +149,7 @@ const roles: {
       "Early-career engineering and automation work across EPC and infrastructure projects — greenfield refinery execution at L&T, then irrigation automation at RITES.",
     responsibilities: [
       "Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.",
-      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.",
+      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual effort by 50%.",
     ],
     outcomes: [],
   },

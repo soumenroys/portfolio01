@@ -16,7 +16,7 @@ AI, SaaS & Enterprise Transformation Leader
 “I build digital bridges between engineering and business: simplifying real-world complexity into scalable systems aligned with strategy.”
 I own technology and product strategy end to end: the roadmap reported weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure spend it runs on.
 28+ years across enterprise SaaS, steel manufacturing and industrial engineering, with $50M+ in cumulative measured ROI across 10+ transformation programmes .
-Author Mastering 3D Plant Engineering, Digitalisation & Automation
+Co-author Mastering 3D Plant Engineering, Digitalisation & Automation
 Contact
 My career in one snapshot
 
@@ -35,7 +35,7 @@ Early career
 
 #### Building and surveying
 Larsen & Toubro ECC · RITES
-It started on the ground: a greenfield refinery under construction at L&T, then irrigation canals at RITES, where survey plotting and automated sluice-gate control cut manual reporting time by about half.
+It started on the ground: a greenfield refinery under construction at L&T, then irrigation canals at RITES, where survey plotting and automated sluice-gate control cut manual effort by 50%.
 Carried forward Respect for the site, and the habit of measuring before deciding.
 Read the full story →
 -
@@ -78,7 +78,7 @@ OpenLM
 Now the platform itself: a monolith rebuilt as microservices, Spark streaming that keeps analytics live, what-if analysis, questions asked in plain language and answered from BI, and analytics on high-performance computing data.
 Carried forward Everything before it, running as software at scale.
 Read the full story →
-Along the way I kept learning beside the work: a master's in computer applications, Six Sigma for manufacturing, GIS from ESRI and training in AI and ML. Then I wrote the field down in a book on 3D plant engineering , and outside work I started Imotara , a CSR and philanthropic mental-wellness movement.
+Along the way I kept learning beside the work: a master's in computer applications, Six Sigma for manufacturing, GIS from ESRI and training in AI and ML. Then, with S. B. Sengupta, I wrote the field down in a book on 3D plant engineering , and outside work I started Imotara , a CSR and philanthropic mental-wellness movement.
 Every chapter made the next one possible. That is the thread.
 10+ Enterprise transformations Across heavy industry, SaaS and manufacturing, from pilot to production at scale.
 200+ Professionals led Engineers, technologists and business analysts across India, Indonesia and Canada.
@@ -202,7 +202,7 @@ Platforms outlive the people who build them only if the operating model does too
 The reason I can translate between a plant manager and a product team is that I have done work on both sides. I still read the shop-floor problem before I read the dashboard describing it.
 
 ### Outside the day job
-I wrote Mastering 3D Plant Engineering, Digitalisation & Automation because the field guide I wanted did not exist — something that treated photogrammetry, BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than as a technology survey.
+I co-wrote Mastering 3D Plant Engineering, Digitalisation & Automation with S. B. Sengupta because the field guide we wanted did not exist — something that treated photogrammetry, BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than as a technology survey.
 Outside my work, I started Imotara , a CSR and philanthropic mental-wellness movement that I continue to carry forward. For young people it builds resilience and a healthier relationship with technology; for older people it is a place of trust and company that eases loneliness. It exists because I think we are building a generation of technology that is very good at capturing attention and very poor at supporting the people giving it. Free, private, and in 22 languages including nine Indian regional ones.
 
 ### Education & credentials
@@ -509,7 +509,7 @@ At OpenLM, I was responsible for transforming the company’s reporting backbone
 - Engineering Leadership: Built the engineering organisation across 4 product lines. Embedded CI/CD, IaC, and observability as cultural practices, and right-sized cloud infrastructure.
 - Live Data & Decisions: Spark ETL and streaming put live data into analytics and BI. What-if analysis lets customers test a decision on live data before they take it, and NLP lets people ask in their own words and get answers straight from BI.
 - Analytics Transformation: Delivered BI through Power BI, Superset, and embedded QuickSight portals with secure, branded, role-based access. Built self-service analytics for compliance, usage, denials, and cost optimization.
-- Product & Customer Impact: Enabled customers to cut reporting latency from hours to minutes, raise ingestion throughput, and reduce duplicative infra costs through a true multi-tenant model.
+- Product & Customer Impact: Enabled customers to cut reporting latency from hours to near real time, raise ingestion throughput, and reduce duplicative infra costs through a true multi-tenant model.
 - Strategic Value: Positioned OpenLM as a SaaS-ready SAM provider, opening pathways into contract management, ServiceNow/Monday integrations, and broader software asset optimization.
 
 ### Product Dashboards
@@ -633,7 +633,7 @@ OpenLM had a hard user ceiling, a twice-daily batch reporting architecture, and 
 
 #### Real-Time Data, Analytics & BI
 - Spark ETL and streaming that put live data into analytics and BI, replacing the batch-based reporting system.
-- Transitioned from twice-daily reporting to real-time license and usage insights.
+- Transitioned from twice-daily reporting to near-real-time license and usage insights.
 - Heavy data analytics behind live dashboards, with what-if analysis so customers can test a decision on live data before they take it.
 
 #### Analytics on HPC Data
@@ -924,7 +924,7 @@ Early-career engineering and automation work across EPC and infrastructure proje
 
 ##### Key Responsibilities
 - › Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.
-- › Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.
+- › Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual effort by 50%.
 ✦ Select International Project
 
 ### Photogrammetry — Cadworld / OSIG (Canada)
@@ -1015,7 +1015,7 @@ Re-architected a legacy system into a cloud-native, multi-tenant SaaS platform u
 Cameras and AI models grading incoming metal scrap into grades at the scrap yard, replacing grading by eye and saving the company significant money.
 ✦ NLP-based conversational BI interface
 Developed an MCP reporting layer that converted complex BI queries into natural language — improving product adoption and reducing analyst dependency.
-✦ Real-time streaming analytics replacing twice-daily batch reporting
+✦ Near-real-time streaming analytics replacing twice-daily batch reporting
 Built a Spark + Kafka streaming platform delivering live insights and improving executive decision-making speed across global enterprise customers.
 ✦ What-if analysis for live decisions
 Scenario analysis on live data, so customers can test a decision in the BI layer before they take it.
@@ -1123,7 +1123,7 @@ Designed a microservices-first reporting architecture to replace a monolithic re
 - Stream processing (Spark/Flink) for near-real-time aggregation and feature extraction.
 - Isolated reporting microservices exposing semantic APIs consumed by BI tools.
 - Multi-tenant design with quota and governance boundaries for each tenant/region.
-Outcome: report latency cut from hours to minutes, elastic scale to handle peak ingestion, and a clear separation between platform and BI layers for faster feature rollout.
+Outcome: report latency cut from hours to near real time, elastic scale to handle peak ingestion, and a clear separation between platform and BI layers for faster feature rollout.
 
 ### NLP-Based Conversational Analytics Platform
 Built an NLP/MCP reporting interface that converts complex BI queries into plain language — enabling non-technical users to interrogate license and usage data without analyst dependency.
@@ -1198,7 +1198,7 @@ Figure: Migration from legacy RDBMS to Iceberg + Parquet Lakehouse (S3/MinIO).
 Kafka, Spark/Flink, Apache Iceberg, Parquet, MinIO / S3, PostgreSQL / ClickHouse, Docker & Kubernetes, Prometheus/Grafana, OpenTelemetry, GitHub Actions / Jenkins, Python, Java, and Node.js.
 
 ### Business Outcomes
-- Report latency: from hours to minutes for core business reports.
+- Report latency: from hours to near real time for core business reports.
 - ETL windows: much shorter batch processing (Parquet + Iceberg optimizations).
 - License spend: less wasted SaaS licensing via automated reclamation.
 - Incidents: resolved faster after observability and runbook automation.
@@ -1220,7 +1220,7 @@ Home / Perspectives / Publications Visit the book's website ↗
 
 ## Mastering 3D Plant Engineering, Digitalisation & Automation
 A practical field guide blending plant engineering fundamentals with modern digital workflows — photogrammetry, BIM, LiDAR, CAD automation and Industry 4.0 patterns for engineering teams and digital leaders.
-Author: Soumen Roy
+Co-authors: Soumen Roy and S. B. Sengupta
 Role: AI, SaaS & Enterprise Transformation Leader
 Formats: Paperback / PDF
 Book website: 3dplantengineering.com

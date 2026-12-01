@@ -166,11 +166,11 @@ export default function AboutPage() {
       <section className="mb-12">
         <h2 className="text-xl font-semibold text-slate-100 mb-4">Outside the day job</h2>
         <p className="text-slate-400 text-sm leading-relaxed">
-          I wrote{" "}
+          I co-wrote{" "}
           <a href="https://www.3dplantengineering.com" target="_blank" rel="noopener" className="text-accent hover:underline underline-offset-2">
             Mastering 3D Plant Engineering, Digitalisation &amp; Automation
           </a>{" "}
-          because the field guide I wanted did not exist — something that treated photogrammetry,
+          with S. B. Sengupta because the field guide we wanted did not exist — something that treated photogrammetry,
           BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than
           as a technology survey.
         </p>

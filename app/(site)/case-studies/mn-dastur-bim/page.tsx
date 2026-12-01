@@ -6,18 +6,18 @@ import { canonical } from "@/lib/seo";
 import { NAME } from "@/lib/constants";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 
-const OG = "/og?title=M.+N.+Dastur+%E2%80%94+BIM+at+Scale&sub=32+disciplines+%C2%B7+50%2B+years+of+engineering+digitised";
+const OG = "/og?title=M.+N.+Dastur+%E2%80%94+BIM+at+Scale&sub=32+disciplines+%C2%B7+50+years+of+engineering+digitised";
 
 export const metadata: Metadata = {
   title: `M. N. Dastur — BIM Transformation at Scale | ${NAME}`,
   description:
-    "Converted 50+ years of classical engineering to BIM-based virtual engineering across 32 disciplines; overcame resistance and delivered collaborative 3D and waste reduction.",
+    "Converted 50 years of classical engineering to BIM-based virtual engineering across 32 disciplines; overcame resistance and delivered collaborative 3D and waste reduction.",
   alternates: { canonical: canonical("/case-studies/mn-dastur-bim") },
   openGraph: {
     url: canonical("/case-studies/mn-dastur-bim"),
     title: `M. N. Dastur — BIM Transformation at Scale | ${NAME}`,
     description:
-      "Converted 50+ years of classical engineering to BIM-based virtual engineering across 32 disciplines; overcame resistance and delivered collaborative 3D and waste reduction.",
+      "Converted 50 years of classical engineering to BIM-based virtual engineering across 32 disciplines; overcame resistance and delivered collaborative 3D and waste reduction.",
     images: [{ url: OG, width: 1200, height: 630 }],
   },
   twitter: {
@@ -62,7 +62,7 @@ export default function MNDasturBIM() {
 
         <p className="mt-4 text-slate-300">
           Led a multi-year change program to convert{" "}
-          <span className="font-semibold">50+ years of classical, 2D-centric
+          <span className="font-semibold">50 years of classical, 2D-centric
           engineering</span> into <span className="font-semibold">BIM-based virtual engineering</span>, rolled out across
           <span className="font-semibold"> 32 engineering disciplines</span>. Despite strong resistance from senior,
           experienced engineers, we institutionalized collaborative 3D ways of working, reduced waste, and made
@@ -134,6 +134,8 @@ export default function MNDasturBIM() {
               Business Value Realized
             </h2>
             <ul className="mt-2 list-disc list-inside text-slate-300 space-y-2">
+              <li><span className="font-semibold">Delivery cycle cut by 30%:</span> Design automation and scripted CAD shortened engineering delivery.</li>
+              <li><span className="font-semibold">Workforce dependency cut by 68%:</span> Less reliance on scarce specialist capacity for routine drafting.</li>
               <li><span className="font-semibold">Rework reduction:</span> Fewer field clashes/change orders; earlier risk surfacing.</li>
               <li><span className="font-semibold">Schedule adherence:</span> Improved construction readiness via 4D look-aheads and gated reviews.</li>
               <li><span className="font-semibold">Cost control:</span> Tighter bids and fewer surprises via QTO/5D and governed changes.</li>

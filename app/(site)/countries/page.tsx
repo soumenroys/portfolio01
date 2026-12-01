@@ -31,7 +31,7 @@ export default function CountriesPage() {
 
       <FigureLinks
         items={[
-          { value: "India", label: "Tata Steel, M. N. Dastur, L&T, RITES", href: "/case-studies/tata-steel" },
+          { value: "India", label: "L&T, RITES, Cadworld, M. N. Dastur, Tata Steel, OpenLM", href: "/case-studies/tata-steel" },
           { value: "Indonesia", label: "Gunung Raja Paksi through its IPO", href: "/case-studies/grp" },
           { value: "Canada", label: "Photogrammetry with OSIG", href: "/experience" },
           { value: "3", label: "Countries, one career", href: "/about" },
@@ -42,34 +42,35 @@ export default function CountriesPage() {
         <div>
           <h2 className="text-xl font-semibold text-accent">🇮🇳 India</h2>
           <p className="mt-2">
-            Led technology and engineering teams at{" "}
-            <strong>Tata Steel</strong>, one of the world’s largest integrated
-            steel plants, as well as at{" "}
-            <strong>Larsen &amp; Toubro (L&amp;T)</strong>, India’s largest
-            construction and engineering conglomerate. Delivered digital
-            transformation projects in ERP integration, automation, and project
-            management systems.
+            Most of my career has been in India: construction on a greenfield
+            refinery at <strong>L&amp;T</strong> and surveying at{" "}
+            <strong>RITES</strong>, photogrammetry and GIS at{" "}
+            <strong>Cadworld</strong>, BIM across 32 disciplines at{" "}
+            <strong>M. N. Dastur</strong>, drones, LiDAR and digital twins at{" "}
+            <strong>Tata Steel</strong>, one of India&apos;s largest steel
+            producers, and today enterprise SaaS, analytics and BI at{" "}
+            <strong>OpenLM</strong>.
           </p>
         </div>
 
         <div>
           <h2 className="text-xl font-semibold text-accent">🇮🇩 Indonesia</h2>
           <p className="mt-2">
-            At <strong>Gunung Raja Paksi (GRP)</strong>, the largest privately
-            owned steel plant in Indonesia, I led cross-functional teams driving
-            <strong> Industry 4.0 adoption</strong>. Introduced predictive
-            analytics, IoT-based monitoring, and enterprise dashboards to
-            modernize steel manufacturing processes.
+            At <strong>Gunung Raja Paksi (GRP)</strong>, Indonesia&apos;s
+            largest private steelmaker, I led cross-functional teams driving
+            <strong> Industry 4.0 adoption</strong> as the company became
+            public: ERP across 25+ departments, plant sensors linked to MIS and
+            ERP, AI vision for scrap grading, and C-suite dashboards.
           </p>
         </div>
 
         <div>
           <h2 className="text-xl font-semibold text-accent">🇨🇦 Canada</h2>
           <p className="mt-2">
-            Spearheaded the <strong>world’s first photogrammetry project with
-            OSIG for Google</strong>. This pioneering initiative brought
-            together advanced geospatial mapping and automation, demonstrating
-            the global applicability of Indian-led engineering expertise.
+            Led the Cadworld photogrammetry programme delivered with{" "}
+            <strong>OSIG (Canada)</strong>: an early integration of satellite
+            imagery and aerial photography for 3D modelling that fed the data
+            pipeline behind <strong>Google&apos;s 3D mapping</strong>.
           </p>
         </div>
       </div>

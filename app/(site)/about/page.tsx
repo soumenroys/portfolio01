@@ -62,13 +62,13 @@ const chapters = [
     period: "2019 – 2022",
     heading: "A steelmaker going public",
     body:
-      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several,, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
+      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
   },
   {
     period: "2022 – present",
     heading: "Rebuilding a SaaS platform, and the business model under it",
     body:
-      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from yearly to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.",
+      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from once or twice a year to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.",
   },
 ];
 

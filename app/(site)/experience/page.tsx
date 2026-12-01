@@ -25,7 +25,7 @@ const roles: {
     summary:
       "Own end-to-end product and technology strategy for a global SaaS platform serving enterprise customers across the US, Europe and Japan, with heavy data analytics and business intelligence at its core.",
     responsibilities: [
-      "Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from yearly to daily.",
+      "Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from once or twice a year to daily.",
       "Built the data path end to end — Spark ETL and streaming that put live data into analytics and BI instead of twice-daily batch reports.",
       "Live decision-making — what-if analysis on live data, so customers can test a decision before they take it.",
       "Plain-language analytics — NLP that lets people ask questions in their own words and get answers straight from analytics and BI.",
@@ -225,7 +225,7 @@ export default function ExperiencePage() {
         {[
           { value: "28+", label: "Years of Experience", color: "text-accent", href: "/about" },
           { value: "10+", label: "Enterprise Transformations", color: "text-violet-400", href: "/transformations" },
-          { value: "200+", label: "People Led", color: "text-cyan-400", href: "/teams-led" },
+          { value: "200+", label: "Professionals Led", color: "text-cyan-400", href: "/teams-led" },
           { value: "3", label: "Countries — IN · ID · CA", color: "text-emerald-400", href: "/countries" },
         ].map((s) => (
           <Link key={s.label} href={s.href as Route} className="stat-link rounded-xl border border-white/8 bg-white/2 p-4 text-center">
@@ -395,7 +395,7 @@ export default function ExperiencePage() {
         </p>
         <ul className="mt-3 space-y-1">
           {[
-            "First integration of satellite imagery + aerial photography for 3D modelling at global scale.",
+            "An early integration of satellite imagery and aerial photography for 3D modelling, at a time when no established workflow combined the two.",
             "Formalised QA/QC and production SLAs for geospatial datasets delivered to a major technology platform.",
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-sm text-slate-400">

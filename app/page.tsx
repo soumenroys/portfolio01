@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${NAME} — ${ROLE}`,
     description:
-      "AI, SaaS & Enterprise Transformation Leader — $50M+ ROI · 10+ Transformations · 200+ Teams",
+      "AI, SaaS & Enterprise Transformation Leader — $50M+ ROI · 10+ Transformations · 200+ Professionals Led",
     images: [site.ogDefault],
   },
 };

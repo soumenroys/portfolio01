@@ -76,7 +76,7 @@ export default function TataSteelCaseStudy() {
             <li>🗺 Implemented GIS, BIM, and photogrammetry workflows to unify design, execution, and operations data.</li>
             <li>📷 Flew drone cameras over the live works and turned the imagery into a 3D model of the plant, the base of its digital twin.</li>
             <li>🔦 Introduced LiDAR scanning technology for rapid structural modelling and inspection.</li>
-            <li>📉 Achieved a 20% reduction in engineering rework and turnaround time through digital workflows and automation.</li>
+            <li>📉 Recovered about 30% of revenue leakage and cut engineering rework by 20% through digital workflows and automation.</li>
             <li>🛠 Developed CAD automation tools (AutoLISP) for rapid drafting and improved design productivity.</li>
             <li>✅ Applied Industry 4.0 technologies in QA & control systems, enhancing quality, safety, and resilience.</li>
           </ul>

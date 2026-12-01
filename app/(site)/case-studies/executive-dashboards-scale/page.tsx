@@ -80,20 +80,12 @@ export default function ExecutiveDashboardsScale() {
           </p>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Adoption: executive dashboard usage grew from ad-hoc (sporadic) to daily active use among leadership teams.</li>
-            <li>Trust: certified datasets reduced KPI disputes by &gt;80% in pilot units.</li>
+            <li>Trust: certified datasets sharply reduced KPI disputes in pilot units.</li>
             <li>Performance: majority of executive dashboards rendered within 2–5 seconds (where previously many took minutes).</li>
             <li>Delivery speed: average time to deliver a new executive dashboard dropped from weeks to days due to semantic model reuse.</li>
           </ul>
         </article>
 
-        <article>
-          <h2 className="text-xl font-semibold text-accent">Sample Metrics</h2>
-          <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Trusted KPI ratio (certified KPIs / requested KPIs): increased to ~90% in rolled-out divisions.</li>
-            <li>Dashboard render time: median reduced to 2–5s for executive views.</li>
-            <li>Time-to-delivery: mean time to create a new certified dashboard reduced by ~60%.</li>
-          </ul>
-        </article>
 
         <article>
           <h2 className="text-xl font-semibold text-accent">How we ensured sustainability</h2>

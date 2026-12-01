@@ -78,7 +78,7 @@ export default function GRPCaseStudy() {
 
       {/* Intro */}
       <p className="text-slate-300 mb-6">
-        I led the digital transformation of Gunung Raja Paksi — Indonesia&apos;s largest privately-owned
+        I led the digital transformation of Gunung Raja Paksi — Indonesia&apos;s largest private
         steelmaker — during one of the most consequential periods in its history: its transition from a
         private company to a publicly listed entity. The mandate covered ERP modernization across 25+
         departments, AI vision at the scrap yard, C-suite analytics, and operational digitalization

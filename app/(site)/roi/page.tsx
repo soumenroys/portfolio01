@@ -177,9 +177,9 @@ export default function RoiPage() {
             <Link href="/case-studies/tata-steel-digital-engineering" className="text-accent hover:underline">The case study →</Link>
           </p>
           <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
-            <li>Design rework reduced by <span className="font-semibold">20–30%</span>.</li>
-            <li>Field-change orders down by <span className="font-semibold">10–15%</span>.</li>
-            <li>Commissioning readiness improved; handover defects down <span className="font-semibold">25%+</span>.</li>
+            <li>Engineering rework reduced by <span className="font-semibold">20%</span> at Tata Steel.</li>
+            <li>Engineering delivery cycle cut by <span className="font-semibold">30%</span> at M. N. Dastur.</li>
+            <li>Revenue leakage of about <span className="font-semibold">30%</span> recovered at Tata Steel.</li>
           </ul>
         </section>
 
@@ -193,9 +193,9 @@ export default function RoiPage() {
             <Link href="/case-studies/executive-dashboards-scale" className="text-accent hover:underline">The case study →</Link>
           </p>
           <ul className="mt-3 list-disc list-inside text-slate-300 space-y-1">
-            <li>KPI standardization across BUs; reduced conflicting numbers by <span className="font-semibold">80%+</span>.</li>
-            <li>Manual deck preparation time down by <span className="font-semibold">50–70%</span>.</li>
-            <li>Adoption (monthly active execs): <span className="font-semibold">85%+</span> within two quarters.</li>
+            <li>KPI standardization across business units, so leadership works from one set of numbers.</li>
+            <li>Manual deck preparation replaced by governed dashboards.</li>
+            <li>Executives moved from occasional reports to daily use of the dashboards.</li>
           </ul>
         </section>
 
@@ -205,9 +205,9 @@ export default function RoiPage() {
             Representative KPIs &amp; Outcomes
           </h2>
           <ul className="mt-2 list-disc list-inside text-slate-300 space-y-1">
-            <li>Cloud & infra optimization: <span className="font-semibold">15–25%</span> cost reduction via right-sizing and tiering.</li>
-            <li>SLA/MTTR improvements: incidents resolved <span className="font-semibold">30–40%</span> faster with proactive observability.</li>
-            <li>Revenue enablement: faster quoting & on-boarding → <span className="font-semibold">2–5%</span> uplift in conversion in targeted lines.</li>
+            <li>Cloud & infra optimization: right-sizing and tiering instead of paying for idle capacity.</li>
+            <li>SLA/MTTR improvements: incidents found and resolved faster with proactive observability.</li>
+            <li>Revenue enablement: faster quoting and on-boarding.</li>
             <li>Compliance risk: auditable lineage & access controls; findings reduced in subsequent audits.</li>
           </ul>
         </section>
@@ -217,7 +217,7 @@ export default function RoiPage() {
             How the $50M+ Was Built Up
           </h2>
           <p className="mt-2 text-slate-300">
-            Cumulative measured impact across 10+ transformation programmes and four
+            Cumulative measured impact across 10+ transformation programmes and five
             organisations. Each line below is a result published elsewhere on this site —
             the total combines realised savings, avoided cost, and revenue enabled.
           </p>

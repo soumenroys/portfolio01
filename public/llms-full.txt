@@ -1051,39 +1051,16 @@ They didn't want a perfect child. They wanted a safe one. They wished there was 
 After 28+ years in technology, I recognised both the possibility and the moral responsibility. The principles that matter in serious enterprise work — privacy by design, respect for people's data, reaching people in their own language — could be turned toward a more fundamental challenge: helping human beings understand themselves, and making sure nobody, young or old, has to feel alone with what they feel.
 
 ### What Imotara Is ↗
-Imotara is a gentle, emotion-aware companion — designed to listen quietly, reflect softly, and grow with a user's inner world over time. It is available as both a web application ↗ and native mobile apps (iOS and Android). It supports 22 languages with native-script emotion detection, works fully offline for core features, and is built without ads, without engagement manipulation, and without paywalls on essential support.
-Chat & Reflection ↗
-A private, non-judgemental space to express thoughts and feelings. The AI listens, helps users name emotions they may not have words for, and responds with calm, contextual support — not prescriptions or platitudes.
-Emotional History & Patterns ↗
-Users can track emotional patterns over time — building self-awareness through a personal timeline of moods, reflections, and insights. Trends, not diagnoses. Patterns, not labels.
-Daily Growth Prompts ↗
-Guided daily reflection prompts designed for intentional inner work — not viral challenges or social performance. Growth measured privately, for the individual alone.
-Crisis Safety Layer ↗
-Multilingual crisis detection with appropriate escalation paths. Designed with care for younger and vulnerable users who may be in genuine distress — in their own language.
-
-### Design Philosophy ↗
-The principles that govern how Imotara ↗ is built — and what it deliberately refuses to become.
-Calm technology, not addictive technology
-Every interaction is designed to reduce anxiety, not amplify it. No algorithmic feeds, no engagement streaks, no dopamine loops — just a quiet space for reflection and emotional clarity.
-Data sovereignty as a human right
-User data lives locally by default. Cloud sync requires explicit opt-in. Every record can be exported or deleted on demand. Technology that profits from emotional data is technology misaligned with human dignity.
-AI as a scaffold, not a crutch
-Imotara's AI guides users toward self-awareness, not dependency. The goal is to build emotional vocabulary and resilience — so the tool becomes less necessary over time, not more.
-Radical accessibility across languages and borders
-Mental health support should not be a privilege of English speakers. Imotara supports 22 languages — including 9 Indian regional languages — with native-script emotion detection and crisis support.
-Safety-first architecture for vulnerable users
-The platform includes crisis detection, escalation paths, and content moderation designed specifically for younger users who may be experiencing distress and lack the language to ask for help.
-Offline resilience for underserved communities
-Core capabilities work without internet connectivity. Local AI fallbacks ensure that a child in a low-connectivity area still has access to emotional support — without their data ever leaving their device.
+Imotara is a gentle, private space to talk about what you feel, without fear and without judgement. For young people, it helps build emotional vocabulary, resilience and a healthier relationship with technology. For older people, it offers trust and company that ease loneliness. It is free, it carries no ads, and it is offered in 22 languages.
 
 ### Reaching Across Languages ↗
-Mental health support should not be a privilege of those who speak English. Imotara's ↗ emotion detection, reflection prompts, and crisis support are built natively for 22 languages — with particular depth for Indian regional languages, ensuring that children across the subcontinent can express themselves in the tongue they think and dream in.
+Mental health support should not be a privilege of those who speak English. Imotara's ↗ support is offered in 22 languages, with particular depth for Indian regional languages, so that children across the subcontinent can express themselves in the tongue they think and dream in.
 Bengali Hindi Tamil Telugu Kannada Malayalam Gujarati Punjabi Odia Marathi Arabic Chinese Japanese Spanish French German Portuguese Russian Indonesian Hebrew English + more
 
 ### A Philanthropic, Not Commercial, Model
 Imotara is deliberately structured to resist the incentives that corrupt most consumer technology. There are no ads. There is no engagement optimisation. The core emotional support experience has no paywall. Donations are strictly optional and never influence what any user can access.
-- No paywall on emotional support. Every core feature — chat, history, reflection prompts, crisis support — is free and ungated.
-- Donations fund reach, not features. Optional contributions help expand language support, maintain offline capabilities, and keep servers running — not unlock premium tiers.
+- No paywall on emotional support. Emotional support is free and ungated, for everyone.
+- Donations fund reach, not features. Optional contributions help the initiative reach more people in more languages — never to unlock anything.
 - No data monetisation, ever. Emotional conversations are the most intimate form of human expression. They are not an asset class.
 - Open to partnerships with schools, NGOs, and mental health organisations who share the mission of making emotional wellness accessible to all young people.
 

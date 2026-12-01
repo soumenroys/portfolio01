@@ -68,7 +68,7 @@ const roles: {
     ],
   },
   {
-    title: "Senior Manager – Industry 4.0 & Virtual Engineering",
+    title: "Senior Manager",
     company: "Tata Steel",
     period: "May 2015 – Dec 2018",
     location: "India",

@@ -61,7 +61,7 @@ export default function TataSteelCaseStudy() {
 
       {/* Intro */}
       <p className="text-slate-300 mb-6">
-        As <strong>Senior Manager – Industry 4.0 & Virtual Engineering</strong> at Tata Steel (2015–2018),
+        As <strong>Senior Manager</strong> at Tata Steel (2015–2018),
         I pioneered the adoption of Industry 4.0 technologies across one of India’s largest and most respected steel producers.
         My work focused on integrating drones, photogrammetry, GIS, BIM, and automation into engineering and plant operations,
         setting a new benchmark for digital transformation in heavy industry.

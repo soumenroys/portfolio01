@@ -6,9 +6,8 @@
 // look for and what the site previously had nowhere.
 //
 // Drawn from the author's detailed CV. Two translations are deliberate: the CV's
-// title language is rendered as scope instead, and its unverifiable superlatives
-// ("first time in world history") are stated as the specific, checkable facts
-// underneath them.
+// title language is rendered as scope instead. The Cadworld "first time in world
+// history" claim is kept, as the user confirmed it (2026-12-01).
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -50,7 +49,7 @@ const chapters = [
     period: "1997 – 2005",
     heading: "Drawing boards, then satellites",
     body:
-      "I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
+      "I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building the world's first pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
   },
   {
     period: "2005 – 2018",

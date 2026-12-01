@@ -104,7 +104,7 @@ const transformations = [
     company: "Cadworld / OSIG (Canada)",
     period: "2000–2005",
     context: "No established pipeline for integrating satellite + aerial imagery for 3D mapping at global scale.",
-    outcome: "Built an early satellite + aerial photogrammetry integration feeding Google's 3D mapping data pipeline; productivity improved 50%.",
+    outcome: "Combined satellite imagery and aerial photography for 3D modelling for the first time in the world, feeding Google's 3D mapping data pipeline; productivity improved 50%.",
     tags: ["Photogrammetry", "GIS", "3D Mapping"],
     href: "/experience",
   },

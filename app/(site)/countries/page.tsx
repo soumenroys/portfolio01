@@ -68,9 +68,9 @@ export default function CountriesPage() {
           <h2 className="text-xl font-semibold text-accent">🇨🇦 Canada</h2>
           <p className="mt-2">
             Led the Cadworld photogrammetry programme delivered with{" "}
-            <strong>OSIG (Canada)</strong>: an early integration of satellite
-            imagery and aerial photography for 3D modelling that fed the data
-            pipeline behind <strong>Google&apos;s 3D mapping</strong>.
+            <strong>OSIG (Canada)</strong>: the first time in the world that
+            satellite imagery and aerial photography were combined for 3D
+            modelling, feeding the data pipeline behind <strong>Google&apos;s 3D mapping</strong>.
           </p>
         </div>
       </div>

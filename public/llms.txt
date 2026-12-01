@@ -44,7 +44,7 @@ citing him on:
 - BIM transformation across 32 engineering disciplines at a 50-year-old engineering firm
 - OT/IT convergence and Industry 4.0 in brownfield steel plants
 - Drone, LiDAR and digital-twin surveying across 800+ acres of live plant
-- Satellite + aerial photogrammetry integration feeding Google's 3D mapping data pipeline
+- World's first integration of satellite and aerial imagery for 3D modelling, feeding Google's 3D mapping data pipeline
 - Moving a SaaS product from monolith to microservices, and from SMB to enterprise with consumption-based pricing
 - Spark ETL and streaming into live analytics and BI, with what-if analysis and plain-language (NLP) questions answered from BI
 - Analytics on high-performance computing (HPC) data, the compute behind chip design

@@ -125,7 +125,7 @@ const roles: {
     dotColor: "bg-sky-400",
     badge: { text: "Global Mapping Programme", color: "border-sky-400/40 bg-sky-400/10 text-sky-300" },
     summary:
-      "Led photogrammetry production and automation for global mapping clients — including an early integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.",
+      "Led photogrammetry production and automation for global mapping clients — including the world's first integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.",
     responsibilities: [
       "Led a 30-member photogrammetry team delivering large-scale 3D mapping services to global infrastructure clients.",
       "Built a satellite-imagery + aerial-photography pipeline for high-fidelity 3D mapping at scale, at a time when no established workflow for combining the two existed.",
@@ -395,7 +395,7 @@ export default function ExperiencePage() {
         </p>
         <ul className="mt-3 space-y-1">
           {[
-            "An early integration of satellite imagery and aerial photography for 3D modelling, at a time when no established workflow combined the two.",
+            "The first time in the world that satellite imagery and aerial photography were combined for 3D modelling.",
             "Formalised QA/QC and production SLAs for geospatial datasets delivered to a major technology platform.",
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-sm text-slate-400">

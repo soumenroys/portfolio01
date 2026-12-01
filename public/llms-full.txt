@@ -102,7 +102,7 @@ Delivery cycle −30% · workforce dependency −68% Read case study →
 Photogrammetry · GIS · 3D mapping
 
 #### Satellite + aerial photogrammetry pipeline
-Led a 30-member team at Cadworld. An early satellite and aerial imagery pipeline, delivered with OSIG (Canada), fed Google's 3D mapping data pipeline.
+Led a 30-member team at Cadworld. The world's first pipeline combining satellite and aerial imagery for 3D modelling, delivered with OSIG (Canada), fed Google's 3D mapping data pipeline.
 Team productivity +50% Read case study →
 ERP · BI · Industry 4.0 · IPO
 
@@ -173,7 +173,7 @@ Most technology leaders come from software or from industry. I came from both. I
 1997 – 2005
 
 #### Drawing boards, then satellites
-I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.
+I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building the world's first pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.
 2005 – 2018
 
 #### Making 50-year-old engineering firms digital
@@ -794,7 +794,7 @@ Most of my career has been in India: construction on a greenfield refinery at L&
 At Gunung Raja Paksi (GRP) , Indonesia's largest private steelmaker, I led cross-functional teams driving Industry 4.0 adoption as the company became public: ERP across 25+ departments, plant sensors linked to MIS and ERP, AI vision for scrap grading, and C-suite dashboards.
 
 ### 🇨🇦 Canada
-Led the Cadworld photogrammetry programme delivered with OSIG (Canada) : an early integration of satellite imagery and aerial photography for 3D modelling that fed the data pipeline behind Google's 3D mapping .
+Led the Cadworld photogrammetry programme delivered with OSIG (Canada) : the first time in the world that satellite imagery and aerial photography were combined for 3D modelling, feeding the data pipeline behind Google's 3D mapping .
 These cross-border experiences have not only broadened my professional perspective but also enabled me to integrate global best practices into digital transformation journeys across industries.
 Keep exploring Platforms built → Data and AI platforms Keep exploring Transformations → 10+ programmes, pilot to production Keep exploring Teams led → 200+ professionals
 
@@ -908,7 +908,7 @@ Engineering disciplines →
 - › Built the scripted CAD automation that cut delivery cycles by 30% and reduced dependency on scarce specialist capacity by 68%.
 - › Brought in a document management and drawing management system (DMS), so drawings and engineering documents had one controlled home across disciplines.
 - › Led the training and adoption programme, which was the actual constraint: the technology was available years before the practice changed.
-Led photogrammetry production and automation for global mapping clients — including an early integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.
+Led photogrammetry production and automation for global mapping clients — including the world's first integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.
 50%
 Team productivity gain →
 30
@@ -928,7 +928,7 @@ Early-career engineering and automation work across EPC and infrastructure proje
 
 ### Photogrammetry — Cadworld / OSIG (Canada)
 Led a photogrammetry programme in partnership with OSIG (Canada) delivering high-fidelity 3D mapping datasets for a global platform. The project established the quality controls, processing pipelines and dataset handoff standards behind that output, which fed Google’s 3D mapping data pipeline.
-- › An early integration of satellite imagery and aerial photography for 3D modelling, at a time when no established workflow combined the two.
+- › The first time in the world that satellite imagery and aerial photography were combined for 3D modelling.
 - › Formalised QA/QC and production SLAs for geospatial datasets delivered to a major technology platform.
 
 #### Want the full CV or project references?
@@ -1389,7 +1389,7 @@ Replacing batch reporting with streaming platforms in manufacturing environments
 Engineering Digitalization & Industry 4.0
 Drone surveying, LiDAR, BIM, and digital twins in practice — lessons from deploying these at Tata Steel for the first time in the industry.
 Photogrammetry at Industrial Scale
-High-fidelity 3D mapping workflows, QA practices, and enterprise handoffs — including early satellite + aerial imagery integration for global mapping.
+High-fidelity 3D mapping workflows, QA practices, and enterprise handoffs — including the world's first integration of satellite and aerial imagery for 3D modelling.
 Revenue-Aligned Technology Strategy
 How technology leaders can directly influence ARR, pricing models, and customer retention — not just cost and delivery.
 Global Team Scaling for SaaS
@@ -1524,7 +1524,7 @@ CAD Automation BIM AutoLISP DMS
 2000–2005
 Cadworld / OSIG (Canada)
 Before: No established pipeline for integrating satellite + aerial imagery for 3D mapping at global scale.
-Outcome: Built an early satellite + aerial photogrammetry integration feeding Google's 3D mapping data pipeline; productivity improved 50%.
+Outcome: Combined satellite imagery and aerial photography for 3D modelling for the first time in the world, feeding Google's 3D mapping data pipeline; productivity improved 50%.
 Photogrammetry GIS 3D Mapping
 - 11
 

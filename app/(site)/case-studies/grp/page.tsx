@@ -59,7 +59,7 @@ export default function GRPCaseStudy() {
       <h1 className="text-3xl md:text-4xl font-bold mb-4 text-accent">
         GRP — Manufacturing Modernization &amp; Industry 4.0
       </h1>
-      <p className="text-slate-400 text-sm mb-6">Jan 2019 – Sept 2022 &nbsp;·&nbsp; Head – Business Process (Indonesia)</p>
+      <p className="text-slate-400 text-sm mb-6">Jan 2019 – Sept 2022 &nbsp;·&nbsp; Head – Business Process</p>
 
       {/* Metrics banner */}
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8">
@@ -78,7 +78,7 @@ export default function GRPCaseStudy() {
 
       {/* Intro */}
       <p className="text-slate-300 mb-6">
-        I led the digital transformation of Gunung Raja Paksi — Indonesia&apos;s largest privately-owned
+        I led the digital transformation of Gunung Raja Paksi — Indonesia&apos;s largest private
         steelmaker — during one of the most consequential periods in its history: its transition from a
         private company to a publicly listed entity. The mandate covered ERP modernization across 25+
         departments, AI vision at the scrap yard, C-suite analytics, and operational digitalization

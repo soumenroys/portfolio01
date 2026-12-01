@@ -15,7 +15,7 @@ const roles: {
   summary: string; responsibilities: string[]; outcomes: Outcome[];
 }[] = [
   {
-    title: "Engineering & Product Leadership",
+    title: "Tribe Lead – Technology, SaaS & AI Transformation",
     company: "OpenLM",
     period: "Sep 2022 – Present",
     location: "India · Global operations",
@@ -25,7 +25,7 @@ const roles: {
     summary:
       "Own end-to-end product and technology strategy for a global SaaS platform serving enterprise customers across the US, Europe and Japan, with heavy data analytics and business intelligence at its core.",
     responsibilities: [
-      "Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from yearly to daily.",
+      "Set technology direction — re-architected a monolithic product into container-native microservices, taking releases from once or twice a year to daily.",
       "Built the data path end to end — Spark ETL and streaming that put live data into analytics and BI instead of twice-daily batch reports.",
       "Live decision-making — what-if analysis on live data, so customers can test a decision before they take it.",
       "Plain-language analytics — NLP that lets people ask questions in their own words and get answers straight from analytics and BI.",
@@ -43,7 +43,7 @@ const roles: {
     ],
   },
   {
-    title: "Enterprise Technology & Transformation Leadership",
+    title: "Head – Business Process",
     company: "Gunung Raja Paksi (GRP)",
     period: "Jan 2019 – Sep 2022",
     location: "Indonesia",
@@ -68,7 +68,7 @@ const roles: {
     ],
   },
   {
-    title: "Senior Manager — Virtual Engineering & Business Process",
+    title: "Senior Manager",
     company: "Tata Steel",
     period: "May 2015 – Dec 2018",
     location: "India",
@@ -93,7 +93,7 @@ const roles: {
     ],
   },
   {
-    title: "Technology Lead — Engineering Systems",
+    title: "Tech Lead",
     company: "M. N. Dastur & Co.",
     period: "Apr 2005 – Apr 2015",
     location: "India",
@@ -116,7 +116,7 @@ const roles: {
     ],
   },
   {
-    title: "R&D Lead — CAD/GIS Automation",
+    title: "R&D – CAD/GIS Automation",
     company: "Cadworld Infosystems",
     period: "Apr 2000 – Mar 2005",
     location: "India & Canada",
@@ -125,7 +125,7 @@ const roles: {
     dotColor: "bg-sky-400",
     badge: { text: "Global Mapping Programme", color: "border-sky-400/40 bg-sky-400/10 text-sky-300" },
     summary:
-      "Led photogrammetry production and automation for global mapping clients — including an early integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.",
+      "Led photogrammetry production and automation for global mapping clients — including the world's first integration of satellite imagery and aerial photography for 3D modelling, delivered with OSIG (Canada) into the data pipeline behind Google's 3D mapping.",
     responsibilities: [
       "Led a 30-member photogrammetry team delivering large-scale 3D mapping services to global infrastructure clients.",
       "Built a satellite-imagery + aerial-photography pipeline for high-fidelity 3D mapping at scale, at a time when no established workflow for combining the two existed.",
@@ -149,7 +149,7 @@ const roles: {
       "Early-career engineering and automation work across EPC and infrastructure projects — greenfield refinery execution at L&T, then irrigation automation at RITES.",
     responsibilities: [
       "Supported EPC layout accuracy and concrete structure alignment at L&T — contributing to early greenfield refinery delivery.",
-      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual reporting time by ~50%.",
+      "Site surveying, survey plotting and irrigation gate automation at RITES; reduced manual effort by 50%.",
     ],
     outcomes: [],
   },
@@ -225,7 +225,7 @@ export default function ExperiencePage() {
         {[
           { value: "28+", label: "Years of Experience", color: "text-accent", href: "/about" },
           { value: "10+", label: "Enterprise Transformations", color: "text-violet-400", href: "/transformations" },
-          { value: "200+", label: "People Led", color: "text-cyan-400", href: "/teams-led" },
+          { value: "200+", label: "Professionals Led", color: "text-cyan-400", href: "/teams-led" },
           { value: "3", label: "Countries — IN · ID · CA", color: "text-emerald-400", href: "/countries" },
         ].map((s) => (
           <Link key={s.label} href={s.href as Route} className="stat-link rounded-xl border border-white/8 bg-white/2 p-4 text-center">
@@ -395,7 +395,7 @@ export default function ExperiencePage() {
         </p>
         <ul className="mt-3 space-y-1">
           {[
-            "First integration of satellite imagery + aerial photography for 3D modelling at global scale.",
+            "The first time in the world that satellite imagery and aerial photography were combined for 3D modelling.",
             "Formalised QA/QC and production SLAs for geospatial datasets delivered to a major technology platform.",
           ].map((item, i) => (
             <li key={i} className="flex items-start gap-2 text-sm text-slate-400">

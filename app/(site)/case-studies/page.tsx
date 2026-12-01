@@ -9,20 +9,20 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 export const metadata: Metadata = {
   title: `Case Studies | ${NAME}`,
   description:
-    "Selected case studies across BIM, Industry 4.0, and SaaS optimization — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
+    "Selected case studies across BIM, Industry 4.0, and enterprise SaaS — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
   alternates: { canonical: canonical("/case-studies") },
   openGraph: {
     url: canonical("/case-studies"),
     title: `Case Studies | ${NAME}`,
     description:
-      "Selected case studies across BIM, Industry 4.0, and SaaS optimization — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
+      "Selected case studies across BIM, Industry 4.0, and enterprise SaaS — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
     images: [{ url: site.ogDefault, width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
     title: `Case Studies | ${NAME}`,
     description:
-      "Selected case studies across BIM, Industry 4.0, and SaaS optimization — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
+      "Selected case studies across BIM, Industry 4.0, and enterprise SaaS — including Tata Steel, GRP, OpenLM, and M. N. Dastur.",
     images: [site.ogDefault],
   },
 };
@@ -37,9 +37,9 @@ const studies = [
   },
   {
     href: "/case-studies/openlm",
-    title: "OpenLM — Reporting & License Optimization",
+    title: "OpenLM — SaaS Platform Transformation",
     blurb:
-      "Telemetry, automation, and policy-driven reclamation to cut license waste and improve governance.",
+      "Monolith to cloud-native microservices — Spark ETL and streaming into live analytics and BI, what-if analysis, plain-language questions and analytics on HPC data.",
     image: "/images/case-studies/openlm/license_monitoring.png",
   },
   {
@@ -53,7 +53,7 @@ const studies = [
     href: "/case-studies/mn-dastur-bim",
     title: "M. N. Dastur — BIM Transformation at Scale",
     blurb:
-      "Converted 50+ years of classical 2D engineering to BIM-based virtual engineering across 32 disciplines, with one controlled home for drawings and documents (DMS).",
+      "Converted 50 years of classical 2D engineering to BIM-based virtual engineering across 32 disciplines, with one controlled home for drawings and documents (DMS).",
     image: "/images/bim-collaboration.jpg",
   },
   {
@@ -74,7 +74,7 @@ const studies = [
     href: "/case-studies/executive-dashboards-scale",
     title: "Executive Dashboards at Scale",
     blurb:
-      "Power BI and QuickSight on governed semantic models — 85%+ monthly active executive adoption and standardised KPIs enterprise-wide.",
+      "Power BI and QuickSight on governed semantic models — daily executive use and standardised KPIs enterprise-wide.",
     image: "/images/cde-dashboard.jpg",
   },
   {

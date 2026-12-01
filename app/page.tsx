@@ -10,7 +10,7 @@ import "./../styles/home.css";
 export const metadata: Metadata = {
   title: `${NAME} — ${ROLE}`,
   description:
-    "Soumen Roy, AI, SaaS & Enterprise Transformation Leader (Kolkata, India): 28+ years from construction and plant engineering to steel and enterprise SaaS. Digital twins, Industry 4.0, BIM, photogrammetry, AI/ML for manufacturing, data platforms and live BI; $50M+ measured ROI. Author of Mastering 3D Plant Engineering.",
+    "Soumen Roy, AI, SaaS & Enterprise Transformation Leader (Kolkata, India): 28+ years from construction and plant engineering to steel and enterprise SaaS. Digital twins, Industry 4.0, BIM, photogrammetry, AI/ML for manufacturing, data platforms and live BI; $50M+ measured ROI. Co-author of Mastering 3D Plant Engineering.",
   alternates: { canonical: canonical("/") },
   openGraph: {
     url: canonical("/"),
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: `${NAME} — ${ROLE}`,
     description:
-      "AI, SaaS & Enterprise Transformation Leader — $50M+ ROI · 10+ Transformations · 200+ Teams",
+      "AI, SaaS & Enterprise Transformation Leader — $50M+ ROI · 10+ Transformations · 200+ Professionals Led",
     images: [site.ogDefault],
   },
 };

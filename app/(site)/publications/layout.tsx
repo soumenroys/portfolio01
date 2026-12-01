@@ -5,7 +5,7 @@ import { canonical, site } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Publications | Soumen Roy",
   description:
-    "Author of Mastering 3D Plant Engineering, Digitalisation & Automation — a practical field guide blending plant engineering fundamentals with modern digital workflows, BIM, LiDAR, and Industry 4.0.",
+    "Co-author, with S. B. Sengupta, of Mastering 3D Plant Engineering, Digitalisation & Automation — a practical field guide blending plant engineering fundamentals with modern digital workflows, BIM, LiDAR, and Industry 4.0.",
   alternates: { canonical: "/publications" },
   openGraph: {
     title: "Publications | Soumen Roy",
@@ -23,11 +23,14 @@ const bookSchema = {
   "@context": "https://schema.org",
   "@type": "Book",
   "name": "Mastering 3D Plant Engineering, Digitalisation & Automation",
-  "author": {
-    "@type": "Person",
-    "name": "Soumen Roy",
-    "url": site.url,
-  },
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Soumen Roy",
+      "url": site.url,
+    },
+    { "@type": "Person", "name": "S. B. Sengupta" },
+  ],
   "url": canonical("/publications"),
   "image": `${site.url}/images/publications/mastering-3d-plant-engineering-cover.png`,
   "inLanguage": "en",

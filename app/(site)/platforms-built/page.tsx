@@ -67,7 +67,7 @@ export default function PlatformsBuiltPage() {
             <li>Multi-tenant design with quota and governance boundaries for each tenant/region.</li>
           </ul>
           <p className="mt-2 text-sm text-slate-300">
-            Outcome: report latency cut from hours to minutes, elastic scale to handle peak ingestion,
+            Outcome: report latency cut from hours to near real time, elastic scale to handle peak ingestion,
             and a clear separation between platform and BI layers for faster feature rollout.
           </p>
         </article>
@@ -171,7 +171,7 @@ export default function PlatformsBuiltPage() {
           </h2>
 
           <p className="mt-2">
-            At one of the largest privately owned steel companies in Indonesia, I led the
+            At Indonesia&apos;s largest private steelmaker, I led the
             migration of analytics data from traditional relational data stores into a
             modern <strong>data lakehouse architecture</strong> based on Apache Iceberg
             with Parquet as the columnar format. The project required balancing cost,
@@ -255,7 +255,7 @@ export default function PlatformsBuiltPage() {
             Business Outcomes
           </h2>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
-            <li>Report latency: from hours to minutes for core business reports.</li>
+            <li>Report latency: from hours to near real time for core business reports.</li>
             <li>ETL windows: much shorter batch processing (Parquet + Iceberg optimizations).</li>
             <li>License spend: less wasted SaaS licensing via automated reclamation.</li>
             <li>Incidents: resolved faster after observability and runbook automation.</li>

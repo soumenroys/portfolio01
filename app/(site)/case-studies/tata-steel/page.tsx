@@ -61,7 +61,7 @@ export default function TataSteelCaseStudy() {
 
       {/* Intro */}
       <p className="text-slate-300 mb-6">
-        As <strong>Senior Manager – Virtual Engineering & Business Process</strong> at Tata Steel (2015–2018),
+        As <strong>Senior Manager</strong> at Tata Steel (2015–2018),
         I pioneered the adoption of Industry 4.0 technologies across one of India’s largest and most respected steel producers.
         My work focused on integrating drones, photogrammetry, GIS, BIM, and automation into engineering and plant operations,
         setting a new benchmark for digital transformation in heavy industry.
@@ -76,7 +76,7 @@ export default function TataSteelCaseStudy() {
             <li>🗺 Implemented GIS, BIM, and photogrammetry workflows to unify design, execution, and operations data.</li>
             <li>📷 Flew drone cameras over the live works and turned the imagery into a 3D model of the plant, the base of its digital twin.</li>
             <li>🔦 Introduced LiDAR scanning technology for rapid structural modelling and inspection.</li>
-            <li>📉 Achieved a 20% reduction in engineering rework and turnaround time through digital workflows and automation.</li>
+            <li>📉 Recovered about 30% of revenue leakage and cut engineering rework by 20% through digital workflows and automation.</li>
             <li>🛠 Developed CAD automation tools (AutoLISP) for rapid drafting and improved design productivity.</li>
             <li>✅ Applied Industry 4.0 technologies in QA & control systems, enhancing quality, safety, and resilience.</li>
           </ul>

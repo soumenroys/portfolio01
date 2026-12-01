@@ -69,7 +69,7 @@ export default function PublicationsPage() {
           </p>
 
           <div className="mt-4 text-sm text-slate-400 space-y-1">
-            <div><strong>Author:</strong> {NAME}</div>
+            <div><strong>Co-authors:</strong> {NAME} and S. B. Sengupta</div>
             <div><strong>Role:</strong> {ROLE}</div>
             <div>
               <strong>Formats:</strong> Paperback / PDF

@@ -6,9 +6,8 @@
 // look for and what the site previously had nowhere.
 //
 // Drawn from the author's detailed CV. Two translations are deliberate: the CV's
-// title language is rendered as scope instead, and its unverifiable superlatives
-// ("first time in world history") are stated as the specific, checkable facts
-// underneath them.
+// title language is rendered as scope instead. The Cadworld "first time in world
+// history" claim is kept, as the user confirmed it (2026-12-01).
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
@@ -41,7 +40,7 @@ const profileSchema = {
     "description":
       "Technology and transformation leader with 28+ years spanning heavy industry and enterprise SaaS.",
     "alumniOf": { "@type": "EducationalOrganization", "name": "Master of Computer Applications" },
-    "hasCredential": ["PMP", "Six Sigma Green Belt", "PG Diploma in Information Technology"],
+    "hasCredential": ["PMP", "Six Sigma Green Belt", "PG Diploma in Information Technology", "Bachelor of Arts"],
   },
 };
 
@@ -50,7 +49,7 @@ const chapters = [
     period: "1997 – 2005",
     heading: "Drawing boards, then satellites",
     body:
-      "I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building an early pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
+      "I trained in civil engineering and started in the field — EPC layout and structural alignment on a greenfield refinery at L&T, then site surveying, survey plotting and irrigation gate automation at RITES — on plant layouts and structural drawings — the least glamorous, most unforgiving end of the discipline, where a misaligned foundation is discovered in concrete. That grounding is why I have never treated software as separable from the physical thing it describes. By the early 2000s I was leading a 30-person photogrammetry team at Cadworld, building the world's first pipeline that combined satellite imagery with aerial photography for 3D modelling — work delivered with OSIG in Canada that fed Google's 3D mapping data pipeline. Nobody had a workflow for combining those two sources; we wrote one, and productivity rose 50%.",
   },
   {
     period: "2005 – 2018",
@@ -62,13 +61,13 @@ const chapters = [
     period: "2019 – 2022",
     heading: "A steelmaker going public",
     body:
-      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several,, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
+      "Gunung Raja Paksi is Indonesia's largest private steelmaker, and it was becoming a public company. I owned the digital and data agenda through that transition: ERP across 25+ departments, a consolidated reporting layer that gave the board one set of numbers instead of several, sensor data turned into operational data and integrated with ERP, and AI vision at the scrap yard grading incoming scrap by camera. Working inside an IPO teaches you quickly which numbers survive scrutiny and which merely sound good.",
   },
   {
     period: "2022 – present",
     heading: "Rebuilding a SaaS platform, and the business model under it",
     body:
-      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from yearly to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.",
+      "I own product and technology strategy for a global enterprise SaaS platform — the roadmap I report weekly to the CEO and founders, the commercial model beneath it, the organisation that builds it, and the infrastructure it runs on. In practice that has meant a monolith re-architected into container-native microservices with releases from once or twice a year to daily; Spark ETL and streaming that put live data into analytics and BI; what-if analysis for live decisions; plain-language (NLP) questions answered straight from BI; and, most recently, analytics on high-performance computing data, the compute behind chip design. It has equally meant replacing flat-fee licensing with consumption-based pricing and moving the customer segment from SMB to enterprise.",
   },
 ];
 
@@ -167,11 +166,11 @@ export default function AboutPage() {
       <section className="mb-12">
         <h2 className="text-xl font-semibold text-slate-100 mb-4">Outside the day job</h2>
         <p className="text-slate-400 text-sm leading-relaxed">
-          I wrote{" "}
+          I co-wrote{" "}
           <a href="https://www.3dplantengineering.com" target="_blank" rel="noopener" className="text-accent hover:underline underline-offset-2">
             Mastering 3D Plant Engineering, Digitalisation &amp; Automation
           </a>{" "}
-          because the field guide I wanted did not exist — something that treated photogrammetry,
+          with S. B. Sengupta because the field guide we wanted did not exist — something that treated photogrammetry,
           BIM, LiDAR and CAD automation as things you actually deploy in a working plant rather than
           as a technology survey.
         </p>
@@ -195,6 +194,7 @@ export default function AboutPage() {
         <ul className="text-slate-400 text-sm space-y-1.5">
           <li>Master&rsquo;s in Computer Applications</li>
           <li>Post Graduate Diploma in Information Technology</li>
+          <li>Bachelor of Arts</li>
           <li>Diplomas in Civil Engineering and Transport Management</li>
           <li>PMP &middot; Six Sigma Green Belt</li>
           <li>Certifications across AI/ML, business intelligence and RPA</li>

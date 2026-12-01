@@ -24,33 +24,6 @@ export const metadata: Metadata = {
   },
 };
 
-const designPrinciples = [
-  {
-    heading: "Calm technology, not addictive technology",
-    body: "Every interaction is designed to reduce anxiety, not amplify it. No algorithmic feeds, no engagement streaks, no dopamine loops — just a quiet space for reflection and emotional clarity.",
-  },
-  {
-    heading: "Data sovereignty as a human right",
-    body: "User data lives locally by default. Cloud sync requires explicit opt-in. Every record can be exported or deleted on demand. Technology that profits from emotional data is technology misaligned with human dignity.",
-  },
-  {
-    heading: "AI as a scaffold, not a crutch",
-    body: "Imotara's AI guides users toward self-awareness, not dependency. The goal is to build emotional vocabulary and resilience — so the tool becomes less necessary over time, not more.",
-  },
-  {
-    heading: "Radical accessibility across languages and borders",
-    body: "Mental health support should not be a privilege of English speakers. Imotara supports 22 languages — including 9 Indian regional languages — with native-script emotion detection and crisis support.",
-  },
-  {
-    heading: "Safety-first architecture for vulnerable users",
-    body: "The platform includes crisis detection, escalation paths, and content moderation designed specifically for younger users who may be experiencing distress and lack the language to ask for help.",
-  },
-  {
-    heading: "Offline resilience for underserved communities",
-    body: "Core capabilities work without internet connectivity. Local AI fallbacks ensure that a child in a low-connectivity area still has access to emotional support — without their data ever leaving their device.",
-  },
-];
-
 const languages = [
   "Bengali", "Hindi", "Tamil", "Telugu", "Kannada",
   "Malayalam", "Gujarati", "Punjabi", "Odia", "Marathi",
@@ -71,41 +44,18 @@ export default function ImotaraPage() {
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "SoftwareApplication",
+            "@type": "Organization",
             "name": "Imotara",
-            "applicationCategory": "HealthApplication",
-            "applicationSubCategory": "Mental Health",
-            "operatingSystem": "Web, iOS, Android",
             "url": IMOTARA_URL,
             "description":
-              "A privacy-first AI emotional wellness companion designed to support mental health and help younger generations build healthier relationships with technology.",
-            "author": {
+              "A CSR and philanthropic mental-wellness initiative: for young people, resilience and a healthier relationship with technology; for older people, trust and company that ease loneliness. Free and in 22 languages.",
+            "founder": {
               "@type": "Person",
               "name": "Soumen Roy",
               "url": site.url
             },
-            "offers": {
-              "@type": "Offer",
-              "price": "0",
-              "priceCurrency": "USD",
-              "availability": "https://schema.org/InStock"
-            },
-            "inLanguage": [
-              "en", "bn", "hi", "ta", "te", "kn", "ml", "gu", "pa", "or",
-              "mr", "ar", "zh", "ja", "es", "fr", "de", "pt", "ru", "id", "he"
-            ],
-            "featureList": [
-              "AI emotional wellness companion",
-              "Multilingual emotion detection (22 languages)",
-              "Privacy-first local storage",
-              "Offline mode",
-              "Crisis detection and safety",
-              "Emotional history and mood tracking",
-              "Daily reflection prompts",
-              "No ads, no paywall on core features"
-            ],
             "keywords":
-              "mental health app, emotional wellness, AI companion, youth mental health, Gen Z, Gen Alpha, AI dependency, privacy-first"
+              "mental wellness, philanthropic initiative, CSR, youth mental health, loneliness, older people"
           }),
         }}
       />
@@ -229,67 +179,11 @@ export default function ImotaraPage() {
         </h2>
         <p className="mt-3 text-slate-300 leading-relaxed">
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="font-medium text-slate-200 hover:text-accent transition-colors">Imotara</a>{" "}
-          is a gentle, emotion-aware companion — designed to listen quietly, reflect softly,
-          and grow with a user's inner world over time. It is available as both a{" "}
-          <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className={IL}>web application ↗</a>{" "}
-          and native mobile apps (iOS and Android). It supports 22 languages with native-script emotion
-          detection, works fully offline for core features, and is built without ads, without
-          engagement manipulation, and without paywalls on essential support.
+          is a gentle, private space to talk about what you feel, without fear and without
+          judgement. For young people, it helps build emotional vocabulary, resilience and a
+          healthier relationship with technology. For older people, it offers trust and company
+          that ease loneliness. It is free, it carries no ads, and it is offered in 22 languages.
         </p>
-
-        <div className="mt-6 grid sm:grid-cols-2 gap-4">
-          {[
-            {
-              title: "Chat & Reflection",
-              body: "A private, non-judgemental space to express thoughts and feelings. The AI listens, helps users name emotions they may not have words for, and responds with calm, contextual support — not prescriptions or platitudes.",
-            },
-            {
-              title: "Emotional History & Patterns",
-              body: "Users can track emotional patterns over time — building self-awareness through a personal timeline of moods, reflections, and insights. Trends, not diagnoses. Patterns, not labels.",
-            },
-            {
-              title: "Daily Growth Prompts",
-              body: "Guided daily reflection prompts designed for intentional inner work — not viral challenges or social performance. Growth measured privately, for the individual alone.",
-            },
-            {
-              title: "Crisis Safety Layer",
-              body: "Multilingual crisis detection with appropriate escalation paths. Designed with care for younger and vulnerable users who may be in genuine distress — in their own language.",
-            },
-          ].map((card) => (
-            <a
-              key={card.title}
-              href={IMOTARA_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block rounded-xl border border-white/10 bg-white/3 p-4 hover:border-accent/30 hover:bg-white/5 transition-all group"
-            >
-              <div className="font-medium text-slate-200 text-sm mb-2 group-hover:text-accent transition-colors">{card.title} ↗</div>
-              <p className="text-sm text-slate-400 leading-relaxed">{card.body}</p>
-            </a>
-          ))}
-        </div>
-      </section>
-
-      {/* ── Design Philosophy ────────────────────────────────────────── */}
-      <section className="mb-10">
-        <h2 className="text-2xl font-semibold text-accent">
-          <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className="hover:opacity-80 transition-opacity">
-            Design Philosophy ↗
-          </a>
-        </h2>
-        <p className="mt-2 text-slate-400">
-          The principles that govern how{" "}
-          <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className={IL}>Imotara ↗</a>{" "}
-          is built — and what it deliberately refuses to become.
-        </p>
-        <div className="mt-5 grid sm:grid-cols-2 gap-4">
-          {designPrinciples.map((item) => (
-            <div key={item.heading} className="rounded-xl border border-white/10 bg-white/3 p-4">
-              <div className="font-medium text-slate-200 text-sm mb-1">{item.heading}</div>
-              <p className="text-sm text-slate-400 leading-relaxed">{item.body}</p>
-            </div>
-          ))}
-        </div>
       </section>
 
       {/* ── Language Reach ───────────────────────────────────────────── */}
@@ -302,8 +196,8 @@ export default function ImotaraPage() {
         <p className="mt-3 text-slate-300 leading-relaxed">
           Mental health support should not be a privilege of those who speak English.{" "}
           <a href={IMOTARA_URL} target="_blank" rel="noopener noreferrer" className={IL}>Imotara's ↗</a>{" "}
-          emotion detection, reflection prompts, and crisis support are built natively for 22
-          languages — with particular depth for Indian regional languages, ensuring that children
+          support is offered in 22 languages, with particular depth for Indian regional
+          languages, so that children
           across the subcontinent can express themselves in the tongue they think and dream in.
         </p>
         <div className="mt-4 flex flex-wrap gap-2">
@@ -332,8 +226,8 @@ export default function ImotaraPage() {
           what any user can access.
         </p>
         <ul className="mt-4 list-disc pl-6 space-y-2 text-slate-400">
-          <li><strong className="text-slate-300">No paywall on emotional support.</strong> Every core feature — chat, history, reflection prompts, crisis support — is free and ungated.</li>
-          <li><strong className="text-slate-300">Donations fund reach, not features.</strong> Optional contributions help expand language support, maintain offline capabilities, and keep servers running — not unlock premium tiers.</li>
+          <li><strong className="text-slate-300">No paywall on emotional support.</strong> Emotional support is free and ungated, for everyone.</li>
+          <li><strong className="text-slate-300">Donations fund reach, not features.</strong> Optional contributions help the initiative reach more people in more languages — never to unlock anything.</li>
           <li><strong className="text-slate-300">No data monetisation, ever.</strong> Emotional conversations are the most intimate form of human expression. They are not an asset class.</li>
           <li><strong className="text-slate-300">Open to partnerships with schools, NGOs, and mental health organisations</strong> who share the mission of making emotional wellness accessible to all young people.</li>
         </ul>

@@ -25,7 +25,7 @@ export default function Page() {
           OpenLM: Microservices Reporting Platform
         </h1>
         <p className="text-slate-300 leading-7">
-          As Head of Technology Transformation, I led OpenLM’s shift from a legacy,
+          I led OpenLM’s shift from a legacy,
           monolithic reporting system to a modern, event-driven microservices
           platform — scaling engineering, embedding analytics, and enabling SaaS
           expansion globally.
@@ -51,8 +51,8 @@ export default function Page() {
               Postgres, and S3/MinIO, enabling real-time analytics and multi-tenancy.
             </li>
             <li>
-              <strong>Engineering Leadership:</strong> Built the Indian engineering
-              organisation across 4 squads. Embedded CI/CD, IaC, and observability
+              <strong>Engineering Leadership:</strong> Built the engineering
+              organisation across 4 product lines. Embedded CI/CD, IaC, and observability
               as cultural practices, and right-sized cloud infrastructure.
             </li>
             <li>
@@ -69,7 +69,7 @@ export default function Page() {
             </li>
             <li>
               <strong>Product & Customer Impact:</strong> Enabled customers to cut
-              reporting latency from hours to minutes, raise ingestion
+              reporting latency from hours to near real time, raise ingestion
               throughput, and reduce duplicative infra costs through a true
               multi-tenant model.
             </li>

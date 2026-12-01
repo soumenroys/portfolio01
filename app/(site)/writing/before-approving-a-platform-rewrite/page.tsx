@@ -31,7 +31,7 @@ export default function Page() {
         I have been on both sides of this conversation. I have asked for a rewrite and been told
         no, and I have had one asked of me and said yes — most recently to replace a monolithic
         licensing product with container-native microservices, a programme that took release
-        cadence from twice a year to daily and right-sized the infrastructure beneath it.
+        cadence from once or twice a year to daily and right-sized the infrastructure beneath it.
       </p>
       <p>
         That one worked. Plenty do not, and the failures rarely come from the engineering. They

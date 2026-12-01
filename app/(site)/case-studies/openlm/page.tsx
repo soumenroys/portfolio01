@@ -16,16 +16,16 @@ export const metadata: Metadata = {
   alternates: { canonical: canonical("/case-studies/openlm") },
   openGraph: {
     url: canonical("/case-studies/openlm"),
-    title: `OpenLM — Reporting & License Optimization | ${NAME}`,
+    title: `OpenLM — SaaS Platform Transformation | ${NAME}`,
     description:
-      "Telemetry-driven reporting, policy-based reclamation, and automation to cut license waste and improve governance.",
+      "Legacy monolith re-architected into a cloud-native, AI-first SaaS platform — live analytics and BI, what-if analysis, plain-language (NLP) questions and analytics on HPC data.",
     images: [{ url: OG, width: 1200, height: 630 }],
   },
   twitter: {
     card: "summary_large_image",
-    title: `OpenLM — Reporting & License Optimization | ${NAME}`,
+    title: `OpenLM — SaaS Platform Transformation | ${NAME}`,
     description:
-      "Telemetry-driven reporting and automation for governance and cost reduction.",
+      "Monolith to microservices, with live analytics and BI, what-if analysis and NLP questions.",
     images: [OG],
   },
 };
@@ -59,7 +59,7 @@ export default function OpenLMCaseStudy() {
       <h1 className="text-3xl md:text-4xl font-bold mb-4 text-accent">
         OpenLM — SaaS Platform Transformation
       </h1>
-      <p className="text-slate-400 text-sm mb-6">Sept 2022 – Present &nbsp;·&nbsp; Engineering &amp; Product Leadership</p>
+      <p className="text-slate-400 text-sm mb-6">Sept 2022 – Present &nbsp;·&nbsp; Tribe Lead – Technology, SaaS &amp; AI Transformation</p>
 
       {/* Metrics banner */}
       <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
@@ -69,7 +69,7 @@ export default function OpenLMCaseStudy() {
           { value: "What-if", label: "Decisions tested on live data", href: "#data" },
           { value: "NLP", label: "Questions in plain language", href: "#nlp" },
           { value: "HPC", label: "Analytics on HPC data", href: "#hpc" },
-          { value: "Daily", label: "Releases (were yearly)", href: "#built" },
+          { value: "Daily", label: "Releases (were once or twice a year)", href: "#built" },
         ].map((s) => (
           <a key={s.label} href={s.href} className="stat-link rounded-xl border border-white/10 bg-white/3 p-3 text-center">
             <div className="stat-v text-lg font-bold text-accent">{s.value}</div>
@@ -81,8 +81,8 @@ export default function OpenLMCaseStudy() {
       {/* Intro */}
       <p className="text-slate-300 mb-6">
         I was brought in with a clear mandate: transform OpenLM from a legacy, monolithic license management
-        tool into a scalable, AI-first SaaS platform capable of serving global enterprise customers. Over two
-        years I owned the full scope — product architecture, engineering team scaling, real-time data platform,
+        tool into a scalable, AI-first SaaS platform capable of serving global enterprise customers. Since September
+        2022 I have owned the full scope — product architecture, engineering team scaling, real-time data platform,
         AI integration, commercial strategy, and global expansion — working directly with the founders and leadership team.
       </p>
 
@@ -96,7 +96,7 @@ export default function OpenLMCaseStudy() {
           </p>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Legacy monolith — no multi-tenancy, no horizontal scale, no real-time data.</li>
-            <li>Yearly software releases — too slow for enterprise feature demands.</li>
+            <li>Software released only once or twice a year — too slow for enterprise feature demands.</li>
             <li>No AI capabilities, no NLP interface, no consumption-based pricing.</li>
             <li>A small engineering team — insufficient for the scope of transformation needed.</li>
           </ul>
@@ -116,7 +116,7 @@ export default function OpenLMCaseStudy() {
           <h3 id="data" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">Real-Time Data, Analytics &amp; BI</h3>
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Spark ETL and streaming that put live data into analytics and BI, replacing the batch-based reporting system.</li>
-            <li>Transitioned from twice-daily reporting to real-time license and usage insights.</li>
+            <li>Transitioned from twice-daily reporting to near-real-time license and usage insights.</li>
             <li>Heavy data analytics behind live dashboards, with what-if analysis so customers can test a decision on live data before they take it.</li>
           </ul>
 
@@ -130,7 +130,7 @@ export default function OpenLMCaseStudy() {
           <ul className="list-disc pl-6 mt-2 space-y-1 text-sm">
             <li>Introduced AI-assisted development, testing, and CI/CD automation.</li>
             <li>Implemented predictive alerting and anomaly detection across microservices.</li>
-            <li>Release frequency: yearly → daily deployments.</li>
+            <li>Release frequency: once or twice a year → daily deployments.</li>
           </ul>
 
           <h3 id="nlp" className="scroll-mt-24 mt-4 font-semibold text-slate-200 text-sm">NLP-Based Product Innovation</h3>
@@ -172,7 +172,7 @@ export default function OpenLMCaseStudy() {
               architecture eliminated Apache overhead.
             </li>
             <li>
-              <strong className="text-slate-200">Releases: yearly → daily</strong> — AI-assisted CI/CD.
+              <strong className="text-slate-200">Releases: once or twice a year → daily</strong> — AI-assisted CI/CD.
             </li>
             <li>
               <strong className="text-slate-200">Fewer incidents</strong> — AI-based monitoring and anomaly detection.

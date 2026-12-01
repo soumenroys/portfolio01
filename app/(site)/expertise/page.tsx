@@ -62,7 +62,7 @@ const domains = [
     tagColor: "bg-amber-500/15 text-amber-300 border border-amber-500/20",
     headingColor: "text-amber-300",
     narrative:
-      "Delivered executive-grade BI platforms with governed semantic layers and standardized KPIs — enabling C-suite adoption and reducing manual deck preparation by 50–70%.",
+      "Delivered executive-grade BI platforms with governed semantic layers and standardized KPIs — enabling C-suite adoption and replacing manual deck preparation with governed dashboards.",
     skills: [
       "Power BI",
       "Apache Superset",
@@ -80,7 +80,7 @@ const domains = [
     tagColor: "bg-emerald-500/15 text-emerald-300 border border-emerald-500/20",
     headingColor: "text-emerald-300",
     narrative:
-      "Deployed and operated global cloud infrastructure with full CI/CD automation — increasing release cadence from 1–2 per year to daily deployments and cutting cloud costs by 30%.",
+      "Deployed and operated global cloud infrastructure with full CI/CD automation — taking releases from once or twice a year to daily deployments.",
     skills: [
       "AWS",
       "Microsoft Azure",
@@ -139,7 +139,6 @@ const certifications = [
   { label: "AI/ML Certifications", area: "Artificial Intelligence" },
   { label: "BI & Analytics Certifications", area: "Business Intelligence" },
   { label: "RPA Certifications", area: "Automation" },
-  { label: "GEM Certified", area: "Government Enterprise" },
 ];
 
 export default function ExpertisePage() {
@@ -164,7 +163,7 @@ export default function ExpertisePage() {
         </h2>
         <p className="text-slate-300 leading-relaxed">
           Most technology leaders come from either software or engineering. I have led
-          at depth in both — from drone surveying on a 800-acre steel plant to
+          at depth in both — from drone surveying across 800+ acres of a live steel plant to
           re-architecting a global SaaS platform serving enterprise customers across
           US, Europe, and Japan. This rare combination means I translate{" "}
           <span className="text-slate-100 font-medium">
@@ -180,10 +179,11 @@ export default function ExpertisePage() {
         {/* The career arc */}
         <div className="mt-6 flex flex-col sm:flex-row items-start sm:items-center gap-2 sm:gap-0 text-sm">
           {[
-            { stage: "GIS & Geospatial", years: "1997–2005" },
+            { stage: "Survey & construction", years: "1997–2000" },
+            { stage: "GIS & Geospatial", years: "2000–2005" },
             { stage: "Engineering & BIM", years: "2005–2015" },
-            { stage: "Industry 4.0", years: "2015–2019" },
-            { stage: "SaaS & AI", years: "2019–Present" },
+            { stage: "Industry 4.0 & ERP", years: "2015–2022" },
+            { stage: "SaaS, analytics & BI", years: "2022–Present" },
           ].map((item, i, arr) => (
             <div key={item.stage} className="flex items-center gap-0">
               <div className="rounded-lg border border-white/15 bg-white/5 px-3 py-2 text-center">
@@ -250,6 +250,10 @@ export default function ExpertisePage() {
             </div>
           ))}
         </div>
+        <p className="mt-3 text-xs text-slate-500">
+          Organisational: played a part in OpenLM achieving GEM certification for government
+          contracts (a company certification, not a personal one).
+        </p>
       </section>
 
       {/* Signature achievements tied to tech */}
@@ -260,7 +264,7 @@ export default function ExpertisePage() {
         <div className="space-y-3">
           {[
             {
-              headline: "Satellite + aerial photogrammetry integration for global 3D mapping",
+              headline: "World's first satellite + aerial photogrammetry integration for 3D mapping",
               context: "Led the photogrammetry production team at Cadworld, delivering 3D mapping datasets with OSIG (Canada) that fed Google's 3D mapping data pipeline.",
             },
             {
@@ -280,7 +284,7 @@ export default function ExpertisePage() {
               context: "Developed an MCP reporting layer that converted complex BI queries into natural language — improving product adoption and reducing analyst dependency.",
             },
             {
-              headline: "Real-time streaming analytics replacing twice-daily batch reporting",
+              headline: "Near-real-time streaming analytics replacing twice-daily batch reporting",
               context: "Built a Spark + Kafka streaming platform delivering live insights and improving executive decision-making speed across global enterprise customers.",
             },
             {

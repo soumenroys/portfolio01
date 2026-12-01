@@ -26,9 +26,8 @@ export default function TeamsLedPage() {
         Over 28+ years I have had the privilege of leading and mentoring diverse
         teams of engineers, technologists, and business analysts across some of
         the world&apos;s most challenging industrial and digital transformation programs.
-        These teams — often numbering over{" "}
-        <strong>200 professionals</strong> — operated in highly complex,
-        multi-disciplinary environments where precision, safety, and innovation
+        Across these roles I have led <strong>200+ professionals</strong> in total, in
+        complex, multi-disciplinary environments where precision, safety and innovation
         were non-negotiable.
       </p>
 
@@ -44,76 +43,61 @@ export default function TeamsLedPage() {
       <div className="space-y-8 text-slate-400">
         <div>
           <h2 className="text-xl font-semibold text-accent">
+            Cadworld Infosystems — Photogrammetry &amp; GIS (India &amp; Canada)
+          </h2>
+          <p className="mt-2">
+            My first team: a <strong>30-member R&amp;D team</strong> working on satellite and
+            aerial photogrammetry, remote sensing and GIS. We ran the whole geospatial production
+            chain — flight path design, aero-triangulation, vector capture, 3D modelling and
+            orthophotos — and delivered with OSIG (Canada) into the data pipeline behind Google&apos;s
+            3D mapping. Automation tools we built raised the team&apos;s productivity by 50%.
+          </p>
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-accent">
+            M. N. Dastur — Engineering Consultancy (India)
+          </h2>
+          <p className="mt-2">
+            At one of India&apos;s largest engineering consultancies I led the move of{" "}
+            <strong>32 engineering disciplines</strong> from 2D drafting onto BIM, with a document
+            and drawing management system (DMS) behind it. Most of the work was people: training
+            engineers discipline by discipline and building the company-wide training programme.
+            Design automation cut the delivery cycle by 30% and workforce dependency by 68%.
+          </p>
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-accent">
+            Tata Steel — Industry 4.0 &amp; Virtual Engineering (India)
+          </h2>
+          <p className="mt-2">
+            At one of India&apos;s largest steel producers I led the teams that brought{" "}
+            <strong>drone survey, LiDAR, BIM and digital twins</strong> into a live brownfield
+            plant across 800+ acres, with CAD automation underneath. The work recovered about 30% of
+            revenue leakage and cut engineering rework by 20%.
+          </p>
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-accent">
+            Gunung Raja Paksi (GRP) — Indonesia&apos;s Largest Private Steelmaker
+          </h2>
+          <p className="mt-2">
+            In Indonesia I led cross-functional teams of{" "}
+            <strong>process engineers, IT specialists and data professionals</strong> through the
+            company&apos;s move to a public listing: ERP across 25+ departments, plant sensors linked
+            to MIS and ERP, AI vision for scrap grading, and C-suite dashboards.
+          </p>
+        </div>
+        <div>
+          <h2 className="text-xl font-semibold text-accent">
             OpenLM — SaaS &amp; AI Platform (India &amp; Global)
           </h2>
           <p className="mt-2">
-            My most concentrated team-building achievement: scaling the engineering and
-            support organisation <strong>from a small core team</strong> across 4 product lines. I designed the hiring strategy, org structure, and operating
-            model from scratch — building squads across product engineering, data platform,
-            AI/ML, BI, DevOps, and customer support. The team achieved{" "}
-            <strong>GEM certification</strong> for government contracts and delivered daily
-            deployments at global enterprise scale.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-xl font-semibold text-accent">
-            Steel Plant Consultancy — India
-          </h2>
-          <p className="mt-2">
-            Early in my career at one of India’s largest steel plant consultancies,
-            I was entrusted with building and guiding project teams responsible for
-            <strong> greenfield and brownfield steel plant design</strong>. These
-            groups brought together civil, mechanical, electrical, and process
-            engineers. I played a central role in aligning multi-disciplinary
-            expertise, ensuring integration between design, automation, and cost
-            optimization.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-xl font-semibold text-accent">
-            Tata Steel — Largest Steel Plant in India
-          </h2>
-          <p className="mt-2">
-            At Tata Steel, one of India’s most prestigious and largest steel
-            producers, I managed technology and automation teams embedded within
-            critical production units. The teams I led drove{" "}
-            <strong>digitalization, ERP integration, and process automation</strong>,
-            delivering measurable ROI while scaling operations. I developed leaders
-            from within, building a culture of ownership and continuous
-            improvement.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-xl font-semibold text-accent">
-            GRP — Largest Privately Owned Steel Plant in Indonesia
-          </h2>
-          <p className="mt-2">
-            In Indonesia, I assumed responsibility for large cross-functional teams
-            at <strong>Gunung Raja Paksi (GRP)</strong>, the country’s largest
-            privately owned steel company. I guided{" "}
-            <strong>process engineers, IT specialists, and data professionals</strong>{" "}
-            in modernizing plant operations. My leadership helped transform legacy
-            systems into modern <strong>Industry 4.0 platforms</strong> — enabling
-            predictive analytics, real-time dashboards, and global reporting
-            visibility across management layers.
-          </p>
-        </div>
-
-        <div>
-          <h2 className="text-xl font-semibold text-accent">
-            L&amp;T — Largest Construction Company in India
-          </h2>
-          <p className="mt-2">
-            At Larsen &amp; Toubro, India’s largest construction and engineering
-            conglomerate, I led teams working on{" "}
-            <strong>large-scale infrastructure and project management systems</strong>.
-            My leadership focused on bridging the gap between field operations and
-            corporate systems, introducing automation and digital tools that
-            improved collaboration, resource allocation, and reporting across
-            thousands of project sites.
+            My largest team-building work: growing the engineering and support organisation{" "}
+            <strong>from a small core team</strong> across 4 product lines. I designed the hiring
+            strategy, org structure and operating model — squads across product engineering, data
+            platform, AI/ML, BI, DevOps and customer support. The team achieved{" "}
+            <strong>GEM certification</strong> for government contracts and moved to daily
+            deployments.
           </p>
         </div>
       </div>

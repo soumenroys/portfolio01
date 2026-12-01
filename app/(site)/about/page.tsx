@@ -40,7 +40,7 @@ const profileSchema = {
     "description":
       "Technology and transformation leader with 28+ years spanning heavy industry and enterprise SaaS.",
     "alumniOf": { "@type": "EducationalOrganization", "name": "Master of Computer Applications" },
-    "hasCredential": ["PMP", "Six Sigma Green Belt", "PG Diploma in Information Technology"],
+    "hasCredential": ["PMP", "Six Sigma Green Belt", "PG Diploma in Information Technology", "Bachelor of Arts"],
   },
 };
 
@@ -194,6 +194,7 @@ export default function AboutPage() {
         <ul className="text-slate-400 text-sm space-y-1.5">
           <li>Master&rsquo;s in Computer Applications</li>
           <li>Post Graduate Diploma in Information Technology</li>
+          <li>Bachelor of Arts</li>
           <li>Diplomas in Civil Engineering and Transport Management</li>
           <li>PMP &middot; Six Sigma Green Belt</li>
           <li>Certifications across AI/ML, business intelligence and RPA</li>

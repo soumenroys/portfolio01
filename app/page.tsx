@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     url: canonical("/"),
     title: `${NAME} — ${ROLE}`,
     description:
-      "AI, SaaS & Enterprise Transformation Leader — Tata Steel · OpenLM · GRP · M. N. Dastur",
+      "AI, SaaS & Enterprise Transformation Leader — OpenLM · GRP · Tata Steel · M. N. Dastur",
     images: [{ url: site.ogDefault, width: 1200, height: 630 }],
   },
   twitter: {

@@ -16,9 +16,7 @@ function css(v){return getComputedStyle(root).getPropertyValue(v).trim();}
 function isDark(){return root.getAttribute('data-theme')==='dark';}
 var __mo=new MutationObserver(function(){if(window.__twinTheme)window.__twinTheme();});__mo.observe(root,{attributes:true,attributeFilter:['data-theme']});__R.mo=__mo;
 
-/* rotating word */
-var words=['grows','scales','modernises','protects'],wi=0,rot=document.getElementById('rot');
-if(!reduce)setInterval(function(){rot.style.opacity=0;rot.style.transform='translateY(-8px)';setTimeout(function(){wi=(wi+1)%words.length;rot.textContent=words[wi];rot.style.transform='translateY(8px)';requestAnimationFrame(function(){rot.style.opacity=1;rot.style.transform='none';});},400);},2600);
+/* rotating word: started by HomeClient.tsx so it runs before three.js loads */
 
 /* count-up */
 document.querySelectorAll('[data-count]').forEach(function(el){
@@ -81,9 +79,7 @@ document.querySelectorAll('.flip').forEach(function(f){f.addEventListener('click
 var accB=document.querySelectorAll('.acc button');
 accB.forEach(function(b){b.addEventListener('click',function(){var was=b.classList.contains('open');accB.forEach(function(x){x.classList.remove('open');x.setAttribute('aria-expanded','false');});if(!was){b.classList.add('open');b.setAttribute('aria-expanded','true');}});});
 
-/* language ticker */
-var langs=document.getElementById('langs'),li=0,LN=langs.children.length;
-if(!reduce)setInterval(function(){li++;langs.style.transform='translateY('+(-40*li)+'px)';if(li===LN-1){setTimeout(function(){langs.style.transition='none';li=0;langs.style.transform='translateY(0)';void langs.offsetWidth;langs.style.transition='';},650);}},1800);
+/* language ticker: started by HomeClient.tsx */
 
 /* book: drag to spin + idle tilt */
 var stage=document.getElementById('stage'),book=document.getElementById('book3d'),by=-30,bx=6,bdrag=null;

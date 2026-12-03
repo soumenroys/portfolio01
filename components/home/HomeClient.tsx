@@ -43,14 +43,21 @@ export default function HomeClient() {
     let destroy: (() => void) | undefined;
     let cancelled = false;
     (async () => {
-      try {
-        if (!window.THREE) await load("/vendor/three/three.min.js");
-      } catch {
-        // No 3D: the rest of the page still works.
-      }
-      if (!window.__homeInit) await load("/home/home.js?v=3");
+      // Fetch both in parallel; home.js needs THREE only when __homeInit runs.
+      const three = window.THREE
+        ? Promise.resolve()
+        : load("/vendor/three/three.min.js").catch(() => {
+            // No 3D: the rest of the page still works.
+          });
+      const home = window.__homeInit ? Promise.resolve() : load("/home/home.js?v=4");
+      await Promise.all([three, home]);
       if (!cancelled && window.__homeInit) destroy = window.__homeInit();
     })().catch(() => {});
+
+    // Text tickers start right away, without waiting for the 600 KB 3D
+    // library, so they also run on slow mobile connections. With "Reduce
+    // motion" on, the text still changes, just without the slide.
+    const stopTickers = startTickers();
 
     const root = document.querySelector(".home");
     const onClick = (e: Event) => {
@@ -110,9 +117,67 @@ export default function HomeClient() {
       document.removeEventListener("fullscreenchange", onFsChange);
       document.removeEventListener("keydown", onKey);
       document.body.classList.remove("twin-max");
+      stopTickers();
       destroy?.();
     };
   }, [router]);
 
   return null;
+}
+
+// Hero word ("grows", "scales", ...) and the Imotara language ticker.
+function startTickers(): () => void {
+  const reduce = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches ?? false;
+  const timers: number[] = [];
+  const later = (f: () => void, ms: number) => timers.push(window.setTimeout(f, ms));
+
+  const words = ["grows", "scales", "modernises", "protects"];
+  let wi = 0;
+  const rot = document.getElementById("rot");
+  const tickWord = () => {
+    if (!rot || document.hidden) return;
+    const next = () => {
+      wi = (wi + 1) % words.length;
+      rot.textContent = words[wi];
+    };
+    if (reduce) return next();
+    rot.style.opacity = "0";
+    rot.style.transform = "translateY(-8px)";
+    later(() => {
+      next();
+      rot.style.transform = "translateY(8px)";
+      requestAnimationFrame(() => {
+        rot.style.opacity = "1";
+        rot.style.transform = "none";
+      });
+    }, 400);
+  };
+
+  const langs = document.getElementById("langs");
+  const n = langs?.children.length ?? 0;
+  let li = 0;
+  const tickLang = () => {
+    if (!langs || n < 2 || document.hidden) return;
+    li++;
+    langs.style.transform = `translateY(${-40 * li}px)`;
+    if (li === n - 1) {
+      // The last entry repeats the first: jump back without animating.
+      later(() => {
+        langs.style.transition = "none";
+        li = 0;
+        langs.style.transform = "translateY(0)";
+        void langs.offsetWidth;
+        langs.style.transition = "";
+      }, reduce ? 0 : 650);
+    }
+  };
+
+  const iv = [
+    window.setInterval(tickWord, reduce ? 3500 : 2600),
+    window.setInterval(tickLang, reduce ? 3000 : 1800),
+  ];
+  return () => {
+    iv.forEach((id) => window.clearInterval(id));
+    timers.forEach((id) => window.clearTimeout(id));
+  };
 }

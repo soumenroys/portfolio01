@@ -459,8 +459,8 @@ var LX=-13.6,LZ=3.2,LB=grp(LX,LZ,'Engineering library · DMS',1,null);
   var gl=new THREE.Mesh(new THREE.BoxGeometry(w,h,.03),new THREE.MeshStandardMaterial({color:0xbfdcf0,roughness:.05,metalness:.2,transparent:true,opacity:.12,depthWrite:false}));gl.position.set(0,h/2,d/2);LB.add(gl);
   var sg=pill('Library · DMS','#2c4a6b');sg.position.set(LX,h+.75,LZ);sg.scale.set(2.3,.5,1);OV.add(sg);})();
 var BK=grp(LX+1.95,LZ+.1,'The book · 3D Plant Engineering',1,null);
-(function(){var cv=null;try{var el=document.querySelector('.book3d .front'),u=el&&getComputedStyle(el).backgroundImage.match(/url\(["']?(.*?)["']?\)$/);if(u){var im=new Image();cv=new THREE.Texture(im);cv.encoding=THREE.sRGBEncoding;im.onload=function(){cv.needsUpdate=true;};im.src=u[1];}}catch(e){}
-  var cm=cv?new THREE.MeshStandardMaterial({map:cv,roughness:.55,metalness:0}):M(0x1f3a5f,.5,0),fr=mat.steel,pn=mesh(new THREE.BoxGeometry(.05,1.95,1.4),[cm,fr,fr,fr,fr,fr],.04,1.45,0,BK);pn.castShadow=false;})();
+(function(){var cv=null,bv=null;try{var tx=function(sel){var el=document.querySelector(sel),u=el&&getComputedStyle(el).backgroundImage.match(/url\(["']?(.*?)["']?\)/);if(!u)return null;var im=new Image(),t=new THREE.Texture(im);t.encoding=THREE.sRGBEncoding;im.onload=function(){t.needsUpdate=true;};im.src=u[1];return t;};cv=tx('.book3d .front');bv=tx('.book3d .back');}catch(e){}
+  var cm=cv?new THREE.MeshStandardMaterial({map:cv,roughness:.55,metalness:0}):M(0x1f3a5f,.5,0),bm=bv?new THREE.MeshStandardMaterial({map:bv,roughness:.55,metalness:0}):mat.steel,fr=mat.steel,pn=mesh(new THREE.BoxGeometry(.05,1.95,1.4),[cm,bm,fr,fr,fr,fr],.04,1.45,0,BK);pn.castShadow=false;})();
 /* ---------- experience cards: what I did, where, and where it sits in the book ---------- */
 var CARDS={
  'Construction · L&T':{co:'Larsen & Toubro ECC',y:'Early career',t:'Construction of a greenfield refinery',w:['EPC layout accuracy and concrete structure alignment','Contributed to early greenfield refinery delivery'],book:'Plant engineering fundamentals',dom:['eng'],p:[-22,2,-5]},
